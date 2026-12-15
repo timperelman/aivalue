@@ -1,5 +1,6 @@
 import {quotaAssess} from "../scripts/quota.mjs";
 import {decide} from "../scripts/decision.mjs";
+import {validate} from "../scripts/core.mjs";
 export function runQuotaTests(ps,day){
  const check=(n,v)=>{if(!v)throw Error("FAIL "+n);console.log("PASS "+n)};
  const ex={"as_of":"2026-12-15","provider_id":"openkodo","plan_id":"go","basis":"openkodo-vendor-list","rule_version":"december-2026-revised","windows":{"month":[{"route_id":"minimax-m4","debit":"20"},{"route_id":"deepseek-v4-1-flash-1017","debit":"60"}],"week":[{"route_id":"minimax-m4","debit":"8"},{"route_id":"deepseek-v4-1-flash-1017","debit":"12"}],"short":[{"route_id":"minimax-m4","debit":"4"},{"route_id":"deepseek-v4-1-flash-1017","debit":"6"}]}};
@@ -13,5 +14,7 @@ export function runQuotaTests(ps,day){
  const decision=decide(ps,mm);check("real MiMo documented credit consumer",decision.frontier[0]==="mimo/lite/mimo-v2-6-pro"&&decision.candidates.find(x=>x.id==="mimo/lite/mimo-v2-6-pro").metrics["workload.subscription_credits"].value===3605000000);
  check("MiMo over quota fails",decide(ps,{...mm,workload:{input_tokens:20000000,output_tokens:1000000}}).candidates.find(x=>x.id==="mimo/lite/mimo-v2-6-pro").status==="ineligible");
  check("unknown MiMo cache write rate abstains",decide(ps,{...mm,workload:{...mm.workload,cache_write_tokens:1}}).frontier.length===0);
+ const badPolicy=JSON.parse(JSON.stringify(ps.find(p=>p.id==="openkodo")));badPolicy.plans[0].quota_policy.windows.month=[2,1];check("malformed quota policy rejected",validate([badPolicy]).length>0);
+ const malformed=JSON.parse(JSON.stringify(ps.find(p=>p.id==="openkodo")));malformed.plans[0].route_ids={};check("malformed route links rejected without validator throw",validate([malformed]).length>0);
  const offerSpec={as_of:day,scope:"offer",provider_ids:["vora"],objectives:[{key:"offer.metric.intro_monthly_price",unit:"EUR/month",direction:"min"}]};check("unknown account eligibility cannot rank",decide(ps,offerSpec).frontier.length===0);check("confirmed offer context conditional",decide(ps,{...offerSpec,offer_context:{"vora/launch":{new_eligible_signup:true,checkout_terms_confirmed:true}}}).frontier.length===1);
 }

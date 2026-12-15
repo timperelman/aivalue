@@ -1,6 +1,6 @@
-export function freshForDecision(c,asOf){return c.observed_at<=asOf&&(c.effective_from==null||c.effective_from<=asOf)&&asOf<c.review_after&&(c.effective_until==null||asOf<c.effective_until)}
-
-export function validDate(x){return typeof x==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&!isNaN(Date.parse(x))&&new Date(x).toISOString().slice(0,10)===x}
+import {validDate,freshForDecision} from "./dates.mjs";
+import {creditDemand} from "./quota.mjs";
+export {validDate,freshForDecision} from "./dates.mjs";
 
 export function validMetric(x){return x&&typeof x==="object"&&typeof x.unit==="string"&&x.unit.length>0&&["number","string","boolean"].includes(typeof x.value)&&(typeof x.value!=="number"||Number.isFinite(x.value))&&x.value!=="unknown"&&(x.basis===undefined||(typeof x.basis==="string"&&x.basis.length>0))}
 
@@ -9,12 +9,14 @@ export function validateDecisionData(records){
  for(const p of records){
   if(!p||!Array.isArray(p.plans)||!Array.isArray(p.routes))continue;
   const ids=new Set(p.routes.filter(Boolean).map(r=>r.id));
-  const sourceIds=new Set((p.sources||[]).filter(Boolean).map(s=>s.id));
-  for(const [kind,items] of [["plan",p.plans],["route",p.routes],["offer",p.offers||[]]])for(const item of items){
+  const sourceIds=new Set((Array.isArray(p.sources)?p.sources:[]).filter(Boolean).map(s=>s.id));
+  for(const [kind,items] of [["plan",p.plans],["route",p.routes],["offer",Array.isArray(p.offers)?p.offers:[]]])for(const item of items){
    if(!item||typeof item!=="object")continue;
    if(item.route_ids!==undefined&&(kind!=="plan"||!Array.isArray(item.route_ids)||!item.route_ids.length||new Set(item.route_ids).size!==item.route_ids.length||item.route_ids.some(id=>typeof id!=="string"||!ids.has(id))))errors.push(`${p.id}/${item.id}: invalid route links`);
    if(item.metrics!==undefined&&(!item.metrics||typeof item.metrics!=="object"||Array.isArray(item.metrics)||Object.entries(item.metrics).some(([k,v])=>!/^[a-z][a-z0-9_]*$/.test(k)||!validMetric(v))))errors.push(`${p.id}/${item.id}: invalid metric`);
-   if(item.route_metrics!==undefined){const xs=item.route_metrics;if(kind!=="plan"||!Array.isArray(xs)||new Set(xs.map(x=>x?.id)).size!==xs.length||xs.some(x=>!x||typeof x.id!=="string"||!item.route_ids?.includes(x.route_id)||!sourceIds.has(x.source)||x.evidence!=="provider_declaration"||!validDate(x.observed_at)||!validDate(x.review_after)||x.review_after<=x.observed_at||(x.effective_until!=null&&(!validDate(x.effective_until)||x.effective_until<=x.observed_at))||!x.metrics||typeof x.metrics!=="object"||Array.isArray(x.metrics)||Object.entries(x.metrics).some(([k,v])=>!/^[a-z][a-z0-9_]*$/.test(k)||!validMetric(v))))errors.push(`${p.id}/${item.id}: invalid linked metrics`);}
+   if(item.eligibility_conditions!==undefined&&(kind!=="offer"||!Array.isArray(item.eligibility_conditions)||!item.eligibility_conditions.length||new Set(item.eligibility_conditions).size!==item.eligibility_conditions.length||item.eligibility_conditions.some(x=>typeof x!=="string"||!/^[a-z][a-z0-9_]*$/.test(x))))errors.push(p.id+"/"+item.id+": invalid offer conditions");
+   if(item.quota_policy!==undefined){const q=item.quota_policy;if(kind!=="plan"||!q||typeof q!=="object"||!sourceIds.has(q.source)||typeof q.version!=="string"||!q.version||typeof q.basis!=="string"||!q.basis||q.account_rules_required!==true||["month","week","short"].some(k=>!Array.isArray(q.windows?.[k])||q.windows[k].length!==2||!q.windows[k].every(n=>Number.isSafeInteger(n)&&n>0)||q.windows[k][0]>q.windows[k][1]||typeof q.window_semantics?.[k]!=="string"||!q.window_semantics[k]))errors.push(p.id+"/"+item.id+": invalid quota policy");}
+   if(item.route_metrics!==undefined){const xs=item.route_metrics;if(kind!=="plan"||!Array.isArray(xs)||new Set(xs.map(x=>x?.id)).size!==xs.length||xs.some(x=>!x||typeof x.id!=="string"||!Array.isArray(item.route_ids)||!item.route_ids.includes(x.route_id)||!sourceIds.has(x.source)||x.evidence!=="provider_declaration"||!validDate(x.observed_at)||!validDate(x.review_after)||x.review_after<=x.observed_at||(x.effective_from!=null&&(!validDate(x.effective_from)||(x.effective_until!=null&&x.effective_from>=x.effective_until)))||(x.effective_until!=null&&(!validDate(x.effective_until)||x.effective_until<=x.observed_at))||!x.metrics||typeof x.metrics!=="object"||Array.isArray(x.metrics)||Object.entries(x.metrics).some(([k,v])=>!/^[a-z][a-z0-9_]*$/.test(k)||!validMetric(v))))errors.push(`${p.id}/${item.id}: invalid linked metrics`);}
    if(kind==="plan"&&item.period==="usage"&&(item.mechanism!=="payg"||item.amount!==null||!item.route_ids?.length||!item.metrics||["input_rate","output_rate"].some(k=>!validMetric(item.metrics[k])||item.metrics[k].unit!==`${item.currency}/Mtoken`||typeof item.metrics[k].value!=="number"||item.metrics[k].value<0)))errors.push(`${p.id}/${item.id}: invalid PAYG rates`);
   }
  }
@@ -115,15 +117,4 @@ export function meteredCost(metrics,w,currency){
  let total=0n;
  for(const [key,rate] of components){const n=w[key]??0;if(n===0)continue;const r=metrics[rate];if(!r||r.unit!==currency+"/Mtoken"||typeof r.value!=="number"||!Number.isFinite(r.value)||r.value<0)return null;const s=String(r.value);if(!/^\d+(\.\d{1,12})?$/.test(s))return null;const [a,b=""]=s.split(".");total+=BigInt(n)*(BigInt(a)*1000000000000n+BigInt(b.padEnd(12,"0")))}
  const scale=1000000000000000000n;const str=(total/scale).toString()+"."+(total%scale).toString().padStart(18,"0");const numeric=Number(str);return Number.isFinite(numeric)?{exact:str.replace(/0+$/,"").replace(/\.$/,""),value:numeric}:null;
-}
-
-export function creditDemand(metrics,w,basis){
- if(!w||!basis||(w.cache_write_tokens??0)!==0)return null;
- let total=0n;
- for(const [tokens,key] of [["input_tokens","credit_input_per_token"],["cached_input_tokens","credit_cached_input_per_token"],["output_tokens","credit_output_per_token"]]){
-  const n=w[tokens]??0;if(!Number.isSafeInteger(n)||n<0)return null;if(n===0)continue;
-  const m=metrics["link.metric."+key];if(!m||m.basis!==basis||m.unit!=="credit/token"||typeof m.value!=="number"||!Number.isSafeInteger(m.value*2)||m.value<0)return null;
-  total+=BigInt(n)*BigInt(m.value*2);
- }
- return total;
 }

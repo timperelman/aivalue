@@ -1,4 +1,4 @@
-import {validDate,freshForDecision} from "./decision.mjs";
+import {validDate,freshForDecision} from "./dates.mjs";
 export function quotaAssess(records,spec){
  const keys=["month","week","short"],bad=()=>{throw Error("Invalid quota specification")};
  if(!spec||typeof spec!=="object"||Array.isArray(spec)||!validDate(spec.as_of)||typeof spec.provider_id!=="string"||typeof spec.plan_id!=="string"||typeof spec.basis!=="string"||typeof spec.rule_version!=="string"||Object.keys(spec).some(k=>!["as_of","provider_id","plan_id","basis","rule_version","windows"].includes(k))||!spec.windows||typeof spec.windows!=="object"||Array.isArray(spec.windows)||Object.keys(spec.windows).sort().join(",")!=="month,short,week")bad();
@@ -23,4 +23,15 @@ export function quotaAssess(records,spec){
  const c=frac(BigInt(cap[0]),BigInt(cap[1]));const status=gt(sum,c)?"exceeds":missing.length?"undetermined":"fits";result.windows.push({window:w,semantics:policy.window_semantics?.[w],used_fraction_lower_bound:repr(sum),limit_fraction:repr(c),status,missing_routes:missing});if(missing.length)result.gaps.push(...missing.map(id=>w+": missing comparable current allowance for "+id));
  }
  result.status=result.windows.some(w=>w.status==="exceeds")?"exceeds_included_quota":result.windows.length===3&&result.windows.every(w=>w.status==="fits")?"fits_documented_quota":"undetermined";return result;
+}
+
+export function creditDemand(metrics,w,basis){
+ if(!w||!basis||(w.cache_write_tokens??0)!==0)return null;
+ let total=0n;
+ for(const [tokens,key] of [["input_tokens","credit_input_per_token"],["cached_input_tokens","credit_cached_input_per_token"],["output_tokens","credit_output_per_token"]]){
+  const n=w[tokens]??0;if(!Number.isSafeInteger(n)||n<0)return null;if(n===0)continue;
+  const m=metrics["link.metric."+key];if(!m||m.basis!==basis||m.unit!=="credit/token"||typeof m.value!=="number"||!Number.isSafeInteger(m.value*2)||m.value<0)return null;
+  total+=BigInt(n)*BigInt(m.value*2);
+ }
+ return total;
 }
