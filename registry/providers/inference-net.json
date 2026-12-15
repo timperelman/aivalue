@@ -9,10 +9,243 @@
     "status": "unverified_lead",
     "summary": "Reported queued inference after quota, hosted ZDR."
   },
-  "sources": [],
-  "plans": [],
-  "routes": [],
-  "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved"
+  "sources": [
+    {
+      "id": "pass",
+      "url": "https://inference.net/subscription/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Pass plans, hosted post-allowance queue, pay-as-you-go rates"
+    },
+    {
+      "id": "zdr-policy",
+      "url": "https://inference.net/zero-data-retention/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "ZDR policy scope, exclusions, legal requirements"
+    },
+    {
+      "id": "hosted-models",
+      "url": "https://inference.net/docs/integrations/windsurf/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Hosted US route list and default ZDR"
+    }
+  ],
+  "plans": [
+    {
+      "id": "starter",
+      "source": "pass",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "20",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Full-speed allowance; hosted models continue standard queue afterward; optional metered overage. Starter monthly, Pro/Fleet weekly reset. Actual turn count is workload-dependent.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1017",
+        "glm-5-3-flash"
+      ],
+      "metrics": {
+        "full_speed_concurrency": {
+          "value": 1,
+          "unit": "request"
+        }
+      }
+    },
+    {
+      "id": "pro",
+      "source": "pass",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "100",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Full-speed allowance; hosted models continue standard queue afterward; optional metered overage. Starter monthly, Pro/Fleet weekly reset. Actual turn count is workload-dependent.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1017",
+        "glm-5-3-flash"
+      ],
+      "metrics": {
+        "full_speed_concurrency": {
+          "value": 2,
+          "unit": "request"
+        }
+      }
+    },
+    {
+      "id": "fleet",
+      "source": "pass",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "200",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Full-speed allowance; hosted models continue standard queue afterward; optional metered overage. Starter monthly, Pro/Fleet weekly reset. Actual turn count is workload-dependent.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1017",
+        "glm-5-3-flash"
+      ],
+      "metrics": {
+        "full_speed_concurrency": {
+          "value": 4,
+          "unit": "request"
+        }
+      }
+    },
+    {
+      "id": "glm-5-3-payg",
+      "source": "pass",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published base rates; ensure eligible hosted route and ZDR configuration, no ad routes.",
+      "route_ids": [
+        "glm-5-3"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.32,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.064,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 2.8,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "kimi-k3-1-pro-payg",
+      "source": "pass",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published base rates; exact route configuration required.",
+      "route_ids": [
+        "kimi-k3-1-pro"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 1.35,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.135,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 6.75,
+          "unit": "USD/Mtoken"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "deepseek-v4-1-flash-1017",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "source": "zdr-policy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Scoped eligible hosted non-ad route, ZDR enabled. Third-party/ad models excluded; US pinning documented for listed models; legal exception and account settings apply. See hosted-models source.",
+      "effective_until": null
+    },
+    {
+      "id": "glm-5-3",
+      "model": "GLM 5.3",
+      "source": "zdr-policy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Scoped eligible hosted non-ad route, ZDR enabled. Third-party/ad models excluded; US pinning documented for listed models; legal exception and account settings apply. See hosted-models source.",
+      "effective_until": null
+    },
+    {
+      "id": "glm-5-3-flash",
+      "model": "GLM 5.3 Flash",
+      "source": "zdr-policy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Scoped eligible hosted non-ad route, ZDR enabled. Third-party/ad models excluded; US pinning documented for listed models; legal exception and account settings apply. See hosted-models source.",
+      "effective_until": null
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "model": "Kimi K3.1 Pro",
+      "source": "zdr-policy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Scoped eligible hosted non-ad route, ZDR enabled. Third-party/ad models excluded; US pinning documented for listed models; legal exception and account settings apply. See hosted-models source.",
+      "effective_until": null
+    }
+  ],
+  "offers": [
+    {
+      "id": "first-payment",
+      "source": "pass",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-18",
+      "effective_until": null,
+      "summary": "$5 welcome credit on first eligible payment; no fixed end stated.",
+      "metrics": {
+        "welcome_credit": {
+          "value": 5,
+          "unit": "USD"
+        }
+      }
+    }
+  ],
+  "observations": [
+    {
+      "id": "deepseek-rate",
+      "source": "pass",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Published unversioned DeepSeek V4.1 Flash rates 0.103 input, 0.007 cached, 0.60 output USD/M. Exact 1017 rate not inferred from unversioned row."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

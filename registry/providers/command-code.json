@@ -9,10 +9,75 @@
     "status": "unverified_lead",
     "summary": "Reported $1 entry; privacy route-dependent."
   },
-  "sources": [],
-  "plans": [],
-  "routes": [],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://commandcode.ai/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "GOAT plan, included model example, contributor models, MOAT"
+    }
+  ],
+  "plans": [
+    {
+      "id": "goat",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "10",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Monthly plus processing fee; example usage equivalents model-dependent, not fixed tokens; API access advertised.",
+      "route_ids": [
+        "deepseek-v4-1-flash",
+        "beam-contributor"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "deepseek-v4-1-flash",
+      "model": "DeepSeek V4.1 Flash",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "GOAT card lists model; privacy and exact version not established.",
+      "effective_until": null
+    },
+    {
+      "id": "beam-contributor",
+      "model": "Beam 1.0 Contributor",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Contributor-labelled free model; terms require separate review, not eligible for private use.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved"
+  "observations": [
+    {
+      "id": "moat",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "MOAT membership $10/month or $60/year plus metered credits; discounts not included free inference. Go API only via extra usage per plan card."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

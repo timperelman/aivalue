@@ -9,10 +9,34 @@
     "status": "unverified_lead",
     "summary": "Open-model hosting; ZDR lead."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "terms",
+      "url": "https://deepinfra.com/terms",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Customer data retention and temporary prefix/KV cache; third-party model exclusion"
+    }
+  ],
   "plans": [],
-  "routes": [],
+  "routes": [
+    {
+      "id": "hosted-api",
+      "model": "Provider-hosted API models (specific model unresolved)",
+      "source": "terms",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "volatile_kv",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Terms cover provider-hosted models with temporary memory cache; third-party models excluded. Training terms and exact hosted model mapping need review.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
   "observations": [],
-  "decision_scope": "unresolved"
+  "decision_scope": "inference_candidate"
 }

@@ -119,7 +119,9 @@
     "plan.metric.input_rate": {
       "type": "number",
       "units": [
-        "CAD/Mtoken"
+        "CAD/Mtoken",
+        "USD/Mtoken",
+        "EUR/Mtoken"
       ],
       "definition": "input rate; see source and scope.",
       "basis_required": false
@@ -127,7 +129,9 @@
     "plan.metric.output_rate": {
       "type": "number",
       "units": [
-        "CAD/Mtoken"
+        "CAD/Mtoken",
+        "USD/Mtoken",
+        "EUR/Mtoken"
       ],
       "definition": "output rate; see source and scope.",
       "basis_required": false
@@ -135,7 +139,9 @@
     "plan.metric.cached_input_rate": {
       "type": "number",
       "units": [
-        "CAD/Mtoken"
+        "CAD/Mtoken",
+        "USD/Mtoken",
+        "EUR/Mtoken"
       ],
       "definition": "cached input rate; see source and scope.",
       "basis_required": false
@@ -283,6 +289,46 @@
         "currency"
       ],
       "definition": "Disjoint uncached input/output and cached read/write token volumes priced by exact scoped rate; excludes non-token charges."
+    },
+    "plan.metric.monthly_compute_budget": {
+      "type": "number",
+      "units": [
+        "USD/month"
+      ],
+      "definition": "monthly compute budget; exact scope and source required.",
+      "basis_required": true
+    },
+    "plan.metric.daily_pacing_fraction": {
+      "type": "number",
+      "units": [
+        "fraction"
+      ],
+      "definition": "daily pacing fraction; exact scope and source required.",
+      "basis_required": false
+    },
+    "plan.metric.premium_week_fraction": {
+      "type": "number",
+      "units": [
+        "fraction"
+      ],
+      "definition": "premium week fraction; exact scope and source required.",
+      "basis_required": false
+    },
+    "plan.metric.full_speed_concurrency": {
+      "type": "number",
+      "units": [
+        "request"
+      ],
+      "definition": "full speed concurrency; exact scope and source required.",
+      "basis_required": false
+    },
+    "plan.metric.service_tier": {
+      "type": "string",
+      "units": [
+        "category"
+      ],
+      "definition": "service tier; exact scope and source required.",
+      "basis_required": false
     }
   }
 }

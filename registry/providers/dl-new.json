@@ -16,11 +16,172 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Entry price and model FAQ"
+    },
+    {
+      "id": "pricing-current",
+      "url": "https://dl.new/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Free and Lite/Starter/Plus/Max cards; promotional banner"
+    },
+    {
+      "id": "terms",
+      "url": "https://dl.new/terms",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Plans, counted-token accounting, launch offer, trials and fallback"
+    },
+    {
+      "id": "privacy",
+      "url": "https://dl.new/privacy",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "DeepSeek V4.1 Flash, GLM 5.3 Flash, Hy4 Flash and retention sections"
     }
   ],
-  "plans": [],
-  "routes": [],
-  "offers": [],
+  "plans": [
+    {
+      "id": "lite",
+      "source": "pricing-current",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "3",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Regular monthly price; advertised real token estimates assume 95.5% input cache hit rate. Terms charge cached input at 2% of counted token, other tokens 1; shared weighted weekly budget, Kimi separate on Plus/Max. Weekly reset Monday UTC; verify Lite terms at checkout.",
+      "route_ids": [
+        "deepseek-v4-1-flash"
+      ]
+    },
+    {
+      "id": "starter",
+      "source": "pricing-current",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "7",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Regular monthly price; advertised real token estimates assume 95.5% input cache hit rate. Terms charge cached input at 2% of counted token, other tokens 1; shared weighted weekly budget, Kimi separate on Plus/Max. Weekly reset Monday UTC; verify Lite terms at checkout.",
+      "route_ids": [
+        "deepseek-v4-1-flash",
+        "glm-5-3-flash",
+        "hy4-flash"
+      ]
+    },
+    {
+      "id": "plus",
+      "source": "pricing-current",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "20",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Regular monthly price; advertised real token estimates assume 95.5% input cache hit rate. Terms charge cached input at 2% of counted token, other tokens 1; shared weighted weekly budget, Kimi separate on Plus/Max. Weekly reset Monday UTC; verify Lite terms at checkout.",
+      "route_ids": [
+        "deepseek-v4-1-flash",
+        "glm-5-3-flash",
+        "hy4-flash",
+        "kimi-k3-1"
+      ]
+    },
+    {
+      "id": "max",
+      "source": "pricing-current",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "60",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Regular monthly price; advertised real token estimates assume 95.5% input cache hit rate. Terms charge cached input at 2% of counted token, other tokens 1; shared weighted weekly budget, Kimi separate on Plus/Max. Weekly reset Monday UTC; verify Lite terms at checkout.",
+      "route_ids": [
+        "deepseek-v4-1-flash",
+        "glm-5-3-flash",
+        "hy4-flash",
+        "kimi-k3-1"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "deepseek-v4-1-flash",
+      "model": "DeepSeek V4.1 Flash",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "retained",
+      "training": "permitted",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Free model and fallback. Provider policy documents sampled/failed full content 7 days and flagged conversations up to 90 days; a possible upstream permits training. Paid route policy may vary; this is conservative documented path.",
+      "effective_until": null
+    },
+    {
+      "id": "glm-5-3-flash",
+      "model": "GLM 5.3 Flash",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Some DeepInfra routes document ZDR/no training, but terms allow alternate providers or fallback to DeepSeek. Exact enforceable route pinning not established; do not label end-to-end ZDR.",
+      "effective_until": null
+    },
+    {
+      "id": "hy4-flash",
+      "model": "Hy4 Flash",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Some DeepInfra routes document ZDR/no training, but terms allow alternate providers or fallback to DeepSeek. Exact enforceable route pinning not established; do not label end-to-end ZDR.",
+      "effective_until": null
+    },
+    {
+      "id": "kimi-k3-1",
+      "model": "Kimi K3.1",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Some DeepInfra routes document ZDR/no training, but terms allow alternate providers or fallback to DeepSeek. Exact enforceable route pinning not established; do not label end-to-end ZDR.",
+      "effective_until": null
+    }
+  ],
+  "offers": [
+    {
+      "id": "intro-conflicted",
+      "source": "pricing-current",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-18",
+      "effective_until": null,
+      "summary": "Pricing advertises 50% off first month Starter/Plus/Max until Dec 20 PT; terms state Dec 12 PT. Conflicting eligibility/end date; do not rank as active confirmed offer."
+    }
+  ],
   "observations": [
     {
       "id": "pricing",
@@ -29,6 +190,14 @@
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22"
+    },
+    {
+      "id": "promotion-conflict",
+      "source": "terms",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Terms describe 50% launch offer ending Dec 12 PT; pricing page displays Dec 20 PT. Also pricing describes recurring free allowance while terms describe one-time no-card trial. Availability and recurrence unresolved; checkout and updated terms required."
     }
   ],
   "decision_scope": "inference_candidate"

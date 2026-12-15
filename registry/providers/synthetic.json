@@ -30,6 +30,20 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Model rates; usage-based and discounted subscription"
+    },
+    {
+      "id": "models",
+      "url": "https://dev.synthetic.new/docs/api/models",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Always-On Models (provider, context, included), Infinite Aliases"
+    },
+    {
+      "id": "privacy-home",
+      "url": "https://synthetic.new/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Privacy statement for API prompts/completions"
     }
   ],
   "plans": [
@@ -43,13 +57,25 @@
       "currency": "USD",
       "period": "month",
       "mechanism": "subscription",
-      "details": "Shared regenerating credits; optional additional usage at API price. Exact model availability and scope must be resolved per model; no inferred link.",
+      "details": "Shared regenerating credits; optional additional usage at API price. Exact model availability and scope must be resolved per model; no inferred link. Always-on self-hosted model inclusion documented in models source; beta models can change.",
       "metrics": {
         "credit_regeneration": {
           "value": "continuous_weekly",
           "unit": "category"
         }
-      }
+      },
+      "route_ids": [
+        "deepseek-v4-1-flash-1017",
+        "deepseek-v4-1-flash-1214",
+        "kimi-k3-1-pro",
+        "glm-5-3",
+        "glm-5-3-flash",
+        "gpt-oss-120b",
+        "qwen3-8-27b",
+        "glm-4-7-flash",
+        "ergo",
+        "inkling-2-mini"
+      ]
     },
     {
       "id": "standard",
@@ -61,13 +87,25 @@
       "currency": "USD",
       "period": "month",
       "mechanism": "subscription",
-      "details": "Shared regenerating credits; optional additional usage at API price. Exact model availability and scope must be resolved per model; no inferred link.",
+      "details": "Shared regenerating credits; optional additional usage at API price. Exact model availability and scope must be resolved per model; no inferred link. Always-on self-hosted model inclusion documented in models source; beta models can change.",
       "metrics": {
         "credit_regeneration": {
           "value": "continuous_weekly",
           "unit": "category"
         }
-      }
+      },
+      "route_ids": [
+        "deepseek-v4-1-flash-1017",
+        "deepseek-v4-1-flash-1214",
+        "kimi-k3-1-pro",
+        "glm-5-3",
+        "glm-5-3-flash",
+        "gpt-oss-120b",
+        "qwen3-8-27b",
+        "glm-4-7-flash",
+        "ergo",
+        "inkling-2-mini"
+      ]
     },
     {
       "id": "big",
@@ -79,13 +117,25 @@
       "currency": "USD",
       "period": "month",
       "mechanism": "subscription",
-      "details": "Shared regenerating credits; optional additional usage at API price. Exact model availability and scope must be resolved per model; no inferred link.",
+      "details": "Shared regenerating credits; optional additional usage at API price. Exact model availability and scope must be resolved per model; no inferred link. Always-on self-hosted model inclusion documented in models source; beta models can change.",
       "metrics": {
         "credit_regeneration": {
           "value": "continuous_weekly",
           "unit": "category"
         }
-      }
+      },
+      "route_ids": [
+        "deepseek-v4-1-flash-1017",
+        "deepseek-v4-1-flash-1214",
+        "kimi-k3-1-pro",
+        "glm-5-3",
+        "glm-5-3-flash",
+        "gpt-oss-120b",
+        "qwen3-8-27b",
+        "glm-4-7-flash",
+        "ergo",
+        "inkling-2-mini"
+      ]
     },
     {
       "id": "bigger",
@@ -97,16 +147,179 @@
       "currency": "USD",
       "period": "month",
       "mechanism": "subscription",
-      "details": "Shared regenerating credits; optional additional usage at API price. Exact model availability and scope must be resolved per model; no inferred link.",
+      "details": "Shared regenerating credits; optional additional usage at API price. Exact model availability and scope must be resolved per model; no inferred link. Always-on self-hosted model inclusion documented in models source; beta models can change.",
       "metrics": {
         "credit_regeneration": {
           "value": "continuous_weekly",
           "unit": "category"
         }
-      }
+      },
+      "route_ids": [
+        "deepseek-v4-1-flash-1017",
+        "deepseek-v4-1-flash-1214",
+        "kimi-k3-1-pro",
+        "glm-5-3",
+        "glm-5-3-flash",
+        "gpt-oss-120b",
+        "qwen3-8-27b",
+        "glm-4-7-flash",
+        "ergo",
+        "inkling-2-mini"
+      ]
     }
   ],
-  "routes": [],
+  "routes": [
+    {
+      "id": "deepseek-v4-1-flash-1017",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "source": "privacy-home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Self-operated API model; provider states no stored API prompts/completions or training; cache, beta availability, region, fallback and usage restrictions need review.",
+      "effective_until": null
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214",
+      "model": "DeepSeek V4.1 Flash 1214 (beta)",
+      "source": "privacy-home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Self-operated API model; provider states no stored API prompts/completions or training; cache, beta availability, region, fallback and usage restrictions need review.",
+      "effective_until": null
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "model": "Kimi K3.1 Pro",
+      "source": "privacy-home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Self-operated API model; provider states no stored API prompts/completions or training; cache, beta availability, region, fallback and usage restrictions need review.",
+      "effective_until": null
+    },
+    {
+      "id": "glm-5-3",
+      "model": "GLM 5.3 (beta)",
+      "source": "privacy-home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Self-operated API model; provider states no stored API prompts/completions or training; cache, beta availability, region, fallback and usage restrictions need review.",
+      "effective_until": null
+    },
+    {
+      "id": "glm-5-3-flash",
+      "model": "GLM 5.3 Flash",
+      "source": "privacy-home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Self-operated API model; provider states no stored API prompts/completions or training; cache, beta availability, region, fallback and usage restrictions need review.",
+      "effective_until": null
+    },
+    {
+      "id": "gpt-oss-120b",
+      "model": "gpt-oss-120b",
+      "source": "privacy-home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Self-operated API model; provider states no stored API prompts/completions or training; cache, beta availability, region, fallback and usage restrictions need review.",
+      "effective_until": null
+    },
+    {
+      "id": "qwen3-8-27b",
+      "model": "Qwen3.8 27B",
+      "source": "privacy-home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Self-operated API model; provider states no stored API prompts/completions or training; cache, beta availability, region, fallback and usage restrictions need review.",
+      "effective_until": null
+    },
+    {
+      "id": "glm-4-7-flash",
+      "model": "GLM 4.7 Flash",
+      "source": "privacy-home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Self-operated API model; provider states no stored API prompts/completions or training; cache, beta availability, region, fallback and usage restrictions need review.",
+      "effective_until": null
+    },
+    {
+      "id": "ergo",
+      "model": "Amazon Ergo (beta)",
+      "source": "privacy-home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Self-operated API model; provider states no stored API prompts/completions or training; cache, beta availability, region, fallback and usage restrictions need review.",
+      "effective_until": null
+    },
+    {
+      "id": "inkling-2-mini",
+      "model": "Inkling 2 Mini (beta)",
+      "source": "privacy-home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Self-operated API model; provider states no stored API prompts/completions or training; cache, beta availability, region, fallback and usage restrictions need review.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
   "observations": [
     {
@@ -124,6 +337,14 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "summary": "Usage-based billing and subscription discounted debit rates differ by model; no assumption of fixed token count."
+    },
+    {
+      "id": "always-on",
+      "source": "models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Ten listed self-hosted always-on models included in subscriptions. Infinite alias maps to DeepSeek V4.1 Flash 1017, is slower and streaming-only; eligible subscription tiers not established from text extraction."
     }
   ],
   "decision_scope": "inference_candidate"

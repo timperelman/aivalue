@@ -14,5 +14,14 @@
   "routes": [],
   "offers": [],
   "observations": [],
-  "decision_scope": "unresolved"
+  "decision_scope": "unresolved",
+  "research_attempts": [
+    {
+      "url": "https://hyper.charm.sh/docs/plans-billing.html",
+      "attempted_at": "2026-12-15",
+      "status": "unavailable_full_page",
+      "residual": "Search excerpt says personal plans not ZDR; verify full current terms and team/plan pricing before promotion.",
+      "revisit": "Official page accessible or provider documentation supplied"
+    }
+  ]
 }

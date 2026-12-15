@@ -9,10 +9,27 @@
     "status": "unverified_lead",
     "summary": "Reported $10 and declared ZDR/no training."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://silkcompute.com/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Yearly billed plan comparison and usage allowances"
+    }
+  ],
   "plans": [],
   "routes": [],
   "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved"
+  "observations": [
+    {
+      "id": "annual",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Displayed yearly billing: Go $100/year with $12 monthly usage, Pro $200/year with $25, Max $500/year with $70, Ultra $2000/year with $300. Do not treat rounded monthly equivalent as monthly payment. Exact monthly price and route privacy unresolved."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

@@ -9,10 +9,37 @@
     "status": "unverified_lead",
     "summary": "Reported ~$10 introductory multimodal access, gateway no-training."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://aireiter.com/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Early-bird banner and model catalogue"
+    }
+  ],
   "plans": [],
   "routes": [],
-  "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved"
+  "offers": [
+    {
+      "id": "early-bird",
+      "source": "home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-18",
+      "effective_until": null,
+      "summary": "Advertised early-bird pricing ends Dec 25; exact boundary and eligibility unresolved; renewal rate locked while subscribed."
+    }
+  ],
+  "observations": [
+    {
+      "id": "early-bird",
+      "source": "home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Early-bird Go $10/mo (regular $20), Plus $30/mo (regular $50), locked while continuously subscribed, banner ends Dec 25. Exact time zone and checkout eligibility unresolved."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

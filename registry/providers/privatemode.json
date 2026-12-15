@@ -9,10 +9,159 @@
     "status": "unverified_lead",
     "summary": "European confidential inference lead."
   },
-  "sources": [],
-  "plans": [],
-  "routes": [],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://docs.privatemode.ai/pricing/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Chat completions EUR per million, VAT, prepaid credit expiry"
+    },
+    {
+      "id": "home",
+      "url": "https://www.privatemode.ai/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Confidential computing API overview"
+    }
+  ],
+  "plans": [
+    {
+      "id": "glm-5-3-payg",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "EUR",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Plus VAT when applicable; prepaid purchases expire one year after payment; terms apply.",
+      "route_ids": [
+        "glm-5-3"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 1.55,
+          "unit": "EUR/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.15,
+          "unit": "EUR/Mtoken"
+        },
+        "output_rate": {
+          "value": 5.74,
+          "unit": "EUR/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "glm-5-3-flash-payg",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "EUR",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Plus VAT when applicable; prepaid purchases expire one year after payment; terms apply.",
+      "route_ids": [
+        "glm-5-3-flash"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.2,
+          "unit": "EUR/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.05,
+          "unit": "EUR/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.65,
+          "unit": "EUR/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "gpt-oss-120b-payg",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "EUR",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Plus VAT when applicable; prepaid purchases expire one year after payment; terms apply.",
+      "route_ids": [
+        "gpt-oss-120b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.2,
+          "unit": "EUR/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.04,
+          "unit": "EUR/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.65,
+          "unit": "EUR/Mtoken"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "glm-5-3",
+      "model": "GLM 5.3",
+      "source": "home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Provider describes client-side encryption and confidential processing. Retention/training/cache policy and actual attestation not established by these two pages.",
+      "effective_until": null
+    },
+    {
+      "id": "glm-5-3-flash",
+      "model": "GLM 5.3 Flash",
+      "source": "home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Provider describes client-side encryption and confidential processing. Retention/training/cache policy and actual attestation not established by these two pages.",
+      "effective_until": null
+    },
+    {
+      "id": "gpt-oss-120b",
+      "model": "gpt-oss-120b",
+      "source": "home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Provider describes client-side encryption and confidential processing. Retention/training/cache policy and actual attestation not established by these two pages.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
   "observations": [],
-  "decision_scope": "unresolved"
+  "decision_scope": "inference_candidate"
 }
