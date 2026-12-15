@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "near",
+  "name": "NEAR AI",
+  "website": "https://near.ai/",
+  "category": "confidential",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "TEE/incognito routing lead."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

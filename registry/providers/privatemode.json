@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "privatemode",
+  "name": "Privatemode",
+  "website": "https://www.privatemode.ai/",
+  "category": "confidential",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "European confidential inference lead."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

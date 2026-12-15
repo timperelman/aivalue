@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "nodion",
+  "name": "Nodion",
+  "website": "https://www.nodion.com/en/ai-coding/",
+  "category": "subscription",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported EUR20/month and enforceable ZDR."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

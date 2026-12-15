@@ -1,0 +1,228 @@
+{
+  "schema_version": "1.0.0",
+  "id": "openkodo",
+  "name": "OpenKodo",
+  "website": "https://openkodo.ai/pricing",
+  "category": "subscription",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Lite $4.99, Go $9.90, Pro $19.90; prior sweep reported 16.7% annual discount and 16.6%/25% short/weekly quota; verify current billing."
+  },
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://openkodo.ai/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Pricing intro, wallet and allowance example"
+    },
+    {
+      "id": "privacy",
+      "url": "https://openkodo.ai/docs/privacy",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Gateway ZDR and retention by model"
+    }
+  ],
+  "plans": [
+    {
+      "id": "lite",
+      "source": "pricing",
+      "amount": "4.99",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Up to $60 vendor-list usage, model-dependent.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22"
+    }
+  ],
+  "routes": [
+    {
+      "id": "deepseek-v4-1-flash-1017",
+      "source": "privacy",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Upstream 0 days declared; upstream training/cache terms not separately confirmed.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "effective_until": null
+    },
+    {
+      "id": "deepseek-v4-1-flash-eco",
+      "source": "privacy",
+      "model": "DeepSeek V4.1 Flash Eco",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Upstream 0 days declared; upstream training/cache terms not separately confirmed.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "effective_until": null
+    },
+    {
+      "id": "deepseek-v4-pro-0813",
+      "source": "privacy",
+      "model": "DeepSeek V4 Pro 0813",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Upstream 0 days declared; upstream training/cache terms not separately confirmed.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "effective_until": null
+    },
+    {
+      "id": "glm-5-3",
+      "source": "privacy",
+      "model": "GLM-5.3",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Upstream 0 days declared; upstream training/cache terms not separately confirmed.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "effective_until": null
+    },
+    {
+      "id": "glm-5-3-flash",
+      "source": "privacy",
+      "model": "GLM-5.3 Flash",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Upstream 0 days declared; upstream training/cache terms not separately confirmed.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "effective_until": null
+    },
+    {
+      "id": "hunyuan-4",
+      "source": "privacy",
+      "model": "Hunyuan 4",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Upstream 0 days declared; upstream training/cache terms not separately confirmed.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "effective_until": null
+    },
+    {
+      "id": "hunyuan-4-flash",
+      "source": "privacy",
+      "model": "Hunyuan 4 Flash",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Upstream 0 days declared; upstream training/cache terms not separately confirmed.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "effective_until": null
+    },
+    {
+      "id": "minimax-m4",
+      "source": "privacy",
+      "model": "MiniMax M4",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Upstream 0 days declared; upstream training/cache terms not separately confirmed.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "effective_until": null
+    },
+    {
+      "id": "claude-haiku-5-5",
+      "source": "privacy",
+      "model": "Claude Haiku 5.5",
+      "retention": "retained",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Up to 30 days for safety/abuse.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "effective_until": null
+    },
+    {
+      "id": "top-closed-source-claude-models",
+      "source": "privacy",
+      "model": "Top closed-source Claude models",
+      "retention": "retained",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Up to 30 days for safety/abuse.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "effective_until": null
+    },
+    {
+      "id": "top-closed-source-gpt-models",
+      "source": "privacy",
+      "model": "Top closed-source GPT models",
+      "retention": "retained",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Up to 30 days for safety/abuse.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "effective_until": null
+    }
+  ],
+  "offers": [],
+  "observations": [
+    {
+      "id": "go-allowance",
+      "source": "pricing",
+      "summary": "Go example: $120 DeepSeek V4.1 Flash or $40 MiniMax M4, shared fractional allowance. Wallet top-ups $10–500 bypass short/weekly windows; advertised no expiry and 60 concurrent requests.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22"
+    },
+    {
+      "id": "gateway",
+      "source": "privacy",
+      "summary": "Gateway declares no content retention/training; upstream retention table differs by model. Billing metadata retained.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22"
+    }
+  ]
+}

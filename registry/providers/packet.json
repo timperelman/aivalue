@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "packet",
+  "name": "Packet.ai",
+  "website": "https://packet.ai/token-factory-free",
+  "category": "hosted",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported temporary free inference until Dec 16."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

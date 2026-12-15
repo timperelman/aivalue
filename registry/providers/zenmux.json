@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "zenmux",
+  "name": "ZenMux",
+  "website": "https://zenmux.ai/pricing",
+  "category": "gateway",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported $20."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

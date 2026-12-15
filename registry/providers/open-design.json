@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "id": "open-design",
+  "name": "OpenDesign Go",
+  "website": "https://go.open-design.ai/",
+  "category": "subscription",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported $8 introductory month, $10 regular; Flash Eco $220, Flash $120, V4 Pro $60, M4 $60, GLM Flash $60, GPT Luna $15 allowances; route privacy unresolved."
+  },
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://go.open-design.ai/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Year-end banner and introductory offer"
+    }
+  ],
+  "plans": [],
+  "routes": [],
+  "offers": [
+    {
+      "id": "first-month",
+      "source": "home",
+      "summary": "$8 first month; up to $220 advertised usage on Flash Eco. Exact expiry not established; countdown is not a reliable absolute date.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-18",
+      "effective_until": null
+    }
+  ],
+  "observations": [
+    {
+      "id": "top-up",
+      "source": "home",
+      "summary": "Page advertises 50% first top-up bonus and year-end sale up to 60% off; conditions unresolved.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22"
+    }
+  ]
+}

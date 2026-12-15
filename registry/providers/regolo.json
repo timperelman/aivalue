@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "regolo",
+  "name": "Regolo",
+  "website": "https://regolo.ai/",
+  "category": "regional",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Italy, declared ZDR reported."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

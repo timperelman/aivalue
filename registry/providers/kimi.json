@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "kimi",
+  "name": "Kimi",
+  "website": "https://www.kimi.com/",
+  "category": "model-lab",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported $19."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

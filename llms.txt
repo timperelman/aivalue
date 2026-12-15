@@ -1,0 +1,16 @@
+# AIValue
+
+> Versioned public inference-market intelligence. Read only task-relevant records. Provider declarations are not operational qualification.
+
+- [README](README.md): scope and navigation
+- [Agent instructions](AGENTS.md): update rules
+- [Methodology](docs/methodology.md): semantics, evidence and temporal rules
+- [Provider catalogue](docs/comparisons/providers.md): discovery index and individual record links
+- [Privacy](docs/comparisons/privacy.md): route-level retention/training/cache
+- [Prices](docs/comparisons/subscriptions.md): documented plans
+- [Promotions](docs/comparisons/promotions.md): dated and uncertain offers
+- [JSONL](dist/providers.jsonl): one provider per line
+- [JSON](dist/registry.json): aggregate snapshot
+- [Discovery sources](registry/discovery-sources.json): incremental research
+- [Unverified promotion leads](registry/promotion-leads.json): recheck official terms
+- [Schema](schemas/provider.schema.json): structural interface

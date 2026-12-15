@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "novita",
+  "name": "Novita",
+  "website": "https://novita.ai/",
+  "category": "hosted",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Route qualification needed."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

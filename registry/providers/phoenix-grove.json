@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "phoenix-grove",
+  "name": "Phoenix Grove",
+  "website": "https://api.pgsgrove.com/plan/",
+  "category": "subscription",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported $4, bankable allowance; retention exceptions."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

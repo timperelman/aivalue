@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "id": "cql",
+  "name": "Canada Quant Labs",
+  "website": "https://cql.ca/",
+  "category": "hosted",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "CAD welcome credit, Canadian inference, Digby and DeepSeek."
+  },
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://cql.ca/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "API pricing and welcome credit"
+    },
+    {
+      "id": "privacy",
+      "url": "https://cql.ca/privacy.html",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "2026-12-14 policy, section 2"
+    }
+  ],
+  "plans": [],
+  "routes": [
+    {
+      "id": "core-api",
+      "source": "privacy",
+      "model": "core LLM/multimodal inference",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "volatile_kv",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Chat Completions, Responses, Completions. Volatile shared KV caching; operational metadata retained; optional external web tools disclose query/URL externally and are excluded. Dedicated isolation or disabled cache requires separate arrangement.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "effective_until": null
+    }
+  ],
+  "offers": [
+    {
+      "id": "welcome",
+      "source": "home",
+      "summary": "CAD 20 welcome credit after verified email; no expiry stated.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-18",
+      "effective_until": null
+    }
+  ],
+  "observations": [
+    {
+      "id": "api",
+      "source": "home",
+      "summary": "OpenAI-compatible API on Canadian GPUs; Digby-Dart-1 and DeepSeek V4.1 Flash 1214. Digby advertises CAD 0.14/M input, 0.70/M output, 0.007/M cached reads, 0.14/M cache writes; 1,048,576 context.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22"
+    }
+  ]
+}

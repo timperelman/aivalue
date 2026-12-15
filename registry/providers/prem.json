@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "prem",
+  "name": "Prem AI",
+  "website": "https://www.premai.io/",
+  "category": "confidential",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Confidential GPU lead."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

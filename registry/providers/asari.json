@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "asari",
+  "name": "Asari AI",
+  "website": null,
+  "category": "hosted",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Prior free credit reportedly exhausted; official identity URL unresolved."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

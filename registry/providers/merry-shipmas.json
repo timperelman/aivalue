@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "merry-shipmas",
+  "name": "Merry Shipmas",
+  "website": "https://app.merryshipmas.com/",
+  "category": "grant",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported hackathon API credits; not inference provider."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

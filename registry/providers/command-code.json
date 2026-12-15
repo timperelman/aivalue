@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "command-code",
+  "name": "Command Code",
+  "website": "https://commandcode.ai/pricing",
+  "category": "subscription",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported $1 entry; privacy route-dependent."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

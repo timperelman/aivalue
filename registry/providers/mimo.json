@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "mimo",
+  "name": "Xiaomi MiMo",
+  "website": "https://mimo.mi.com/platform/token-plan",
+  "category": "model-lab",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported $6 coding token plan; autonomous noncoding restrictions."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

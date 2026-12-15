@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "parasail",
+  "name": "Parasail",
+  "website": "https://www.parasail.io/",
+  "category": "distributed",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Route qualification needed."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

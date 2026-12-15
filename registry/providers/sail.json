@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0.0",
+  "id": "sail",
+  "name": "Sail Research",
+  "website": "https://www.sailresearch.com/",
+  "category": "hosted",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported $5 monthly free credit; agent workloads, API ZDR/no training to verify."
+  },
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.sailresearch.com/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Products and model listings"
+    }
+  ],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": [
+    {
+      "id": "products",
+      "source": "home",
+      "summary": "Pay-per-token open models and elastic execution VMs; no price or free-credit assertion verified on this page.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22"
+    }
+  ]
+}

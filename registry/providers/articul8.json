@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "articul8",
+  "name": "Articul8 Bivia",
+  "website": "https://www.articul8.ai/bivia",
+  "category": "hosted",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported 1B launch tokens for first 10,000; specialized model."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}
