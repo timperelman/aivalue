@@ -454,7 +454,32 @@
             }
           }
         }
-      ]
+      ],
+      "quota_policy": {
+        "source": "go",
+        "version": "documented-2026-12-15",
+        "basis": "opencode-vendor-list",
+        "windows": {
+          "month": [
+            1,
+            1
+          ],
+          "week": [
+            1,
+            2
+          ],
+          "short": [
+            1,
+            5
+          ]
+        },
+        "window_semantics": {
+          "month": "billing_period",
+          "week": "monday_00_utc",
+          "short": "5h_from_first_use"
+        },
+        "account_rules_required": true
+      }
     },
     {
       "id": "go-plus",
@@ -884,7 +909,32 @@
             }
           }
         }
-      ]
+      ],
+      "quota_policy": {
+        "source": "go",
+        "version": "documented-2026-12-15",
+        "basis": "opencode-vendor-list",
+        "windows": {
+          "month": [
+            1,
+            1
+          ],
+          "week": [
+            1,
+            2
+          ],
+          "short": [
+            1,
+            5
+          ]
+        },
+        "window_semantics": {
+          "month": "billing_period",
+          "week": "monday_00_utc",
+          "short": "5h_from_first_use"
+        },
+        "account_rules_required": true
+      }
     },
     {
       "id": "teams",

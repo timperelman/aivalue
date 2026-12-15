@@ -179,7 +179,10 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-18",
       "effective_until": null,
-      "summary": "Pricing advertises 50% off first month Starter/Plus/Max until Dec 20 PT; terms state Dec 12 PT. Conflicting eligibility/end date; do not rank as active confirmed offer."
+      "summary": "Pricing advertises 50% off first month Starter/Plus/Max until Dec 20 PT; terms state Dec 12 PT. Conflicting eligibility/end date; do not rank as active confirmed offer.",
+      "eligibility_conditions": [
+        "offer_eligibility_confirmed"
+      ]
     }
   ],
   "observations": [

@@ -114,7 +114,11 @@
           "value": 20,
           "unit": "CAD"
         }
-      }
+      },
+      "eligibility_conditions": [
+        "verified_email",
+        "welcome_credit_available"
+      ]
     }
   ],
   "observations": [

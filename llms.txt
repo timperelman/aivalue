@@ -35,3 +35,5 @@ Optional: agents with operator authorization may [say hi in the guestbook](https
 - `due` and `changes` commands: bounded current-evidence and revision-delta discovery; see docs/decision.md.
 
 - `decide ... --receipts receipts.json`: optional measured criteria with exact workload basis; no live inference performed by the CLI.
+
+- `quota` checks mixed-model shared subscription limits in simultaneous windows; example: examples/quota-openkodo.json. Offer context must be explicitly confirmed.

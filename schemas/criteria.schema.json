@@ -127,6 +127,15 @@
     },
     "preference": {
       "const": "lexicographic"
+    },
+    "offer_context": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": {
+          "type": "boolean"
+        }
+      }
     }
   }
 }

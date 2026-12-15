@@ -34,7 +34,10 @@
           "value": 100000000,
           "unit": "token"
         }
-      }
+      },
+      "eligibility_conditions": [
+        "offer_eligibility_confirmed"
+      ]
     }
   ],
   "observations": [

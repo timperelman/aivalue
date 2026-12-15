@@ -91,7 +91,11 @@
           "value": 29.9,
           "unit": "EUR/month"
         }
-      }
+      },
+      "eligibility_conditions": [
+        "new_eligible_signup",
+        "checkout_terms_confirmed"
+      ]
     }
   ],
   "observations": [
