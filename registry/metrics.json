@@ -1,0 +1,281 @@
+{
+  "schema_version": "1.0.0",
+  "definitions": {
+    "provider.id": {
+      "type": "string",
+      "units": [
+        "category"
+      ],
+      "definition": "Documented provider.id; scope-specific, unknown not a value."
+    },
+    "provider.category": {
+      "type": "string",
+      "units": [
+        "category"
+      ],
+      "definition": "Documented provider.category; scope-specific, unknown not a value."
+    },
+    "plan.id": {
+      "type": "string",
+      "units": [
+        "category"
+      ],
+      "definition": "Documented plan.id; scope-specific, unknown not a value."
+    },
+    "plan.mechanism": {
+      "type": "string",
+      "units": [
+        "category"
+      ],
+      "definition": "Documented plan.mechanism; scope-specific, unknown not a value."
+    },
+    "route.model": {
+      "type": "string",
+      "units": [
+        "category"
+      ],
+      "definition": "Documented route.model; scope-specific, unknown not a value."
+    },
+    "route.retention": {
+      "type": "string",
+      "units": [
+        "category"
+      ],
+      "definition": "Documented route.retention; scope-specific, unknown not a value."
+    },
+    "route.training": {
+      "type": "string",
+      "units": [
+        "category"
+      ],
+      "definition": "Documented route.training; scope-specific, unknown not a value."
+    },
+    "route.cache": {
+      "type": "string",
+      "units": [
+        "category"
+      ],
+      "definition": "Documented route.cache; scope-specific, unknown not a value."
+    },
+    "route.automated_use": {
+      "type": "string",
+      "units": [
+        "category"
+      ],
+      "definition": "Documented route.automated_use; scope-specific, unknown not a value."
+    },
+    "route.attestation": {
+      "type": "string",
+      "units": [
+        "category"
+      ],
+      "definition": "Documented route.attestation; scope-specific, unknown not a value."
+    },
+    "offer.id": {
+      "type": "string",
+      "units": [
+        "category"
+      ],
+      "definition": "Documented offer.id; scope-specific, unknown not a value."
+    },
+    "plan.price": {
+      "type": "number",
+      "units": [
+        "currency/period"
+      ],
+      "definition": "Posted fee only, excludes usage and taxes unless stated."
+    },
+    "offer.expiry_known": {
+      "type": "boolean",
+      "units": [
+        "boolean"
+      ],
+      "definition": "Absolute campaign end date known; not account eligibility."
+    },
+    "workload.uncached_text_cost": {
+      "type": "number",
+      "units": [
+        "currency"
+      ],
+      "definition": "Uncached input/output cost only; excludes other charges."
+    },
+    "plan.metric.reserved_hours_daily": {
+      "type": "number",
+      "units": [
+        "hour/day"
+      ],
+      "definition": "reserved hours daily; see source and scope.",
+      "basis_required": false
+    },
+    "plan.metric.concurrency": {
+      "type": "number",
+      "units": [
+        "request",
+        "task"
+      ],
+      "definition": "concurrency; see source and scope.",
+      "basis_required": false
+    },
+    "plan.metric.input_rate": {
+      "type": "number",
+      "units": [
+        "CAD/Mtoken"
+      ],
+      "definition": "input rate; see source and scope.",
+      "basis_required": false
+    },
+    "plan.metric.output_rate": {
+      "type": "number",
+      "units": [
+        "CAD/Mtoken"
+      ],
+      "definition": "output rate; see source and scope.",
+      "basis_required": false
+    },
+    "plan.metric.cached_input_rate": {
+      "type": "number",
+      "units": [
+        "CAD/Mtoken"
+      ],
+      "definition": "cached input rate; see source and scope.",
+      "basis_required": false
+    },
+    "plan.metric.cache_write_rate": {
+      "type": "number",
+      "units": [
+        "CAD/Mtoken"
+      ],
+      "definition": "cache write rate; see source and scope.",
+      "basis_required": false
+    },
+    "plan.metric.context_tokens": {
+      "type": "number",
+      "units": [
+        "token"
+      ],
+      "definition": "context tokens; see source and scope.",
+      "basis_required": false
+    },
+    "plan.metric.tool_calling": {
+      "type": "boolean",
+      "units": [
+        "boolean"
+      ],
+      "definition": "tool calling; see source and scope.",
+      "basis_required": false
+    },
+    "offer.metric.welcome_credit": {
+      "type": "number",
+      "units": [
+        "CAD",
+        "USD"
+      ],
+      "definition": "welcome credit; see source and scope.",
+      "basis_required": false
+    },
+    "offer.metric.welcome_tokens": {
+      "type": "number",
+      "units": [
+        "token"
+      ],
+      "definition": "welcome tokens; see source and scope.",
+      "basis_required": false
+    },
+    "plan.metric.weekly_weighted_input": {
+      "type": "number",
+      "units": [
+        "weighted_token/week"
+      ],
+      "definition": "weekly weighted input; see source and scope.",
+      "basis_required": true
+    },
+    "link.metric.weekly_vendor_allowance": {
+      "type": "number",
+      "units": [
+        "vendor_list_USD/week"
+      ],
+      "definition": "Provider-specific advertised usage equivalent, not cash, fixed tokens or comparable across unverified price bases.",
+      "basis_required": true
+    },
+    "link.metric.short_vendor_allowance": {
+      "type": "number",
+      "units": [
+        "vendor_list_USD/5h"
+      ],
+      "definition": "Provider-specific advertised usage equivalent, not cash, fixed tokens or comparable across unverified price bases.",
+      "basis_required": true
+    },
+    "link.metric.credit_multiplier": {
+      "type": "number",
+      "units": [
+        "fraction"
+      ],
+      "definition": "credit multiplier; see source and scope.",
+      "basis_required": true
+    },
+    "plan.metric.window_5h_fraction": {
+      "type": "number",
+      "units": [
+        "fraction"
+      ],
+      "definition": "window 5h fraction; see source and scope.",
+      "basis_required": false
+    },
+    "plan.metric.window_week_fraction": {
+      "type": "number",
+      "units": [
+        "fraction"
+      ],
+      "definition": "window week fraction; see source and scope.",
+      "basis_required": false
+    },
+    "plan.metric.usage_scope": {
+      "type": "string",
+      "units": [
+        "category"
+      ],
+      "definition": "usage scope; see source and scope.",
+      "basis_required": false
+    },
+    "link.metric.monthly_vendor_allowance": {
+      "type": "number",
+      "units": [
+        "vendor_list_USD/month"
+      ],
+      "definition": "Provider-specific advertised usage equivalent, not cash, fixed tokens or comparable across unverified price bases.",
+      "basis_required": true
+    },
+    "plan.metric.credit_regeneration": {
+      "type": "string",
+      "units": [
+        "category"
+      ],
+      "definition": "credit regeneration; see source and scope.",
+      "basis_required": false
+    },
+    "route.metric.processing_region": {
+      "type": "string",
+      "units": [
+        "category"
+      ],
+      "definition": "processing region; see source and scope.",
+      "basis_required": false
+    },
+    "offer.metric.intro_monthly_price": {
+      "type": "number",
+      "units": [
+        "EUR/month"
+      ],
+      "definition": "intro monthly price; see source and scope.",
+      "basis_required": false
+    },
+    "offer.metric.regular_monthly_price": {
+      "type": "number",
+      "units": [
+        "EUR/month"
+      ],
+      "definition": "regular monthly price; see source and scope.",
+      "basis_required": false
+    }
+  }
+}

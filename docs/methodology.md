@@ -20,3 +20,5 @@ A fresh consumer can locate relevant providers, differentiate claims from leads,
 
 ## Decision and contribution interfaces
 See [decision guide](decision.md) for generic typed criteria and conditional Pareto selection. See [contribution guide](../CONTRIBUTING.md) for low-friction updates. No blanket approval, unsupported eligibility or universal ranking.
+
+Metric definitions and units are in registry/metrics.json; provider-specific usage credits carry separate bases. `effective_from` is inclusive, `review_after` and `effective_until` exclusive. Scope classification is documentary or unresolved; non-inference catalogue entries are not silently deleted.

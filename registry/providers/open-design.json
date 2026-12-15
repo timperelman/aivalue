@@ -16,10 +16,234 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Year-end banner and introductory offer"
+    },
+    {
+      "id": "billing",
+      "url": "https://open-design.ai/help/billing/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Regular monthly price table, shared credits and concurrency, model multipliers, reset windows"
+    },
+    {
+      "id": "model-directory",
+      "url": "https://go.open-design.ai/models/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Directory API and provider ZDR declaration"
     }
   ],
-  "plans": [],
-  "routes": [],
+  "plans": [
+    {
+      "id": "go",
+      "source": "billing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "10",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Regular monthly price excluding promotions/annual discounts; shared workspace credits and task limit. Coding Plan window caps and multipliers vary by model; higher tiers may draw Top Model Credits.",
+      "route_ids": [
+        "deepseek-v4-1-flash-eco",
+        "deepseek-v4-1-flash",
+        "glm-5-3-flash",
+        "mimo-v2-6-flash"
+      ],
+      "metrics": {
+        "concurrency": {
+          "value": 10,
+          "unit": "task"
+        }
+      },
+      "route_metrics": [
+        {
+          "id": "window-deepseek-v4-1-flash-eco",
+          "route_id": "deepseek-v4-1-flash-eco",
+          "source": "billing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "weekly_vendor_allowance": {
+              "value": 55,
+              "unit": "vendor_list_USD/week",
+              "basis": "open-design-coding-v1"
+            },
+            "short_vendor_allowance": {
+              "value": 18,
+              "unit": "vendor_list_USD/5h",
+              "basis": "open-design-coding-v1"
+            },
+            "credit_multiplier": {
+              "value": 0.27,
+              "unit": "fraction",
+              "basis": "open-design-coding-v1"
+            }
+          }
+        },
+        {
+          "id": "window-deepseek-v4-1-flash",
+          "route_id": "deepseek-v4-1-flash",
+          "source": "billing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "weekly_vendor_allowance": {
+              "value": 30,
+              "unit": "vendor_list_USD/week",
+              "basis": "open-design-coding-v1"
+            },
+            "short_vendor_allowance": {
+              "value": 10,
+              "unit": "vendor_list_USD/5h",
+              "basis": "open-design-coding-v1"
+            },
+            "credit_multiplier": {
+              "value": 0.5,
+              "unit": "fraction",
+              "basis": "open-design-coding-v1"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "go-plus",
+      "source": "billing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "20",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Regular monthly price excluding promotions/annual discounts; shared workspace credits and task limit. Coding Plan window caps and multipliers vary by model; higher tiers may draw Top Model Credits.",
+      "route_ids": [
+        "deepseek-v4-1-flash-eco",
+        "deepseek-v4-1-flash",
+        "glm-5-3-flash",
+        "mimo-v2-6-flash"
+      ],
+      "metrics": {
+        "concurrency": {
+          "value": 20,
+          "unit": "task"
+        }
+      }
+    },
+    {
+      "id": "go-pro",
+      "source": "billing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "100",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Regular monthly price excluding promotions/annual discounts; shared workspace credits and task limit. Coding Plan window caps and multipliers vary by model; higher tiers may draw Top Model Credits.",
+      "route_ids": [
+        "deepseek-v4-1-flash-eco",
+        "deepseek-v4-1-flash",
+        "glm-5-3-flash",
+        "mimo-v2-6-flash"
+      ],
+      "metrics": {
+        "concurrency": {
+          "value": 30,
+          "unit": "task"
+        }
+      }
+    },
+    {
+      "id": "go-max",
+      "source": "billing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "200",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Regular monthly price excluding promotions/annual discounts; shared workspace credits and task limit. Coding Plan window caps and multipliers vary by model; higher tiers may draw Top Model Credits.",
+      "route_ids": [
+        "deepseek-v4-1-flash-eco",
+        "deepseek-v4-1-flash",
+        "glm-5-3-flash",
+        "mimo-v2-6-flash"
+      ],
+      "metrics": {
+        "concurrency": {
+          "value": 50,
+          "unit": "task"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "deepseek-v4-1-flash-eco",
+      "model": "DeepSeek V4.1 Flash Eco",
+      "source": "model-directory",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Gateway declares content not logged; upstream training, safety exceptions and exact version/fallback not independently resolved.",
+      "effective_until": null
+    },
+    {
+      "id": "deepseek-v4-1-flash",
+      "model": "DeepSeek V4.1 Flash",
+      "source": "model-directory",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Gateway declares content not logged; upstream training, safety exceptions and exact version/fallback not independently resolved.",
+      "effective_until": null
+    },
+    {
+      "id": "glm-5-3-flash",
+      "model": "GLM-5.3 Flash",
+      "source": "model-directory",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Gateway declares content not logged; upstream training, safety exceptions and exact version/fallback not independently resolved.",
+      "effective_until": null
+    },
+    {
+      "id": "mimo-v2-6-flash",
+      "model": "MiMo V2.6 Flash",
+      "source": "model-directory",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Gateway declares content not logged; upstream training, safety exceptions and exact version/fallback not independently resolved.",
+      "effective_until": null
+    }
+  ],
   "offers": [
     {
       "id": "first-month",
@@ -29,6 +253,21 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-18",
       "effective_until": null
+    },
+    {
+      "id": "starter-credit",
+      "source": "billing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-18",
+      "effective_until": null,
+      "summary": "New default workspace only: one-time $0.50 starter credit, valid three days from activation; existing/extra workspaces excluded. No fixed campaign end stated.",
+      "metrics": {
+        "welcome_credit": {
+          "value": 0.5,
+          "unit": "USD"
+        }
+      }
     }
   ],
   "observations": [
@@ -40,5 +279,6 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22"
     }
-  ]
+  ],
+  "decision_scope": "inference_candidate"
 }

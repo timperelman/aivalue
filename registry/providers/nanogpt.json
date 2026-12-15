@@ -9,9 +9,70 @@
     "status": "unverified_lead",
     "summary": "Reported $12/month, selectable ZDR/TEE."
   },
-  "sources": [],
-  "plans": [],
-  "routes": [],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://nano-gpt.com/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Pro pricing, weekly weighted inputs, excluded paid models, deposits"
+    },
+    {
+      "id": "privacy-current",
+      "url": "https://nano-gpt.com/privacy",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Routing, retention and TEE measurement qualifications"
+    }
+  ],
+  "plans": [
+    {
+      "id": "pro",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "12",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "60M weighted input tokens/week, cached inputs count fully, 2x on listed models including MiniMax M4; included-model outputs free; specific provider selection and many closed models billed separately; reset Monday UTC. Exact included route privacy not established.",
+      "metrics": {
+        "weekly_weighted_input": {
+          "value": 60000000,
+          "unit": "weighted_token/week",
+          "basis": "nanogpt-pro-v1"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "deepseek-v4-1-flash-1017-uncensored-tee",
+      "model": "DeepSeek V4.1 Flash 1017 Uncensored TEE",
+      "source": "privacy-current",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Provider describes quote validation against host-provided measurement, not independently reproduced. Exact retention/training and subscription inclusion not established.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": []
+  "observations": [
+    {
+      "id": "deposit",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Initial card minimum $1; subsequent card minimum $5; crypto from $0.10; taxes/spreads/fees depend on checkout."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

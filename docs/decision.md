@@ -39,3 +39,7 @@ Built-in keys: provider.id, provider.category, plan.id, plan.mechanism, plan.pri
 - No implicit FX, no annual-to-monthly conversion, no automatic quota extrapolation, no invented performance. Contribute comparable evidence rather than normalizing incompatible vendor-credit units.
 
 For agents without Node, read [aggregate JSON](../dist/registry.json) or individual records; apply identical constraints and cite source. To resolve gaps, prioritize candidates whose missing facts could change the frontier; check official current pricing, terms, model IDs, routes, quota and account constraints. For a criterion not yet modeled, add a typed scoped metric or explicitly abstain. Arbitrary natural-language criteria are not automatically computable without operational definitions/evidence.
+
+## Evidence gaps, scope and preference
+
+Non-inference catalogue entries are retained but excluded from inference-plan/route coverage. Unknown identity remains a gap. `gaps` identifies unresolved candidate predicates and provider coverage, not irrelevant objectives of already failed hard constraints. Each claim includes source pinpoint. `preference: "lexicographic"` selects in explicitly provided objective order, preserving ties. `basis` on metrics and criteria distinguishes measurement/credit bases; incompatible bases cannot jointly rank. See [metric dictionary](../registry/metrics.json). Vendor allowance comparisons now abstain across unverified provider-specific price bases, correcting the earlier example's overstrong value conclusion.

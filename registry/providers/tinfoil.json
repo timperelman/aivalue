@@ -9,9 +9,50 @@
     "status": "unverified_lead",
     "summary": "Attested CPU/GPU enclave lead."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "privacy",
+      "url": "https://tinfoil.sh/privacy",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Section 2: inference API content, enclave cache and auxiliary services"
+    },
+    {
+      "id": "faq",
+      "url": "https://tinfoil.sh/security-and-privacy-faq",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Attestation scope and admitted enclave set"
+    }
+  ],
   "plans": [],
-  "routes": [],
+  "routes": [
+    {
+      "id": "inference-api",
+      "model": "Secure enclave inference API (model-specific pricing unresolved)",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "volatile_kv",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Provider states prompts/responses not retained after response; temporary prefix state inside encrypted enclave memory, evicted over time, not persistent across restart. Optional chat/auxiliary tools excluded; attestation not verified by AIValue.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": []
+  "observations": [
+    {
+      "id": "attestation",
+      "source": "faq",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Provider documents verification of boot software, inference server, weights, GPU and request encryption key. Client verification remains necessary."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

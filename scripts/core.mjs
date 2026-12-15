@@ -1,4 +1,4 @@
-import {validateDecisionData} from "./decision.mjs";
+import {validateDecisionData,freshForDecision} from "./decision.mjs";
 export function validate(records){
  const errors=[],ids=new Set();
  const fail=(p,m)=>errors.push(`${p}: ${m}`);
@@ -16,6 +16,7 @@ export function validate(records){
    for(const c of p[kind]){
     if(typeof c.id!=="string"||!c.id||keys.has(c.id))fail(p.id,"duplicate/invalid "+kind+" ID");keys.add(c.id);
     if(!sources.has(c.source)||c.evidence!=="provider_declaration"||!date(c.observed_at)||!date(c.review_after)||c.review_after<c.observed_at)fail(p.id,"invalid evidence "+c.id);
+    if(c.effective_from!=null&&(!date(c.effective_from)||(c.effective_until!=null&&c.effective_from>=c.effective_until)))fail(p.id,"invalid effective start "+c.id);
     if(c.effective_until!=null&&(!date(c.effective_until)||c.effective_until<=c.observed_at))fail(p.id,"invalid expiry "+c.id);
     if(kind==="plans"&&(!/^[A-Z]{3}$/.test(c.currency)||!(c.period==="usage"?c.amount===null:typeof c.amount==="string"&&/^(0|[1-9]\d*)(\.\d{1,2})?$/.test(c.amount)&&["month","member_month"].includes(c.period))))fail(p.id,"invalid price "+c.id);
     if(kind==="routes"&&(!["declared_zero","retained","unknown"].includes(c.retention)||!["prohibited","permitted","unknown"].includes(c.training)||!["unknown","volatile_kv","persistent_possible","none"].includes(c.cache)||!["unknown","permitted","restricted","prohibited"].includes(c.automated_use)||!["unknown","provider_claimed","client_verified"].includes(c.attestation)||!c.model))fail(p.id,"invalid route "+c.id);
@@ -25,7 +26,7 @@ export function validate(records){
  return errors.concat(validateDecisionData(records));
 }
 
-export function fresh(c,asOf){return c.observed_at<=asOf&&asOf<c.review_after&&(c.effective_until==null||asOf<c.effective_until)}
+export function fresh(c,asOf){return freshForDecision(c,asOf)}
 
 export function query(records,opts){
  const out=[];

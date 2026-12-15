@@ -80,6 +80,9 @@
           },
           "unit": {
             "type": "string"
+          },
+          "basis": {
+            "type": "string"
           }
         }
       }
@@ -105,9 +108,15 @@
           },
           "unit": {
             "type": "string"
+          },
+          "basis": {
+            "type": "string"
           }
         }
       }
+    },
+    "preference": {
+      "const": "lexicographic"
     }
   }
 }

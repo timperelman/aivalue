@@ -17,3 +17,4 @@ Snapshot: 2026-12-15. Provider declarations, not independent assurance. Stale cl
 | Canada Quant Labs | CAD 20 welcome credit after verified email; no expiry stated. | [source](https://cql.ca/) |
 | Dahl Inference / GONKA | First 100M tokens advertised free. | [source](https://inference.dahl.global/) |
 | OpenDesign Go | $8 first month; up to $220 advertised usage on Flash Eco. Exact expiry not established; countdown is not a reliable absolute date. | [source](https://go.open-design.ai/) |
+| OpenDesign Go | New default workspace only: one-time $0.50 starter credit, valid three days from activation; existing/extra workspaces excluded. No fixed campaign end stated. | [source](https://open-design.ai/help/billing/) |

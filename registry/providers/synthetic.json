@@ -16,9 +16,96 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "API privacy and infrastructure"
+    },
+    {
+      "id": "pricing",
+      "url": "https://synthetic.new/pricing?initial=usage",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Plan cards; one subscription for every model"
+    },
+    {
+      "id": "model-pricing",
+      "url": "https://synthetic.new/pricing/models",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Model rates; usage-based and discounted subscription"
     }
   ],
-  "plans": [],
+  "plans": [
+    {
+      "id": "go",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "9",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Shared regenerating credits; optional additional usage at API price. Exact model availability and scope must be resolved per model; no inferred link.",
+      "metrics": {
+        "credit_regeneration": {
+          "value": "continuous_weekly",
+          "unit": "category"
+        }
+      }
+    },
+    {
+      "id": "standard",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "30",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Shared regenerating credits; optional additional usage at API price. Exact model availability and scope must be resolved per model; no inferred link.",
+      "metrics": {
+        "credit_regeneration": {
+          "value": "continuous_weekly",
+          "unit": "category"
+        }
+      }
+    },
+    {
+      "id": "big",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "90",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Shared regenerating credits; optional additional usage at API price. Exact model availability and scope must be resolved per model; no inferred link.",
+      "metrics": {
+        "credit_regeneration": {
+          "value": "continuous_weekly",
+          "unit": "category"
+        }
+      }
+    },
+    {
+      "id": "bigger",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "300",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Shared regenerating credits; optional additional usage at API price. Exact model availability and scope must be resolved per model; no inferred link.",
+      "metrics": {
+        "credit_regeneration": {
+          "value": "continuous_weekly",
+          "unit": "category"
+        }
+      }
+    }
+  ],
   "routes": [],
   "offers": [],
   "observations": [
@@ -29,6 +116,15 @@
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22"
+    },
+    {
+      "id": "model-billing",
+      "source": "model-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Usage-based billing and subscription discounted debit rates differ by model; no assumption of fixed token count."
     }
-  ]
+  ],
+  "decision_scope": "inference_candidate"
 }

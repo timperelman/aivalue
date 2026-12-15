@@ -17,7 +17,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -34,7 +35,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -51,7 +53,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -68,7 +71,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -85,7 +89,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -102,7 +107,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -122,20 +128,38 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "Unlimited plans and FAQ"
+        },
+        {
+          "id": "models",
+          "url": "https://www.cheapestinference.com/docs/getting-started/models/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Pool tables; monthly and annual billing distinction; live model list"
+        },
+        {
+          "id": "privacy",
+          "url": "https://cheapestinference.com/docs/privacy/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Prompts and completions; What we log; Data retention"
         }
       ],
       "plans": [
         {
           "id": "core",
-          "source": "pools",
+          "source": "models",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
           "amount": "22",
           "currency": "USD",
           "period": "month",
           "mechanism": "reserved",
-          "details": "One daily 8-hour block, one request at a time, no token ceiling during block; models: DeepSeek V4.1 Flash, MiMo V2.6 Flash",
-          "evidence": "provider_declaration",
-          "observed_at": "2026-12-15",
-          "review_after": "2026-12-22",
+          "details": "Monthly core pool. Core varies $22–26 by block. Eight-hour reservation, single request at a time; no token cap within purchased block. Availability/seat/actual throughput not verified.",
+          "route_ids": [
+            "deepseek-v4-1-flash",
+            "mimo-v2-6-flash"
+          ],
           "metrics": {
             "reserved_hours_daily": {
               "value": 8,
@@ -149,15 +173,19 @@
         },
         {
           "id": "frontier",
-          "source": "pools",
+          "source": "models",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
           "amount": "71",
           "currency": "USD",
           "period": "month",
           "mechanism": "reserved",
-          "details": "One daily 8-hour block, one request at a time, no token ceiling during block; models: GLM 5.3, MiniMax M3",
-          "evidence": "provider_declaration",
-          "observed_at": "2026-12-15",
-          "review_after": "2026-12-22",
+          "details": "Monthly frontier pool. Eight-hour reservation, single request at a time; no token cap within purchased block. Availability/seat/actual throughput not verified.",
+          "route_ids": [
+            "glm-5-3",
+            "minimax-m3"
+          ],
           "metrics": {
             "reserved_hours_daily": {
               "value": 8,
@@ -171,15 +199,19 @@
         },
         {
           "id": "flagship",
-          "source": "pools",
+          "source": "models",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
           "amount": "199",
           "currency": "USD",
           "period": "month",
           "mechanism": "reserved",
-          "details": "One daily 8-hour block, one request at a time, no token ceiling during block; models: Kimi K3.1 Pro, Qwen3.8 Max",
-          "evidence": "provider_declaration",
-          "observed_at": "2026-12-15",
-          "review_after": "2026-12-22",
+          "details": "Monthly flagship pool. Eight-hour reservation, single request at a time; no token cap within purchased block. Availability/seat/actual throughput not verified.",
+          "route_ids": [
+            "kimi-k3-1-pro",
+            "qwen3-8-max"
+          ],
           "metrics": {
             "reserved_hours_daily": {
               "value": 8,
@@ -192,9 +224,101 @@
           }
         }
       ],
-      "routes": [],
+      "routes": [
+        {
+          "id": "deepseek-v4-1-flash",
+          "model": "DeepSeek V4.1 Flash",
+          "source": "privacy",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "retention": "unknown",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Policy says in-memory content discarded, but rare request portions may be inspected for debugging/security; retention in that exception unspecified. No training and no third-party model hosting declared. Model availability linked by pool documentation.",
+          "effective_until": null
+        },
+        {
+          "id": "mimo-v2-6-flash",
+          "model": "MiMo V2.6 Flash",
+          "source": "privacy",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "retention": "unknown",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Policy says in-memory content discarded, but rare request portions may be inspected for debugging/security; retention in that exception unspecified. No training and no third-party model hosting declared. Model availability linked by pool documentation.",
+          "effective_until": null
+        },
+        {
+          "id": "glm-5-3",
+          "model": "GLM 5.3",
+          "source": "privacy",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "retention": "unknown",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Policy says in-memory content discarded, but rare request portions may be inspected for debugging/security; retention in that exception unspecified. No training and no third-party model hosting declared. Model availability linked by pool documentation.",
+          "effective_until": null
+        },
+        {
+          "id": "minimax-m3",
+          "model": "MiniMax M3",
+          "source": "privacy",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "retention": "unknown",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Policy says in-memory content discarded, but rare request portions may be inspected for debugging/security; retention in that exception unspecified. No training and no third-party model hosting declared. Model availability linked by pool documentation.",
+          "effective_until": null
+        },
+        {
+          "id": "kimi-k3-1-pro",
+          "model": "Kimi K3.1 Pro",
+          "source": "privacy",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "retention": "unknown",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Policy says in-memory content discarded, but rare request portions may be inspected for debugging/security; retention in that exception unspecified. No training and no third-party model hosting declared. Model availability linked by pool documentation.",
+          "effective_until": null
+        },
+        {
+          "id": "qwen3-8-max",
+          "model": "Qwen3.8 Max",
+          "source": "privacy",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "retention": "unknown",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Policy says in-memory content discarded, but rare request portions may be inspected for debugging/security; retention in that exception unspecified. No training and no third-party model hosting declared. Model availability linked by pool documentation.",
+          "effective_until": null
+        }
+      ],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -211,7 +335,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -228,7 +353,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "non_inference_catalogue"
     },
     {
       "schema_version": "1.0.0",
@@ -245,7 +371,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -262,7 +389,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -279,7 +407,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -409,7 +538,8 @@
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22"
         }
-      ]
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -459,7 +589,8 @@
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22"
         }
-      ]
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -476,7 +607,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -493,7 +625,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -527,7 +660,8 @@
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22"
         }
-      ]
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -544,7 +678,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -561,7 +696,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -578,7 +714,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -595,7 +732,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -612,7 +750,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -629,7 +768,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -646,7 +786,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -663,7 +804,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "non_inference_catalogue"
     },
     {
       "schema_version": "1.0.0",
@@ -680,7 +822,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -745,7 +888,8 @@
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22"
         }
-      ]
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -762,7 +906,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -779,7 +924,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "non_inference_catalogue"
     },
     {
       "schema_version": "1.0.0",
@@ -796,7 +942,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -813,7 +960,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -826,11 +974,72 @@
         "status": "unverified_lead",
         "summary": "Reported $12/month, selectable ZDR/TEE."
       },
-      "sources": [],
-      "plans": [],
-      "routes": [],
+      "sources": [
+        {
+          "id": "pricing",
+          "url": "https://nano-gpt.com/pricing",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Pro pricing, weekly weighted inputs, excluded paid models, deposits"
+        },
+        {
+          "id": "privacy-current",
+          "url": "https://nano-gpt.com/privacy",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Routing, retention and TEE measurement qualifications"
+        }
+      ],
+      "plans": [
+        {
+          "id": "pro",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "12",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "60M weighted input tokens/week, cached inputs count fully, 2x on listed models including MiniMax M4; included-model outputs free; specific provider selection and many closed models billed separately; reset Monday UTC. Exact included route privacy not established.",
+          "metrics": {
+            "weekly_weighted_input": {
+              "value": 60000000,
+              "unit": "weighted_token/week",
+              "basis": "nanogpt-pro-v1"
+            }
+          }
+        }
+      ],
+      "routes": [
+        {
+          "id": "deepseek-v4-1-flash-1017-uncensored-tee",
+          "model": "DeepSeek V4.1 Flash 1017 Uncensored TEE",
+          "source": "privacy-current",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "provider_claimed",
+          "details": "Provider describes quote validation against host-provided measurement, not independently reproduced. Exact retention/training and subscription inclusion not established.",
+          "effective_until": null
+        }
+      ],
       "offers": [],
-      "observations": []
+      "observations": [
+        {
+          "id": "deposit",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Initial card minimum $1; subsequent card minimum $5; crypto from $0.10; taxes/spreads/fees depend on checkout."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -847,7 +1056,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -864,7 +1074,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -881,7 +1092,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -898,7 +1110,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -915,7 +1128,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -935,10 +1149,234 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "Year-end banner and introductory offer"
+        },
+        {
+          "id": "billing",
+          "url": "https://open-design.ai/help/billing/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Regular monthly price table, shared credits and concurrency, model multipliers, reset windows"
+        },
+        {
+          "id": "model-directory",
+          "url": "https://go.open-design.ai/models/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Directory API and provider ZDR declaration"
         }
       ],
-      "plans": [],
-      "routes": [],
+      "plans": [
+        {
+          "id": "go",
+          "source": "billing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "10",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Regular monthly price excluding promotions/annual discounts; shared workspace credits and task limit. Coding Plan window caps and multipliers vary by model; higher tiers may draw Top Model Credits.",
+          "route_ids": [
+            "deepseek-v4-1-flash-eco",
+            "deepseek-v4-1-flash",
+            "glm-5-3-flash",
+            "mimo-v2-6-flash"
+          ],
+          "metrics": {
+            "concurrency": {
+              "value": 10,
+              "unit": "task"
+            }
+          },
+          "route_metrics": [
+            {
+              "id": "window-deepseek-v4-1-flash-eco",
+              "route_id": "deepseek-v4-1-flash-eco",
+              "source": "billing",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "weekly_vendor_allowance": {
+                  "value": 55,
+                  "unit": "vendor_list_USD/week",
+                  "basis": "open-design-coding-v1"
+                },
+                "short_vendor_allowance": {
+                  "value": 18,
+                  "unit": "vendor_list_USD/5h",
+                  "basis": "open-design-coding-v1"
+                },
+                "credit_multiplier": {
+                  "value": 0.27,
+                  "unit": "fraction",
+                  "basis": "open-design-coding-v1"
+                }
+              }
+            },
+            {
+              "id": "window-deepseek-v4-1-flash",
+              "route_id": "deepseek-v4-1-flash",
+              "source": "billing",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "weekly_vendor_allowance": {
+                  "value": 30,
+                  "unit": "vendor_list_USD/week",
+                  "basis": "open-design-coding-v1"
+                },
+                "short_vendor_allowance": {
+                  "value": 10,
+                  "unit": "vendor_list_USD/5h",
+                  "basis": "open-design-coding-v1"
+                },
+                "credit_multiplier": {
+                  "value": 0.5,
+                  "unit": "fraction",
+                  "basis": "open-design-coding-v1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "go-plus",
+          "source": "billing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "20",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Regular monthly price excluding promotions/annual discounts; shared workspace credits and task limit. Coding Plan window caps and multipliers vary by model; higher tiers may draw Top Model Credits.",
+          "route_ids": [
+            "deepseek-v4-1-flash-eco",
+            "deepseek-v4-1-flash",
+            "glm-5-3-flash",
+            "mimo-v2-6-flash"
+          ],
+          "metrics": {
+            "concurrency": {
+              "value": 20,
+              "unit": "task"
+            }
+          }
+        },
+        {
+          "id": "go-pro",
+          "source": "billing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "100",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Regular monthly price excluding promotions/annual discounts; shared workspace credits and task limit. Coding Plan window caps and multipliers vary by model; higher tiers may draw Top Model Credits.",
+          "route_ids": [
+            "deepseek-v4-1-flash-eco",
+            "deepseek-v4-1-flash",
+            "glm-5-3-flash",
+            "mimo-v2-6-flash"
+          ],
+          "metrics": {
+            "concurrency": {
+              "value": 30,
+              "unit": "task"
+            }
+          }
+        },
+        {
+          "id": "go-max",
+          "source": "billing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "200",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Regular monthly price excluding promotions/annual discounts; shared workspace credits and task limit. Coding Plan window caps and multipliers vary by model; higher tiers may draw Top Model Credits.",
+          "route_ids": [
+            "deepseek-v4-1-flash-eco",
+            "deepseek-v4-1-flash",
+            "glm-5-3-flash",
+            "mimo-v2-6-flash"
+          ],
+          "metrics": {
+            "concurrency": {
+              "value": 50,
+              "unit": "task"
+            }
+          }
+        }
+      ],
+      "routes": [
+        {
+          "id": "deepseek-v4-1-flash-eco",
+          "model": "DeepSeek V4.1 Flash Eco",
+          "source": "model-directory",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "retention": "declared_zero",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Gateway declares content not logged; upstream training, safety exceptions and exact version/fallback not independently resolved.",
+          "effective_until": null
+        },
+        {
+          "id": "deepseek-v4-1-flash",
+          "model": "DeepSeek V4.1 Flash",
+          "source": "model-directory",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "retention": "declared_zero",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Gateway declares content not logged; upstream training, safety exceptions and exact version/fallback not independently resolved.",
+          "effective_until": null
+        },
+        {
+          "id": "glm-5-3-flash",
+          "model": "GLM-5.3 Flash",
+          "source": "model-directory",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "retention": "declared_zero",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Gateway declares content not logged; upstream training, safety exceptions and exact version/fallback not independently resolved.",
+          "effective_until": null
+        },
+        {
+          "id": "mimo-v2-6-flash",
+          "model": "MiMo V2.6 Flash",
+          "source": "model-directory",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "retention": "declared_zero",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Gateway declares content not logged; upstream training, safety exceptions and exact version/fallback not independently resolved.",
+          "effective_until": null
+        }
+      ],
       "offers": [
         {
           "id": "first-month",
@@ -948,6 +1386,21 @@
           "observed_at": "2026-12-15",
           "review_after": "2026-12-18",
           "effective_until": null
+        },
+        {
+          "id": "starter-credit",
+          "source": "billing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-18",
+          "effective_until": null,
+          "summary": "New default workspace only: one-time $0.50 starter credit, valid three days from activation; existing/extra workspaces excluded. No fixed campaign end stated.",
+          "metrics": {
+            "welcome_credit": {
+              "value": 0.5,
+              "unit": "USD"
+            }
+          }
         }
       ],
       "observations": [
@@ -959,7 +1412,8 @@
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22"
         }
-      ]
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -1052,7 +1506,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 15,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1066,7 +1521,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 15,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1080,7 +1536,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 15,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1094,7 +1551,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 15,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1108,7 +1566,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 15,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1122,7 +1581,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 15,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1136,7 +1596,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1150,7 +1611,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 15,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1164,7 +1626,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 15,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1178,7 +1641,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1192,7 +1656,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 15,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1206,7 +1671,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 200,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1220,7 +1686,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1234,7 +1701,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1248,7 +1716,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 15,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1262,7 +1731,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 15,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1276,7 +1746,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 20,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1290,7 +1761,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 15,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1304,7 +1776,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1318,7 +1791,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 30,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1332,7 +1806,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1346,7 +1821,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1360,7 +1836,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1374,7 +1851,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 100,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1388,7 +1866,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 100,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             }
@@ -1457,7 +1936,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1471,7 +1951,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1485,7 +1966,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1499,7 +1981,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1513,7 +1996,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1527,7 +2011,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1541,7 +2026,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 120,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1555,7 +2041,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1569,7 +2056,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1583,7 +2071,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 180,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1597,7 +2086,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1611,7 +2101,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 400,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1625,7 +2116,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 240,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1639,7 +2131,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 180,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1653,7 +2146,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1667,7 +2161,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1681,7 +2176,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 80,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1695,7 +2191,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 60,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1709,7 +2206,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 180,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1723,7 +2221,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 90,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1737,7 +2236,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 180,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1751,7 +2251,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 240,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1765,7 +2266,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 120,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1779,7 +2281,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 200,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             },
@@ -1793,7 +2296,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 200,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "opencode-vendor-list"
                 }
               }
             }
@@ -2289,7 +2793,8 @@
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22"
         }
-      ]
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -2356,7 +2861,8 @@
               "metrics": {
                 "monthly_vendor_allowance": {
                   "value": 40,
-                  "unit": "vendor_list_USD/month"
+                  "unit": "vendor_list_USD/month",
+                  "basis": "openkodo-vendor-list"
                 }
               }
             }
@@ -2560,7 +3066,8 @@
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22"
         }
-      ]
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -2577,7 +3084,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2594,7 +3102,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2611,7 +3120,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2628,7 +3138,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2645,7 +3156,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2662,7 +3174,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2679,7 +3192,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2696,7 +3210,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "non_inference_catalogue"
     },
     {
       "schema_version": "1.0.0",
@@ -2713,7 +3228,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2730,7 +3246,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2747,7 +3264,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2764,7 +3282,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2781,7 +3300,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2798,7 +3318,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2815,7 +3336,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2832,7 +3354,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2866,7 +3389,8 @@
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22"
         }
-      ]
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -2883,7 +3407,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2900,7 +3425,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2917,7 +3443,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2934,7 +3461,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2951,7 +3479,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2968,7 +3497,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -2985,7 +3515,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -3005,9 +3536,96 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "API privacy and infrastructure"
+        },
+        {
+          "id": "pricing",
+          "url": "https://synthetic.new/pricing?initial=usage",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Plan cards; one subscription for every model"
+        },
+        {
+          "id": "model-pricing",
+          "url": "https://synthetic.new/pricing/models",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Model rates; usage-based and discounted subscription"
         }
       ],
-      "plans": [],
+      "plans": [
+        {
+          "id": "go",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "9",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Shared regenerating credits; optional additional usage at API price. Exact model availability and scope must be resolved per model; no inferred link.",
+          "metrics": {
+            "credit_regeneration": {
+              "value": "continuous_weekly",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "standard",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "30",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Shared regenerating credits; optional additional usage at API price. Exact model availability and scope must be resolved per model; no inferred link.",
+          "metrics": {
+            "credit_regeneration": {
+              "value": "continuous_weekly",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "big",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "90",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Shared regenerating credits; optional additional usage at API price. Exact model availability and scope must be resolved per model; no inferred link.",
+          "metrics": {
+            "credit_regeneration": {
+              "value": "continuous_weekly",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "bigger",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "300",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Shared regenerating credits; optional additional usage at API price. Exact model availability and scope must be resolved per model; no inferred link.",
+          "metrics": {
+            "credit_regeneration": {
+              "value": "continuous_weekly",
+              "unit": "category"
+            }
+          }
+        }
+      ],
       "routes": [],
       "offers": [],
       "observations": [
@@ -3018,8 +3636,17 @@
           "evidence": "provider_declaration",
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22"
+        },
+        {
+          "id": "model-billing",
+          "source": "model-pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Usage-based billing and subscription discounted debit rates differ by model; no assumption of fixed token count."
         }
-      ]
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -3032,11 +3659,52 @@
         "status": "unverified_lead",
         "summary": "Attested CPU/GPU enclave lead."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "privacy",
+          "url": "https://tinfoil.sh/privacy",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Section 2: inference API content, enclave cache and auxiliary services"
+        },
+        {
+          "id": "faq",
+          "url": "https://tinfoil.sh/security-and-privacy-faq",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Attestation scope and admitted enclave set"
+        }
+      ],
       "plans": [],
-      "routes": [],
+      "routes": [
+        {
+          "id": "inference-api",
+          "model": "Secure enclave inference API (model-specific pricing unresolved)",
+          "source": "privacy",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "unknown",
+          "attestation": "provider_claimed",
+          "details": "Provider states prompts/responses not retained after response; temporary prefix state inside encrypted enclave memory, evicted over time, not persistent across restart. Optional chat/auxiliary tools excluded; attestation not verified by AIValue.",
+          "effective_until": null
+        }
+      ],
       "offers": [],
-      "observations": []
+      "observations": [
+        {
+          "id": "attestation",
+          "source": "faq",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Provider documents verification of boot software, inference server, weights, GPU and request encryption key. Client verification remains necessary."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -3053,7 +3721,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -3070,7 +3739,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -3087,7 +3757,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -3104,7 +3775,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -3124,6 +3796,20 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "Inference product and launch pricing"
+        },
+        {
+          "id": "api",
+          "url": "https://inference.voracompute.com/docs",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Compatible endpoints; qwen4-35b-a3b model"
+        },
+        {
+          "id": "api-privacy",
+          "url": "https://inference.voracompute.com/docs/privacy",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Request metrics; Where; account retention"
         }
       ],
       "plans": [
@@ -3134,14 +3820,39 @@
           "currency": "EUR",
           "period": "month",
           "mechanism": "subscription",
-          "details": "First year for signups until Dec 31; then EUR29.90 plus tax; no token counting advertised.",
+          "details": "First year for signups until Dec 31; then EUR29.90 plus tax; no token counting advertised. Core model and API documented separately at api source; verify subscription eligibility at checkout.",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22",
-          "effective_until": "2027-01-01"
+          "effective_until": "2027-01-01",
+          "route_ids": [
+            "qwen4-35b-a3b"
+          ]
         }
       ],
-      "routes": [],
+      "routes": [
+        {
+          "id": "qwen4-35b-a3b",
+          "model": "Qwen4 35B-A3B",
+          "source": "api-privacy",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "EU Qwen core API; provider says inference providers do not retain prompts or train on them; metrics retained; optional chat/web features excluded; cache behavior and account-specific access unverified.",
+          "effective_until": null,
+          "metrics": {
+            "processing_region": {
+              "value": "EU",
+              "unit": "category"
+            }
+          }
+        }
+      ],
       "offers": [
         {
           "id": "launch",
@@ -3171,8 +3882,17 @@
           "evidence": "provider_declaration",
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22"
+        },
+        {
+          "id": "api-model",
+          "source": "api",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Core API documents qwen4-35b-a3b; OpenAI Chat Completions and stateless Responses, Anthropic Messages."
         }
-      ]
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -3189,7 +3909,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     },
     {
       "schema_version": "1.0.0",
@@ -3206,7 +3927,8 @@
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": []
+      "observations": [],
+      "decision_scope": "unresolved"
     }
   ]
 }

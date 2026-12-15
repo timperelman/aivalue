@@ -13,5 +13,6 @@
   "plans": [],
   "routes": [],
   "offers": [],
-  "observations": []
+  "observations": [],
+  "decision_scope": "unresolved"
 }

@@ -16,20 +16,38 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Unlimited plans and FAQ"
+    },
+    {
+      "id": "models",
+      "url": "https://www.cheapestinference.com/docs/getting-started/models/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Pool tables; monthly and annual billing distinction; live model list"
+    },
+    {
+      "id": "privacy",
+      "url": "https://cheapestinference.com/docs/privacy/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Prompts and completions; What we log; Data retention"
     }
   ],
   "plans": [
     {
       "id": "core",
-      "source": "pools",
+      "source": "models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
       "amount": "22",
       "currency": "USD",
       "period": "month",
       "mechanism": "reserved",
-      "details": "One daily 8-hour block, one request at a time, no token ceiling during block; models: DeepSeek V4.1 Flash, MiMo V2.6 Flash",
-      "evidence": "provider_declaration",
-      "observed_at": "2026-12-15",
-      "review_after": "2026-12-22",
+      "details": "Monthly core pool. Core varies $22–26 by block. Eight-hour reservation, single request at a time; no token cap within purchased block. Availability/seat/actual throughput not verified.",
+      "route_ids": [
+        "deepseek-v4-1-flash",
+        "mimo-v2-6-flash"
+      ],
       "metrics": {
         "reserved_hours_daily": {
           "value": 8,
@@ -43,15 +61,19 @@
     },
     {
       "id": "frontier",
-      "source": "pools",
+      "source": "models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
       "amount": "71",
       "currency": "USD",
       "period": "month",
       "mechanism": "reserved",
-      "details": "One daily 8-hour block, one request at a time, no token ceiling during block; models: GLM 5.3, MiniMax M3",
-      "evidence": "provider_declaration",
-      "observed_at": "2026-12-15",
-      "review_after": "2026-12-22",
+      "details": "Monthly frontier pool. Eight-hour reservation, single request at a time; no token cap within purchased block. Availability/seat/actual throughput not verified.",
+      "route_ids": [
+        "glm-5-3",
+        "minimax-m3"
+      ],
       "metrics": {
         "reserved_hours_daily": {
           "value": 8,
@@ -65,15 +87,19 @@
     },
     {
       "id": "flagship",
-      "source": "pools",
+      "source": "models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
       "amount": "199",
       "currency": "USD",
       "period": "month",
       "mechanism": "reserved",
-      "details": "One daily 8-hour block, one request at a time, no token ceiling during block; models: Kimi K3.1 Pro, Qwen3.8 Max",
-      "evidence": "provider_declaration",
-      "observed_at": "2026-12-15",
-      "review_after": "2026-12-22",
+      "details": "Monthly flagship pool. Eight-hour reservation, single request at a time; no token cap within purchased block. Availability/seat/actual throughput not verified.",
+      "route_ids": [
+        "kimi-k3-1-pro",
+        "qwen3-8-max"
+      ],
       "metrics": {
         "reserved_hours_daily": {
           "value": 8,
@@ -86,7 +112,99 @@
       }
     }
   ],
-  "routes": [],
+  "routes": [
+    {
+      "id": "deepseek-v4-1-flash",
+      "model": "DeepSeek V4.1 Flash",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "unknown",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Policy says in-memory content discarded, but rare request portions may be inspected for debugging/security; retention in that exception unspecified. No training and no third-party model hosting declared. Model availability linked by pool documentation.",
+      "effective_until": null
+    },
+    {
+      "id": "mimo-v2-6-flash",
+      "model": "MiMo V2.6 Flash",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "unknown",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Policy says in-memory content discarded, but rare request portions may be inspected for debugging/security; retention in that exception unspecified. No training and no third-party model hosting declared. Model availability linked by pool documentation.",
+      "effective_until": null
+    },
+    {
+      "id": "glm-5-3",
+      "model": "GLM 5.3",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "unknown",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Policy says in-memory content discarded, but rare request portions may be inspected for debugging/security; retention in that exception unspecified. No training and no third-party model hosting declared. Model availability linked by pool documentation.",
+      "effective_until": null
+    },
+    {
+      "id": "minimax-m3",
+      "model": "MiniMax M3",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "unknown",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Policy says in-memory content discarded, but rare request portions may be inspected for debugging/security; retention in that exception unspecified. No training and no third-party model hosting declared. Model availability linked by pool documentation.",
+      "effective_until": null
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "model": "Kimi K3.1 Pro",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "unknown",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Policy says in-memory content discarded, but rare request portions may be inspected for debugging/security; retention in that exception unspecified. No training and no third-party model hosting declared. Model availability linked by pool documentation.",
+      "effective_until": null
+    },
+    {
+      "id": "qwen3-8-max",
+      "model": "Qwen3.8 Max",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "unknown",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Policy says in-memory content discarded, but rare request portions may be inspected for debugging/security; retention in that exception unspecified. No training and no third-party model hosting declared. Model availability linked by pool documentation.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": []
+  "observations": [],
+  "decision_scope": "inference_candidate"
 }

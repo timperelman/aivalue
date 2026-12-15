@@ -37,7 +37,7 @@ Snapshot: 2026-12-15. Provider declarations, not independent assurance. Stale cl
 | [Merry Shipmas](../../registry/providers/merry-shipmas.json) | grant | discovery only | Reported hackathon API credits; not inference provider. |
 | [Xiaomi MiMo](../../registry/providers/mimo.json) | model-lab | discovery only | Reported $6 coding token plan; autonomous noncoding restrictions. |
 | [MiniMax](../../registry/providers/minimax.json) | model-lab | discovery only | Reported $22. |
-| [NanoGPT](../../registry/providers/nanogpt.json) | gateway | discovery only | Reported $12/month, selectable ZDR/TEE. |
+| [NanoGPT](../../registry/providers/nanogpt.json) | gateway | documentary observations | Reported $12/month, selectable ZDR/TEE. |
 | [NEAR AI](../../registry/providers/near.json) | confidential | discovery only | TEE/incognito routing lead. |
 | [Nebius Token Factory](../../registry/providers/nebius.json) | hosted | discovery only | EU/US, configurable ZDR reported. |
 | [Neuralwatt](../../registry/providers/neuralwatt.json) | hosted | discovery only | Energy-priced inference, $20 subscription reported; cache and no-training need verification. |
@@ -71,7 +71,7 @@ Snapshot: 2026-12-15. Provider declarations, not independent assurance. Stale cl
 | [StepFun](../../registry/providers/stepfun.json) | model-lab | discovery only | Reported $9.99, 1.6B weighted credits and no temporal windows. |
 | [Synap402](../../registry/providers/synap402.json) | gateway | discovery only | Request micropayments; reported ZDR. |
 | [Synthetic](../../registry/providers/synthetic.json) | subscription | documentary observations | Reported $9/$30/$90/$300; weekly allowance; Infinite Mode on higher tiers; verify detailed terms. |
-| [Tinfoil](../../registry/providers/tinfoil.json) | confidential | discovery only | Attested CPU/GPU enclave lead. |
+| [Tinfoil](../../registry/providers/tinfoil.json) | confidential | documentary observations | Attested CPU/GPU enclave lead. |
 | [Together AI](../../registry/providers/together.json) | hosted | discovery only | ZDR controls lead. |
 | [Venice](../../registry/providers/venice.json) | gateway | discovery only | Model-specific encrypted routes lead. |
 | [Vercel AI Gateway](../../registry/providers/vercel.json) | gateway | discovery only | PAYG, configurable privacy; promotional models. |
