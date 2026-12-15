@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "ovhcloud",
+  "name": "OVHcloud",
+  "website": "https://www.ovhcloud.com/",
+  "category": "regional",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "France; AI Endpoints ZDR lead."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

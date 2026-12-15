@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "ozore",
+  "name": "Ozore",
+  "website": "https://ozore.com/",
+  "category": "subscription",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported $10; Privacy Pack for ZDR."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

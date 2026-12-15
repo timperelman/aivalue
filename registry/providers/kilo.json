@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "kilo",
+  "name": "Kilo",
+  "website": "https://kilo.ai/",
+  "category": "harness",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Provider-independent coding harness."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

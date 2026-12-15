@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "openrouter",
+  "name": "OpenRouter",
+  "website": "https://openrouter.ai/",
+  "category": "gateway",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Configurable ZDR; investigate safety retention exceptions, November removal of 125 endpoints and fallback controls."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

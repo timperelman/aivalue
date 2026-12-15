@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "qwencloud",
+  "name": "QwenCloud / Alibaba Cloud",
+  "website": "https://www.alibabacloud.com/",
+  "category": "model-lab",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported $8; Qwen family."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

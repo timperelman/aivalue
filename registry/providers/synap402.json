@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "synap402",
+  "name": "Synap402",
+  "website": "https://synap402.com/",
+  "category": "gateway",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Request micropayments; reported ZDR."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

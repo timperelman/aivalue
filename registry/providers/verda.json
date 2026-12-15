@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "verda",
+  "name": "Verda",
+  "website": "https://verda.com/",
+  "category": "regional",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Finland, confidential options; GLM-5.4 discount reported."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

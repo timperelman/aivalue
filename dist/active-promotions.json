@@ -1,0 +1,12 @@
+[
+  {
+    "provider_id": "vora",
+    "id": "launch",
+    "source": "home",
+    "summary": "EUR9.90/month first year vs EUR29.90/month thereafter, plus tax.",
+    "evidence": "provider_declaration",
+    "observed_at": "2026-12-15",
+    "review_after": "2026-12-18",
+    "effective_until": "2027-01-01"
+  }
+]

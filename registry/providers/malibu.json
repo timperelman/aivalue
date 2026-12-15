@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "id": "malibu",
+  "name": "Malibu",
+  "website": "https://malibu.tech/privacy/",
+  "category": "distributed",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported $9/$19/$49/$149 deposits; Flash estimated 354M/823M/2.12B/6.45B tokens at 90:10 input:output; TEE rates unverified. Starter $0.016/$0.110 and Builder $0.014/$0.105 per M input/output reported."
+  },
+  "sources": [
+    {
+      "id": "privacy",
+      "url": "https://malibu.tech/privacy/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "2026-12-14 policy sections 3, 5, 7, 8"
+    }
+  ],
+  "plans": [],
+  "routes": [
+    {
+      "id": "confidential-tee",
+      "source": "privacy",
+      "model": "TEE routes (specific model not resolved)",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Provider declares attested Intel TDX/NVIDIA confidential routing. Actual client attestation, model identity and price not tested.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "effective_until": null
+    },
+    {
+      "id": "community",
+      "source": "privacy",
+      "model": "community Apple Silicon",
+      "retention": "retained",
+      "training": "prohibited",
+      "cache": "persistent_possible",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Operator can technically observe content; prompt cache about 12h or longer, encrypted disk possible; error fragments and recent responses possible.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "effective_until": null
+    }
+  ],
+  "offers": [],
+  "observations": [
+    {
+      "id": "local",
+      "source": "privacy",
+      "summary": "Local Mac inference stays on device; opt-in constrained beta avoids default caches but is not a hardware TEE.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22"
+    }
+  ]
+}

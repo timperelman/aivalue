@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "tinfoil",
+  "name": "Tinfoil",
+  "website": "https://tinfoil.sh/inference",
+  "category": "confidential",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Attested CPU/GPU enclave lead."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

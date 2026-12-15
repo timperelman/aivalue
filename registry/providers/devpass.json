@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "devpass",
+  "name": "DevPass",
+  "website": "https://devpass.llmgateway.io/pricing",
+  "category": "subscription",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported $29, 2x credits; route review needed."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

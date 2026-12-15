@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "enclave42",
+  "name": "Enclave42",
+  "website": "https://enclave42.com/",
+  "category": "confidential",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Attested encrypted inference lead."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

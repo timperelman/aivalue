@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "standard-compute",
+  "name": "Standard Compute",
+  "website": "https://standardcompute.com/",
+  "category": "subscription",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported $19; no short or weekly caps; configurable ZDR."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

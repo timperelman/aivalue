@@ -1,0 +1,62 @@
+{
+  "schema_version": "1.0.0",
+  "id": "cheapestinference",
+  "name": "CheapestInference",
+  "website": "https://www.cheapestinference.com/pools/",
+  "category": "reserved",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "8-hour windows, Core $22, Frontier $71, Flagship $199. Declared ZDR reported but unverified here."
+  },
+  "sources": [
+    {
+      "id": "pools",
+      "url": "https://www.cheapestinference.com/pools/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Unlimited plans and FAQ"
+    }
+  ],
+  "plans": [
+    {
+      "id": "core",
+      "source": "pools",
+      "amount": "22",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "reserved",
+      "details": "One daily 8-hour block, one request at a time, no token ceiling during block; models: DeepSeek V4.1 Flash, MiMo V2.6 Flash",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22"
+    },
+    {
+      "id": "frontier",
+      "source": "pools",
+      "amount": "71",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "reserved",
+      "details": "One daily 8-hour block, one request at a time, no token ceiling during block; models: GLM 5.3, MiniMax M3",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22"
+    },
+    {
+      "id": "flagship",
+      "source": "pools",
+      "amount": "199",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "reserved",
+      "details": "One daily 8-hour block, one request at a time, no token ceiling during block; models: Kimi K3.1 Pro, Qwen3.8 Max",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22"
+    }
+  ],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

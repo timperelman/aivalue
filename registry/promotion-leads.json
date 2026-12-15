@@ -1,0 +1,114 @@
+[
+  {
+    "provider_id": "vercel",
+    "summary": "Muse Ember 1.1 free through Dec 15",
+    "url": "https://vercel.com/changelog/muse-ember-1-1-now-available-on-ai-gateway-for-free",
+    "reported_end_exclusive": "2026-12-16",
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "provider_id": "vercel",
+    "summary": "Fish Audio S3 Pro and Transcribe 2 Pro free through Dec 31",
+    "url": "https://vercel.com/changelog/fish-audio-s3-pro-and-transcribe-2-pro-now-available-on-ai-gateway-for-free",
+    "reported_end_exclusive": "2027-01-01",
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "provider_id": "cometapi",
+    "summary": "Reported up to 22% Christmas token boost Dec 18–31",
+    "url": "https://www.cometapi.com/cometapi-christmas-token-boost/",
+    "reported_end_exclusive": "2027-01-01",
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "provider_id": "merry-shipmas",
+    "summary": "Reported up to $100 credits for Dec 12–19 event",
+    "url": "https://app.merryshipmas.com/",
+    "reported_end_exclusive": "2026-12-20",
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "provider_id": "packet",
+    "summary": "Reported free until Dec 16 00:00 UTC",
+    "url": "https://packet.ai/token-factory-free",
+    "reported_end_exclusive": "2026-12-16",
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "provider_id": "byteplus",
+    "summary": "Reported Christmas up to 50% savings",
+    "url": "https://ai.byteplus.com/en/activity/sale",
+    "reported_end_exclusive": null,
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "provider_id": "verda",
+    "summary": "Reported 30% GLM-5.4 discount",
+    "url": "https://verda.com/pricing",
+    "reported_end_exclusive": null,
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "provider_id": "articul8",
+    "summary": "Reported 1B tokens first 10,000 users",
+    "url": "https://www.articul8.ai/bivia",
+    "reported_end_exclusive": null,
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "provider_id": "siliconflow",
+    "summary": "Reported 80% discount Dec 16–20 on Xing4.1 preview",
+    "url": "https://siliconflow.com/",
+    "reported_end_exclusive": "2026-12-21",
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "provider_id": "zai",
+    "summary": "Reported promotion through Dec 24; terms unverified",
+    "url": "https://z.ai/",
+    "reported_end_exclusive": "2026-12-25",
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "provider_id": "sail",
+    "summary": "Reported recurring $5/month credits",
+    "url": "https://www.sailresearch.com/",
+    "reported_end_exclusive": null,
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "provider_id": "dl-new",
+    "summary": "Reported 10M weekly free tokens",
+    "url": "https://dl.new/",
+    "reported_end_exclusive": null,
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "provider_id": "rightnow",
+    "summary": "Reported $1 non-expiring welcome credits",
+    "url": "https://www.rightnowai.co/models",
+    "reported_end_exclusive": null,
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "provider_id": "infomaniak",
+    "summary": "Reported 1M welcome credits",
+    "url": "https://www.infomaniak.com/en/hosting/ai-services",
+    "reported_end_exclusive": null,
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  }
+]

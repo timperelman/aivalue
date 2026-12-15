@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "infomaniak",
+  "name": "Infomaniak",
+  "website": "https://www.infomaniak.com/en/hosting/ai-services",
+  "category": "regional",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported 1M welcome credits, Swiss processing."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "neuralwatt",
+  "name": "Neuralwatt",
+  "website": "https://neuralwatt.com/pricing",
+  "category": "hosted",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Energy-priced inference, $20 subscription reported; cache and no-training need verification."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

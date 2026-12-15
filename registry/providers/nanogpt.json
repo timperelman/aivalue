@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "nanogpt",
+  "name": "NanoGPT",
+  "website": "https://nano-gpt.com/",
+  "category": "gateway",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported $12/month, selectable ZDR/TEE."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

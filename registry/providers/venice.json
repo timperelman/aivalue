@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "venice",
+  "name": "Venice",
+  "website": "https://venice.ai/",
+  "category": "gateway",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Model-specific encrypted routes lead."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

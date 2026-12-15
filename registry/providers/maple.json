@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "maple",
+  "name": "Maple",
+  "website": "https://trymaple.ai/",
+  "category": "confidential",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Private inference lead."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

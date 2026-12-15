@@ -1,0 +1,79 @@
+[
+  {
+    "name": "TokenPlans",
+    "url": "https://tokenplans.dev/",
+    "coverage": "subscription discovery",
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "name": "Awesome Free AI Coding",
+    "url": "https://mvalentsev.github.io/awesome-free-ai-coding/",
+    "coverage": "free inference",
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "name": "ConfidentialInference.net",
+    "url": "https://confidentialinference.net/providers",
+    "coverage": "attestation leads",
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "name": "AI Free",
+    "url": "https://aifree.dev/free-api-credits",
+    "coverage": "credits",
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "name": "DeepFrugal",
+    "url": "https://deepfrugal.com/plans/",
+    "coverage": "subscription economics",
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "name": "PrivacyWatch",
+    "url": "https://privacywatch.wyrdwerk.com/",
+    "coverage": "privacy",
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "name": "That.promo",
+    "url": "https://that.promo/",
+    "coverage": "promotions",
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "name": "InferIndex",
+    "url": "https://inferindex.dev/providers/",
+    "coverage": "pricing",
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "name": "Infrabase",
+    "url": "https://infrabase.ai/european",
+    "coverage": "European infrastructure",
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "name": "BenchLM",
+    "url": "https://benchlm.ai/coding-plans",
+    "coverage": "benchmark and plans",
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  },
+  {
+    "name": "NTORGA",
+    "url": "https://ntorga.com/llm-subs/",
+    "coverage": "subscription economics",
+    "status": "unverified_lead",
+    "discovered_at": "2026-12-15"
+  }
+]

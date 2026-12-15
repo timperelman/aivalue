@@ -1,0 +1,44 @@
+{
+  "schema_version": "1.0.0",
+  "id": "dahl",
+  "name": "Dahl Inference / GONKA",
+  "website": "https://inference.dahl.global/",
+  "category": "distributed",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported sampling/replay of requests in prior privacy review; not qualified for sensitive data."
+  },
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://inference.dahl.global/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Pricing calculator and free allocation"
+    }
+  ],
+  "plans": [],
+  "routes": [],
+  "offers": [
+    {
+      "id": "welcome",
+      "source": "home",
+      "summary": "First 100M tokens advertised free.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-18",
+      "effective_until": null
+    }
+  ],
+  "observations": [
+    {
+      "id": "rate",
+      "source": "home",
+      "summary": "Calculator shows $0.20 for 10M combined tokens, implying $0.02/M for displayed scenario. Verify billing scope.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22"
+    }
+  ]
+}

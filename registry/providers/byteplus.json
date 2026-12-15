@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "byteplus",
+  "name": "BytePlus",
+  "website": "https://ai.byteplus.com/",
+  "category": "model-lab",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported $10 entry and Christmas savings plan."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

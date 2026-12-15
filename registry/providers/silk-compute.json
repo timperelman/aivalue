@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "silk-compute",
+  "name": "Silk Compute",
+  "website": "https://silkcompute.com/pricing",
+  "category": "subscription",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported $10 and declared ZDR/no training."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "ionos",
+  "name": "IONOS",
+  "website": "https://www.ionos.com/",
+  "category": "regional",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Germany; AI Model Hub ZDR lead."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

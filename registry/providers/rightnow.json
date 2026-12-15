@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "rightnow",
+  "name": "RightNow AI",
+  "website": "https://www.rightnowai.co/models",
+  "category": "hosted",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported $1 credit; default ZDR on open models needs review."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

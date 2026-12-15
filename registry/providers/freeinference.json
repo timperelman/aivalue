@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "freeinference",
+  "name": "FreeInference",
+  "website": "https://freeinference.org/",
+  "category": "research",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "Reported academic free inference; verify eligibility and data use."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}
