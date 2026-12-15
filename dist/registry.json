@@ -135,7 +135,17 @@
           "details": "One daily 8-hour block, one request at a time, no token ceiling during block; models: DeepSeek V4.1 Flash, MiMo V2.6 Flash",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-15",
-          "review_after": "2026-12-22"
+          "review_after": "2026-12-22",
+          "metrics": {
+            "reserved_hours_daily": {
+              "value": 8,
+              "unit": "hour/day"
+            },
+            "concurrency": {
+              "value": 1,
+              "unit": "request"
+            }
+          }
         },
         {
           "id": "frontier",
@@ -147,7 +157,17 @@
           "details": "One daily 8-hour block, one request at a time, no token ceiling during block; models: GLM 5.3, MiniMax M3",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-15",
-          "review_after": "2026-12-22"
+          "review_after": "2026-12-22",
+          "metrics": {
+            "reserved_hours_daily": {
+              "value": 8,
+              "unit": "hour/day"
+            },
+            "concurrency": {
+              "value": 1,
+              "unit": "request"
+            }
+          }
         },
         {
           "id": "flagship",
@@ -159,7 +179,17 @@
           "details": "One daily 8-hour block, one request at a time, no token ceiling during block; models: Kimi K3.1 Pro, Qwen3.8 Max",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-15",
-          "review_after": "2026-12-22"
+          "review_after": "2026-12-22",
+          "metrics": {
+            "reserved_hours_daily": {
+              "value": 8,
+              "unit": "hour/day"
+            },
+            "concurrency": {
+              "value": 1,
+              "unit": "request"
+            }
+          }
         }
       ],
       "routes": [],
@@ -278,7 +308,49 @@
           "locator": "2026-12-14 policy, section 2"
         }
       ],
-      "plans": [],
+      "plans": [
+        {
+          "id": "digby-payg",
+          "source": "home",
+          "amount": null,
+          "currency": "CAD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Digby-Dart-1 core API; rate per million tokens; no claim about minimum deposit, taxes or account-specific eligibility.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "route_ids": [
+            "digby-dart-1"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.14,
+              "unit": "CAD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.7,
+              "unit": "CAD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.007,
+              "unit": "CAD/Mtoken"
+            },
+            "cache_write_rate": {
+              "value": 0.14,
+              "unit": "CAD/Mtoken"
+            },
+            "context_tokens": {
+              "value": 1048576,
+              "unit": "token"
+            },
+            "tool_calling": {
+              "value": true,
+              "unit": "boolean"
+            }
+          }
+        }
+      ],
       "routes": [
         {
           "id": "core-api",
@@ -290,6 +362,21 @@
           "automated_use": "unknown",
           "attestation": "unknown",
           "details": "Chat Completions, Responses, Completions. Volatile shared KV caching; operational metadata retained; optional external web tools disclose query/URL externally and are excluded. Dedicated isolation or disabled cache requires separate arrangement.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "effective_until": null
+        },
+        {
+          "id": "digby-dart-1",
+          "source": "privacy",
+          "model": "Digby-Dart-1",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Chat Completions, Responses, Completions. Volatile shared KV caching; operational metadata retained; optional external web tools disclose query/URL externally and are excluded. Dedicated isolation or disabled cache requires separate arrangement. Scope limited to core inference without optional web tools.",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22",
@@ -893,7 +980,48 @@
           "details": "Shared model allowances, multiple quota windows.",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-15",
-          "review_after": "2026-12-22"
+          "review_after": "2026-12-22",
+          "route_ids": [
+            "glm-5-3-flash",
+            "glm-5-4",
+            "glm-5-3",
+            "kimi-k3-1-pro",
+            "kimi-k3",
+            "longcat-2-5",
+            "mimo-v2-6-pro",
+            "mimo-v2-6-flash",
+            "qwen4-max",
+            "qwen3-8-max",
+            "qwen3-8-flash",
+            "qwen3-7-plus",
+            "minimax-m4",
+            "minimax-m3-1-flash",
+            "minimax-m3",
+            "hy4",
+            "hy4-flash",
+            "step-5",
+            "deepseek-v4-1-flash",
+            "deepseek-v4-pro",
+            "grok-4-7",
+            "gpt-6-luna",
+            "gpt-5-6-luna",
+            "claude-haiku-5-5",
+            "gemini-4-argon"
+          ],
+          "metrics": {
+            "window_5h_fraction": {
+              "value": 0.2,
+              "unit": "fraction"
+            },
+            "window_week_fraction": {
+              "value": 0.5,
+              "unit": "fraction"
+            },
+            "usage_scope": {
+              "value": "coding_agent",
+              "unit": "category"
+            }
+          }
         },
         {
           "id": "go-plus",
@@ -905,7 +1033,48 @@
           "details": "Higher limits; up to 10% multimonth discount.",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-15",
-          "review_after": "2026-12-22"
+          "review_after": "2026-12-22",
+          "route_ids": [
+            "glm-5-3-flash",
+            "glm-5-4",
+            "glm-5-3",
+            "kimi-k3-1-pro",
+            "kimi-k3",
+            "longcat-2-5",
+            "mimo-v2-6-pro",
+            "mimo-v2-6-flash",
+            "qwen4-max",
+            "qwen3-8-max",
+            "qwen3-8-flash",
+            "qwen3-7-plus",
+            "minimax-m4",
+            "minimax-m3-1-flash",
+            "minimax-m3",
+            "hy4",
+            "hy4-flash",
+            "step-5",
+            "deepseek-v4-1-flash",
+            "deepseek-v4-pro",
+            "grok-4-7",
+            "gpt-6-luna",
+            "gpt-5-6-luna",
+            "claude-haiku-5-5",
+            "gemini-4-argon"
+          ],
+          "metrics": {
+            "window_5h_fraction": {
+              "value": 0.2,
+              "unit": "fraction"
+            },
+            "window_week_fraction": {
+              "value": 0.5,
+              "unit": "fraction"
+            },
+            "usage_scope": {
+              "value": "coding_agent",
+              "unit": "category"
+            }
+          }
         },
         {
           "id": "teams",
@@ -1301,7 +1470,7 @@
           "source": "go",
           "model": "Muse Ember 1.1 Free",
           "retention": "retained",
-          "training": "unknown",
+          "training": "prohibited",
           "cache": "unknown",
           "automated_use": "unknown",
           "attestation": "unknown",
@@ -1316,7 +1485,7 @@
           "source": "go",
           "model": "SubQ Savant 1.4 Free",
           "retention": "retained",
-          "training": "unknown",
+          "training": "prohibited",
           "cache": "unknown",
           "automated_use": "unknown",
           "attestation": "unknown",
@@ -1435,6 +1604,39 @@
           "period": "month",
           "mechanism": "subscription",
           "details": "Up to $60 vendor-list usage, model-dependent.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22"
+        },
+        {
+          "id": "go",
+          "source": "pricing",
+          "amount": "9.90",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Shared model-weighted allowance. Pricing example confirms MiniMax M4 ($40 vendor-list monthly allowance); DeepSeek V4.1 Flash ($120) exact variant not resolved. No automatic spending authorized.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "route_ids": [
+            "minimax-m4"
+          ],
+          "metrics": {
+            "usage_scope": {
+              "value": "coding_agent",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "pro",
+          "source": "pricing",
+          "amount": "19.90",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Advertises up to $250 vendor-list usage, model-dependent; exact model mapping not established.",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22"
@@ -2202,7 +2404,8 @@
           "details": "First year for signups until Dec 31; then EUR29.90 plus tax; no token counting advertised.",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-15",
-          "review_after": "2026-12-22"
+          "review_after": "2026-12-22",
+          "effective_until": "2027-01-01"
         }
       ],
       "routes": [],

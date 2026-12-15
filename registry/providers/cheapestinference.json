@@ -29,7 +29,17 @@
       "details": "One daily 8-hour block, one request at a time, no token ceiling during block; models: DeepSeek V4.1 Flash, MiMo V2.6 Flash",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
-      "review_after": "2026-12-22"
+      "review_after": "2026-12-22",
+      "metrics": {
+        "reserved_hours_daily": {
+          "value": 8,
+          "unit": "hour/day"
+        },
+        "concurrency": {
+          "value": 1,
+          "unit": "request"
+        }
+      }
     },
     {
       "id": "frontier",
@@ -41,7 +51,17 @@
       "details": "One daily 8-hour block, one request at a time, no token ceiling during block; models: GLM 5.3, MiniMax M3",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
-      "review_after": "2026-12-22"
+      "review_after": "2026-12-22",
+      "metrics": {
+        "reserved_hours_daily": {
+          "value": 8,
+          "unit": "hour/day"
+        },
+        "concurrency": {
+          "value": 1,
+          "unit": "request"
+        }
+      }
     },
     {
       "id": "flagship",
@@ -53,7 +73,17 @@
       "details": "One daily 8-hour block, one request at a time, no token ceiling during block; models: Kimi K3.1 Pro, Qwen3.8 Max",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
-      "review_after": "2026-12-22"
+      "review_after": "2026-12-22",
+      "metrics": {
+        "reserved_hours_daily": {
+          "value": 8,
+          "unit": "hour/day"
+        },
+        "concurrency": {
+          "value": 1,
+          "unit": "request"
+        }
+      }
     }
   ],
   "routes": [],

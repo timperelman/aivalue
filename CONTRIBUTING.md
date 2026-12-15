@@ -1,0 +1,24 @@
+# Contribute to AIValue
+
+**No coding or local installation required.** Use [New issue](https://github.com/timperelman/aivalue/issues/new/choose) to report a new provider, correction, offer, or benchmark. A URL and the specific claim are enough to start. Unknowns are welcome. Do not submit secrets, personal information, private traffic, or copied full policies.
+
+## Fast path: one record, one PR
+
+1. Search the [catalogue](docs/comparisons/providers.md) for aliases. For a correction, open the relevant JSON and use GitHub's pencil icon to propose an edit. For a new service, copy [this minimal template](examples/provider-template.json) and replace ID, name, website, date and lead summary.
+2. Add official source URL, observation date and pinpoint (heading or paragraph) for each assertion you can substantiate; leave uncertain fields absent or unknown. A source review date is not an offer's expiry. Never infer route privacy from the provider name, or plan eligibility from model presence.
+3. For local edits: Node 18+, no dependencies. From the repository root:
+   ```sh
+   node scripts/registry.mjs new-provider my-service "My Service" https://example.com/
+   node scripts/registry.mjs validate
+   node scripts/registry.mjs test
+   node scripts/registry.mjs generate
+   node scripts/registry.mjs check
+   ```
+   Skip new-provider for a correction. It will not overwrite an existing file. If using only GitHub's editor, submit canonical JSON alone; maintainers regenerate derived files before merge. Do not hand-edit generated views.
+4. In the PR, state what changed, source and observation date, uncertainties, and actual tests (or not run). Small corrections are preferred; no full-provider audit is required.
+
+## Improving comparisons
+
+A route and a plan are separate. Add route_ids only if the cited plan source explicitly establishes coverage. Document model-specific availability and restrictions. Metrics live on the exact plan or route and inherit that record's source and dates; add a separate scoped record when evidence differs. Each metric has a name, typed value and explicit unit. Use consistent units and semantics; see [decision guide](docs/decision.md). Do not report guessed metrics or substitute provider declarations for benchmarks. For empirical evidence, use [the protocol](evaluations/protocols/accepted-task-cost.md) and submit reproducible receipts, not private prompts.
+
+Public does not automatically mean openly licensed. No repository license has been selected; submit only material you have rights to submit under applicable GitHub terms. The maintainer must select licensing before promising broad downstream reuse. No paid services or CI runs are required to contribute.

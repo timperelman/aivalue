@@ -25,7 +25,49 @@
       "locator": "2026-12-14 policy, section 2"
     }
   ],
-  "plans": [],
+  "plans": [
+    {
+      "id": "digby-payg",
+      "source": "home",
+      "amount": null,
+      "currency": "CAD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Digby-Dart-1 core API; rate per million tokens; no claim about minimum deposit, taxes or account-specific eligibility.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "route_ids": [
+        "digby-dart-1"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.14,
+          "unit": "CAD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.7,
+          "unit": "CAD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.007,
+          "unit": "CAD/Mtoken"
+        },
+        "cache_write_rate": {
+          "value": 0.14,
+          "unit": "CAD/Mtoken"
+        },
+        "context_tokens": {
+          "value": 1048576,
+          "unit": "token"
+        },
+        "tool_calling": {
+          "value": true,
+          "unit": "boolean"
+        }
+      }
+    }
+  ],
   "routes": [
     {
       "id": "core-api",
@@ -37,6 +79,21 @@
       "automated_use": "unknown",
       "attestation": "unknown",
       "details": "Chat Completions, Responses, Completions. Volatile shared KV caching; operational metadata retained; optional external web tools disclose query/URL externally and are excluded. Dedicated isolation or disabled cache requires separate arrangement.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "effective_until": null
+    },
+    {
+      "id": "digby-dart-1",
+      "source": "privacy",
+      "model": "Digby-Dart-1",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "volatile_kv",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Chat Completions, Responses, Completions. Volatile shared KV caching; operational metadata retained; optional external web tools disclose query/URL externally and are excluded. Dedicated isolation or disabled cache requires separate arrangement. Scope limited to core inference without optional web tools.",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",

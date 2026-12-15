@@ -1,0 +1,28 @@
+{
+  "scope": "linked",
+  "require": [
+    {
+      "key": "route.retention",
+      "op": "eq",
+      "value": "declared_zero",
+      "unit": "category"
+    },
+    {
+      "key": "route.training",
+      "op": "eq",
+      "value": "prohibited",
+      "unit": "category"
+    }
+  ],
+  "workload": {
+    "input_tokens": 10000000,
+    "output_tokens": 1000000
+  },
+  "objectives": [
+    {
+      "key": "workload.uncached_text_cost",
+      "direction": "min",
+      "unit": "CAD"
+    }
+  ]
+}

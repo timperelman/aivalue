@@ -14,3 +14,7 @@
 - [Discovery sources](registry/discovery-sources.json): incremental research
 - [Unverified promotion leads](registry/promotion-leads.json): recheck official terms
 - [Schema](schemas/provider.schema.json): structural interface
+
+- [Decision guide](docs/decision.md): criteria JSON, evidence gaps and Pareto frontier
+- [Contribution guide](CONTRIBUTING.md): browser-only and CLI contribution paths
+- [Example criteria](examples/criteria/low-budget-zdr.json): machine-readable starting point

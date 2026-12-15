@@ -1,0 +1,27 @@
+{
+  "scope": "linked",
+  "require": [
+    {
+      "key": "plan.metric.tool_calling",
+      "op": "eq",
+      "value": true,
+      "unit": "boolean"
+    }
+  ],
+  "workload": {
+    "input_tokens": 10000000,
+    "output_tokens": 1000000
+  },
+  "objectives": [
+    {
+      "key": "workload.uncached_text_cost",
+      "direction": "min",
+      "unit": "CAD"
+    },
+    {
+      "key": "plan.metric.context_tokens",
+      "direction": "max",
+      "unit": "token"
+    }
+  ]
+}

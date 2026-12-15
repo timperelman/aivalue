@@ -29,7 +29,48 @@
       "details": "Shared model allowances, multiple quota windows.",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
-      "review_after": "2026-12-22"
+      "review_after": "2026-12-22",
+      "route_ids": [
+        "glm-5-3-flash",
+        "glm-5-4",
+        "glm-5-3",
+        "kimi-k3-1-pro",
+        "kimi-k3",
+        "longcat-2-5",
+        "mimo-v2-6-pro",
+        "mimo-v2-6-flash",
+        "qwen4-max",
+        "qwen3-8-max",
+        "qwen3-8-flash",
+        "qwen3-7-plus",
+        "minimax-m4",
+        "minimax-m3-1-flash",
+        "minimax-m3",
+        "hy4",
+        "hy4-flash",
+        "step-5",
+        "deepseek-v4-1-flash",
+        "deepseek-v4-pro",
+        "grok-4-7",
+        "gpt-6-luna",
+        "gpt-5-6-luna",
+        "claude-haiku-5-5",
+        "gemini-4-argon"
+      ],
+      "metrics": {
+        "window_5h_fraction": {
+          "value": 0.2,
+          "unit": "fraction"
+        },
+        "window_week_fraction": {
+          "value": 0.5,
+          "unit": "fraction"
+        },
+        "usage_scope": {
+          "value": "coding_agent",
+          "unit": "category"
+        }
+      }
     },
     {
       "id": "go-plus",
@@ -41,7 +82,48 @@
       "details": "Higher limits; up to 10% multimonth discount.",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
-      "review_after": "2026-12-22"
+      "review_after": "2026-12-22",
+      "route_ids": [
+        "glm-5-3-flash",
+        "glm-5-4",
+        "glm-5-3",
+        "kimi-k3-1-pro",
+        "kimi-k3",
+        "longcat-2-5",
+        "mimo-v2-6-pro",
+        "mimo-v2-6-flash",
+        "qwen4-max",
+        "qwen3-8-max",
+        "qwen3-8-flash",
+        "qwen3-7-plus",
+        "minimax-m4",
+        "minimax-m3-1-flash",
+        "minimax-m3",
+        "hy4",
+        "hy4-flash",
+        "step-5",
+        "deepseek-v4-1-flash",
+        "deepseek-v4-pro",
+        "grok-4-7",
+        "gpt-6-luna",
+        "gpt-5-6-luna",
+        "claude-haiku-5-5",
+        "gemini-4-argon"
+      ],
+      "metrics": {
+        "window_5h_fraction": {
+          "value": 0.2,
+          "unit": "fraction"
+        },
+        "window_week_fraction": {
+          "value": 0.5,
+          "unit": "fraction"
+        },
+        "usage_scope": {
+          "value": "coding_agent",
+          "unit": "category"
+        }
+      }
     },
     {
       "id": "teams",
@@ -437,7 +519,7 @@
       "source": "go",
       "model": "Muse Ember 1.1 Free",
       "retention": "retained",
-      "training": "unknown",
+      "training": "prohibited",
       "cache": "unknown",
       "automated_use": "unknown",
       "attestation": "unknown",
@@ -452,7 +534,7 @@
       "source": "go",
       "model": "SubQ Savant 1.4 Free",
       "retention": "retained",
-      "training": "unknown",
+      "training": "prohibited",
       "cache": "unknown",
       "automated_use": "unknown",
       "attestation": "unknown",

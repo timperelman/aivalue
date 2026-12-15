@@ -1,0 +1,30 @@
+import {decide,newProvider} from "../scripts/decision.mjs";
+import {validate,query} from "../scripts/core.mjs";
+export function runDecisionTests(ps,day){
+ const check=(name,ok)=>{if(!ok)throw Error("FAIL "+name);console.log("PASS "+name)};
+ const spec={as_of:day,scope:"linked",require:[{key:"route.retention",op:"eq",value:"declared_zero",unit:"category"},{key:"plan.price",op:"lte",value:10,unit:"USD/month"}],objectives:[{key:"plan.price",direction:"min",unit:"USD/month"}]};
+ const d=decide(ps,spec);
+ check("real linked budget and retention candidates",d.frontier.some(x=>x.startsWith("openkodo/go/"))&&d.candidates.some(x=>x.provider_id==="opencode"&&x.status==="eligible"));
+ check("unknown providers remain explicit",d.coverage.some(x=>x.provider_id==="synthetic"&&x.status==="missing_scoped_evidence"));
+ check("currency mismatch undetermined",decide(ps,{as_of:day,scope:"plan",require:[{key:"plan.price",op:"lte",value:10,unit:"USD/month"}]}).candidates.some(x=>x.provider_id==="vora"&&x.status==="undetermined"));
+ check("unknown training not approved",decide(ps,{...spec,require:[...spec.require,{key:"route.training",op:"eq",value:"prohibited",unit:"category"}]}).frontier.length===0);
+ check("expired or stale excluded",decide(ps,{...spec,as_of:"2027-01-02"}).candidates.length===0);
+ check("PAYG workload estimate",decide(ps,{as_of:day,scope:"linked",provider_ids:["cql"],workload:{input_tokens:10000000,output_tokens:1000000},objectives:[{key:"workload.uncached_text_cost",direction:"min",unit:"CAD"}]}).candidates[0].metrics["workload.uncached_text_cost"].value===2.1);
+ check("zero-budget legacy query",query(ps,{asOf:day,budget:"0"}).length===0);
+ check("no unlinked private plan",!query(ps,{asOf:day,budget:"10",zdr:true}).some(x=>x.id==="vora"));
+ check("legacy combined returns linked",query(ps,{asOf:day,budget:"10",zdr:true}).some(x=>x.id==="opencode"));
+ check("deterministic frontier",JSON.stringify(decide([...ps].reverse(),spec))===JSON.stringify(d));
+ const p=newProvider("new-service","New Service","https://example.com/",day);
+ check("new contributor stub valid",validate([p]).length===0);
+ check("new stub cannot become qualified",decide([p],spec).frontier.length===0);
+ const x=JSON.parse(JSON.stringify(ps));x.find(p=>p.id==="opencode").plans[0].route_ids=["nonexistent"];check("broken route link rejected",validate(x).length>0);
+ const y=JSON.parse(JSON.stringify(ps));y.find(p=>p.id==="cql").plans[0].metrics.input_rate.unit="USD/Mtoken";check("PAYG unit mismatch rejected",validate(y).length>0);
+ const z=JSON.parse(JSON.stringify(ps));z.find(p=>p.id==="opencode").plans[0].metrics.fake={value:NaN,unit:"score"};check("nonfinite metric rejected",validate(z).length>0);
+ let refused=false;try{decide(ps,{...spec,objectives:[{key:"plan.price",direction:"maximize",unit:"USD/month"}]})}catch{refused=true}check("malformed objective rejected",refused);
+ refused=false;try{decide(ps,{...spec,require:[{key:"route.training",op:"eq",value:"unknown",unit:"category"}]})}catch{refused=true}check("unknown is not explicit eligibility",refused);
+ const s={as_of:day,scope:"plan",objectives:[{key:"plan.price",direction:"min",unit:"USD/month"},{key:"plan.metric.concurrency",direction:"max",unit:"request"}]};
+ const make=(id,amount,n)=>({...p,id,plans:[{id:"a",amount:String(amount),currency:"USD",period:"month",mechanism:"subscription",metrics:{concurrency:{value:n,unit:"request"}},observed_at:day,review_after:"2099-01-01"}]});
+ const q=decide([make("a",2,1),make("b",3,2),make("c",4,1)],s);check("Pareto tradeoff and dominated candidate",JSON.stringify(q.frontier)===JSON.stringify(["a/a","b/a"]));
+ check("no objective no fabricated winner",decide(ps,{as_of:day,scope:"plan"}).frontier.length===0);
+ check("unknown custom criterion explicit",decide(ps,{as_of:day,scope:"plan",require:[{key:"plan.metric.some_new_measure",op:"gte",value:1,unit:"score"}]}).counts.undetermined>0);
+}

@@ -1,0 +1,17 @@
+{
+  "schema_version": "1.0.0",
+  "id": "example-service",
+  "name": "Example Service",
+  "website": "https://example.com/",
+  "category": "unclassified",
+  "discovery": {
+    "date": "2026-12-15",
+    "status": "unverified_lead",
+    "summary": "New discovery; needs primary-source review."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": []
+}

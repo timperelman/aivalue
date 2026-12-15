@@ -72,13 +72,127 @@
     "plans": {
       "type": "array",
       "items": {
-        "$ref": "#/$defs/claim"
+        "allOf": [
+          {
+            "$ref": "#/$defs/claim"
+          },
+          {
+            "type": "object",
+            "required": [
+              "amount",
+              "currency",
+              "period",
+              "mechanism",
+              "details"
+            ],
+            "properties": {
+              "amount": {
+                "type": [
+                  "string",
+                  "null"
+                ]
+              },
+              "currency": {
+                "type": "string",
+                "pattern": "^[A-Z]{3}$"
+              },
+              "period": {
+                "enum": [
+                  "month",
+                  "member_month",
+                  "usage"
+                ]
+              },
+              "mechanism": {
+                "type": "string"
+              },
+              "details": {
+                "type": "string"
+              },
+              "route_ids": {
+                "type": "array",
+                "minItems": 1,
+                "uniqueItems": true,
+                "items": {
+                  "type": "string"
+                }
+              },
+              "metrics": {
+                "$ref": "#/$defs/metrics"
+              }
+            }
+          }
+        ]
       }
     },
     "routes": {
       "type": "array",
       "items": {
-        "$ref": "#/$defs/claim"
+        "allOf": [
+          {
+            "$ref": "#/$defs/claim"
+          },
+          {
+            "type": "object",
+            "required": [
+              "model",
+              "retention",
+              "training",
+              "cache",
+              "automated_use",
+              "attestation",
+              "details"
+            ],
+            "properties": {
+              "model": {
+                "type": "string"
+              },
+              "retention": {
+                "enum": [
+                  "declared_zero",
+                  "retained",
+                  "unknown"
+                ]
+              },
+              "training": {
+                "enum": [
+                  "prohibited",
+                  "permitted",
+                  "unknown"
+                ]
+              },
+              "cache": {
+                "enum": [
+                  "unknown",
+                  "volatile_kv",
+                  "persistent_possible",
+                  "none"
+                ]
+              },
+              "automated_use": {
+                "enum": [
+                  "unknown",
+                  "permitted",
+                  "restricted",
+                  "prohibited"
+                ]
+              },
+              "attestation": {
+                "enum": [
+                  "unknown",
+                  "provider_claimed",
+                  "client_verified"
+                ]
+              },
+              "details": {
+                "type": "string"
+              },
+              "metrics": {
+                "$ref": "#/$defs/metrics"
+              }
+            }
+          }
+        ]
       }
     },
     "offers": {
@@ -128,6 +242,35 @@
             "null"
           ],
           "format": "date"
+        }
+      }
+    },
+    "metrics": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z][a-z0-9_]*$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "value",
+          "unit"
+        ],
+        "properties": {
+          "value": {
+            "type": [
+              "number",
+              "string",
+              "boolean"
+            ],
+            "not": {
+              "const": "unknown"
+            }
+          },
+          "unit": {
+            "type": "string",
+            "minLength": 1
+          }
         }
       }
     }

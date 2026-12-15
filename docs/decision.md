@@ -1,0 +1,35 @@
+# Decide by your criteria
+
+AIValue ranks **documented candidates**, not the market as a whole. No universal winner or implicit weighting. Agents should provide constraints, objectives and workload, inspect incomplete coverage, refresh decision-critical missing evidence, then rerun. Never turn an eligible documentary candidate into permission to send sensitive data or spend money.
+
+## One command
+
+```sh
+node scripts/registry.mjs decide examples/criteria/low-budget-zdr.json
+node scripts/registry.mjs decide examples/criteria/private-payg.json
+node scripts/registry.mjs decide examples/criteria/multi-objective.json
+```
+
+Supply any JSON file or stdin (argument "-"). Default as_of is current UTC date; set YYYY-MM-DD explicitly for reproducibility. The registry uses the checked-out data and exclusive review/expiry boundaries; for historical comparisons check out the appropriate Git revision. It cannot predict future prices. Stale/future evidence is excluded and shown as a coverage gap. The published Markdown is a dated snapshot, not a live service.
+
+Choose scope: plan (subscription fee etc.), route (model/privacy), linked (only explicit plan-to-route coverage). No unproven joins. The low-budget example requires documented retention only; add no-training and other requirements as needed. Price is a fee, not proof of enough usage. PAYG workload estimate is uncached input/output tokens only, not full accepted-task cost. Account state, fees, taxes, usage rights, geographic restrictions, capacity and actual service quality need separate evidence.
+
+## Criteria syntax
+
+- require: array of {key, op, value, unit}; op is eq, neq, in, lt, lte, gt, gte. Ordered comparisons need numeric values. in uses an array. All constraints must hold.
+- objectives: array of {key, direction: min|max, unit}; each objective is numeric. Pareto frontier includes nondominated eligible candidates; ties and tradeoffs remain. No objectives means filter only.
+- provider_ids: optional explicit provider subset.
+- workload: optional {input_tokens,output_tokens}, nonnegative integers for uncached text cost.
+
+Built-in keys: provider.id, provider.category, plan.id, plan.mechanism, plan.price (currency/period, e.g. USD/month), route.model, route.retention, route.training, route.cache, route.automated_use, route.attestation (category). Arbitrary new typed metrics are supported as plan.metric.<name> and route.metric.<name> without changing the engine. Use the same metric definition and units across candidates (e.g. concurrency/request, context_tokens/token, tool_calling/boolean, benchmark-specific acceptance fraction with identical workload and method). Do not conflate metrics from different benchmark versions. workload.uncached_text_cost is calculated for linked PAYG plans with explicit rates, in original currency.
+
+## Output semantics
+
+- eligible: all specified constraints and objective observations are present, fresh and unit-compatible; documentary only.
+- ineligible: at least one documented constraint fails.
+- undetermined: evidence is missing, stale, type- or unit-incompatible; never scored as zero or silently discarded.
+- coverage: provider-level missing candidates, stale/future count, source URLs and discovery leads. A missing plan-route link is a gap, not a negative privacy judgment.
+- frontier: nondominated IDs among eligible candidates only. Inspect metrics with per-field source/date, conditions, failures, unknowns and coverage. If gaps exist, conditional_frontier_incomplete is not an overall winner; even a complete conditional frontier is not an independent audit.
+- No implicit FX, no annual-to-monthly conversion, no automatic quota extrapolation, no invented performance. Contribute comparable evidence rather than normalizing incompatible vendor-credit units.
+
+For agents without Node, read [aggregate JSON](../dist/registry.json) or individual records; apply identical constraints and cite source. To resolve gaps, prioritize candidates whose missing facts could change the frontier; check official current pricing, terms, model IDs, routes, quota and account constraints. For a criterion not yet modeled, add a typed scoped metric or explicitly abstain. Arbitrary natural-language criteria are not automatically computable without operational definitions/evidence.

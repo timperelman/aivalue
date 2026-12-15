@@ -29,7 +29,8 @@
       "details": "First year for signups until Dec 31; then EUR29.90 plus tax; no token counting advertised.",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
-      "review_after": "2026-12-22"
+      "review_after": "2026-12-22",
+      "effective_until": "2027-01-01"
     }
   ],
   "routes": [],

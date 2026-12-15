@@ -2,6 +2,8 @@ import fs from "node:fs";
 import path from "node:path";
 import {fileURLToPath} from "node:url";
 import {validate,query,render} from "./core.mjs";
+import {decide,newProvider} from "./decision.mjs";
+import {runDecisionTests} from "../tests/decision.test.mjs";
 import {runTests} from "../tests/registry.test.mjs";
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
 const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),"utf8"));
@@ -10,7 +12,7 @@ const day=read("registry/meta.json").snapshot;
 const [cmd,...args]=process.argv.slice(2);
 const errors=validate(records);if(errors.length)throw Error(errors.join("\n"));
 if(cmd==="validate"){console.log("Valid providers: "+records.length)}
-else if(cmd==="test"){runTests(records,day)}
+else if(cmd==="test"){runTests(records,day);runDecisionTests(records,day)}
 else if(cmd==="generate"||cmd==="check"){
  for(const [p,c] of Object.entries(render(records,day))){
   const dest=path.join(root,p);
@@ -18,6 +20,16 @@ else if(cmd==="generate"||cmd==="check"){
   else{fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,c)}
  }
  console.log(cmd+" OK")
+}else if(cmd==="decide"){
+ if(args.length!==1)throw Error("Usage: decide criteria.json (or - for stdin)");
+ const spec=JSON.parse(fs.readFileSync(args[0]==="-"?0:args[0],"utf8"));
+ if(spec.as_of===undefined)spec.as_of=new Date().toISOString().slice(0,10);
+ console.log(JSON.stringify(decide(records,spec),null,2));
+}else if(cmd==="new-provider"){
+ if(args.length!==3)throw Error("Usage: new-provider slug \"Name\" https://website/");
+ const p=newProvider(args[0],args[1],args[2],new Date().toISOString().slice(0,10));
+ const dest=path.join(root,"registry/providers",p.id+".json");
+ fs.writeFileSync(dest,JSON.stringify(p,null,2)+"\n",{flag:"wx"});console.log("Created "+dest+"; run generate and check before PR");
 }else if(cmd==="query"){
  const opts={};
  const flags={"--provider":"provider","--as-of":"asOf","--budget-usd":"budget","--zdr":"zdr","--no-training":"noTraining","--no-cache":"noCache","--automated-use":"automated"};
@@ -25,4 +37,4 @@ else if(cmd==="generate"||cmd==="check"){
  if(!opts.asOf||!/^\d{4}-\d{2}-\d{2}$/.test(opts.asOf)||isNaN(Date.parse(opts.asOf))||new Date(opts.asOf).toISOString().slice(0,10)!==opts.asOf)throw Error("Explicit valid --as-of YYYY-MM-DD required");
  if(opts.budget!==undefined&&!/^(0|[1-9]\d*)(\.\d{1,2})?$/.test(opts.budget))throw Error("Invalid USD budget");
  console.log(JSON.stringify(query(records,opts),null,2));
-}else throw Error("Use validate | test | generate | check | query");
+}else throw Error("Use validate | test | generate | check | query | decide | new-provider");
