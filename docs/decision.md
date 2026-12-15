@@ -60,3 +60,5 @@ Dated campaigns are not assumed usable. Provide explicit `offer_context` keyed b
 
 ### Token-credit plans
 `node scripts/registry.mjs decide examples/criteria/mimo-credit-fit.json` estimates regular-rate credits for one exact model over a whole-month workload, using plan capacity plus fresh model-specific credit factors. Half-credits use integer arithmetic; unknown nonzero components abstain. This is a documentary conditional estimate excluding existing consumption, other features, timing discounts and account admission. Specify the provider-specific basis on hard constraints. The metric dictionary is validated by the CLI; new scoped metrics require a definition, matching type/unit and basis when required.
+
+The quota input contract is [schemas/quota.schema.json](../schemas/quota.schema.json). Route IDs must be unique within each window; this cross-item constraint is enforced by the executable. For full native verification in a local Git checkout, run `timeout 180s bash scripts/verify-native.sh HEAD`. The verifier uses an isolated archive and does not alter the checkout, spend money or contact inference providers.

@@ -1,0 +1,44 @@
+#!/usr/bin/env bash
+# Run the native CLI from an isolated tracked snapshot. No packages, inference or CI.
+set -euo pipefail
+repo=$(git rev-parse --show-toplevel)
+commit=$(git -C "$repo" rev-parse --verify "${1:-HEAD}^{commit}")
+tmp=$(mktemp -d)
+trap 'rm -rf -- "$tmp"' EXIT
+git -C "$repo" archive --format=tar "$commit" | tar -xf - -C "$tmp"
+cd "$tmp"
+printf 'source_commit=%s\nnode_version=%s\n' "$commit" "$(node --version)"
+day=$(node -p 'JSON.parse(require("fs").readFileSync("registry/meta.json","utf8")).snapshot')
+run() {
+  printf 'RUN %s\n' "$*"
+  timeout 30s node scripts/registry.mjs "$@"
+}
+json() {
+  printf 'RUN %s\n' "$*"
+  timeout 30s node scripts/registry.mjs "$@" > "$tmp/native-output.json"
+  node -e 'JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"))' "$tmp/native-output.json"
+  printf 'JSON_OK\n'
+}
+run validate
+run test
+run check
+json fields linked "$day"
+json quota examples/quota-openkodo.json
+for f in examples/criteria/*.json; do json decide "$f"; done
+json query --as-of "$day" --zdr --no-training
+json due "$day"
+json measurements examples/evaluation-fixture.json "$day"
+fixture=aivalue-native-verify-fixture
+test ! -e "registry/providers/$fixture.json"
+run new-provider "$fixture" "Native verification fixture" https://example.com/
+cp "registry/providers/$fixture.json" "$tmp/fixture-before.json"
+if timeout 30s node scripts/registry.mjs new-provider "$fixture" "Must not overwrite" https://example.com/ >"$tmp/duplicate.log" 2>&1; then
+  echo 'FAIL duplicate provider accepted' >&2
+  exit 1
+fi
+grep -q EEXIST "$tmp/duplicate.log"
+cmp "$tmp/fixture-before.json" "registry/providers/$fixture.json"
+echo 'PASS duplicate provider rejected without mutation'
+run generate
+run check
+echo "NATIVE_CLI_ACCEPTANCE_PASS $commit"
