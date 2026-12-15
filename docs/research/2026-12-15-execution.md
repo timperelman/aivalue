@@ -20,3 +20,7 @@ Pinned source: [061eab15407eabae22286829c66427cd3b057e75](https://github.com/tim
 
 ## Additional decision-critical evidence
 OpenKodo billing and FAQ now supply 24 model/plan links and revised quota rules, including grandfathered billing cycles; OpenCode shares quotas and DeepSeek ZDR has a December 31 expiry. Alternate official pages recovered documentary evidence for Charm Hyper, MiMo, Kimi and Z.ai. Charm prices from indexed plan table require checkout verification; personal plan training is explicitly permitted. MiMo regular monthly credit conversion is documented, coding-only rights retained. Kimi prices limited to China; Z.ai discounted prices not treated as guaranteed. No live provider access or spend.
+
+### Exact quota and decision consumer verification
+
+Updated release: [manifest](../releases/2026-12-15-9427f49.json). The OpenKodo example fits the monthly quota but exceeds the weekly quota; the MiMo credit-fit example conditionally selects Lite. All 82 connector-suite assertions and 18 virtual CLI checks passed; 73 canonical records, nine regenerated views and 16 input/source blobs matched the candidate tree. Node executed 16 assertions against the two hash-identical native modules using a selected documentary projection. Full native CLI remains NOT_RUN; the pinned verifier passed Bash syntax checking.

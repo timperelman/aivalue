@@ -124,5 +124,60 @@
       "status": "PARTIAL",
       "evidence_or_residual": "Baseline review and pinned data snapshot delivered; market-complete, current, decision-grade evidence and original terminal acceptance remain open."
     }
-  ]
+  ],
+  "latest_update": {
+    "manifest": "docs/releases/2026-12-15-9427f49.json",
+    "source_commit": "9427f49957bf32afead351e9ba2b87f484b8e675",
+    "source_tree": "d47f3f95825339ef4a2e62b8afaaad35550bef95",
+    "as_of": "2026-12-15",
+    "status": "PARTIAL_NOT_TERMINALLY_ACCEPTED",
+    "coverage": {
+      "catalogue": 73,
+      "documentary": 73,
+      "linked_providers": 22,
+      "plans": 92,
+      "routes": 123,
+      "offers": 10
+    },
+    "verification": {
+      "connector_suite_assertions": 82,
+      "virtual_cli_paths": 18,
+      "source_input_blobs": 16,
+      "canonical_provider_blobs": 73,
+      "generated_views": 9,
+      "native_module_assertions": 16,
+      "native_module_source_blobs": {
+        "scripts/dates.mjs": "6b83ce8a7a6b9c782f74a4c4edcf20476daedca4",
+        "scripts/quota.mjs": "0599cb3b98e1d3ca992485370f615abfec57e0ee"
+      },
+      "native_inputs": "selected documentary projection, not complete checkout",
+      "native_verifier_syntax": "PASS",
+      "native_verifier_blob": "811d8a89a6d41d2582967b17e9accb5e757ce739",
+      "full_native_cli": "NOT_RUN: GitHub DNS/checkout unavailable in container"
+    },
+    "task_deltas": {
+      "AV-01": "PARTIAL: native date/quota modules verified; full native CLI pending",
+      "AV-03": "PARTIAL: CLI now enforces dictionary for typed metric scope/unit/basis",
+      "AV-04": "PARTIAL: 24 OpenKodo plan/model links and four previously inaccessible provider documents recovered",
+      "AV-07": "PARTIAL: billing revisions, retention expiry and offer context handled",
+      "AV-08": "PARTIAL: exact shared multi-window quota arithmetic and MiMo credit feasibility implemented and consumed",
+      "AV-09": "PARTIAL: strict domination distinguishes non-frontier-changing eligibility gaps",
+      "AV-10": "PARTIAL: conditional workload credit frontier demonstrated",
+      "AV-13": "PARTIAL: explicit offer account conditions enforced",
+      "AV-18": "PARTIAL: quota input schema and examples published",
+      "AV-19": "IMPLEMENTED_CONNECTOR_VERIFIED: pinned updated release",
+      "AV-20": "PARTIAL: 82 assertions, 18 virtual CLI paths and 16 native module assertions; full native CLI and independent acceptance pending"
+    },
+    "decisions": [
+      "Prioritized quota feasibility, documentary evidence, metric validation and decision-gap relevance over optional extensions.",
+      "No inferred vendor-credit equivalence, no account or inference execution, no paid CI."
+    ],
+    "residuals": [
+      "Full native CLI checkout and verification",
+      "Decision-grade remaining links, provider-specific quota normalization and operational entitlement/rights",
+      "Live source refresh and independently qualified empirical benchmarks",
+      "Conditional AV-21..23 not activated"
+    ],
+    "resume": "timeout 180s bash scripts/verify-native.sh HEAD"
+  }
 }
