@@ -6,6 +6,9 @@ An evidence-backed, versioned reference for humans, LLMs and software comparing 
 
 ## Start here
 
+- **[Contribute a correction or new provider](CONTRIBUTING.md)** — no local tooling required.
+- **[Find best value by your criteria](docs/decision.md)** — evidence-linked constraints, workload cost and Pareto ranking.
+
 - [Provider catalogue](docs/comparisons/providers.md) — every discovered service, with evidence status.
 - [Subscription prices](docs/comparisons/subscriptions.md) — documented monthly and reserved plans, currencies preserved.
 - [Route-level privacy](docs/comparisons/privacy.md) — distinguish retention, training, cache and contributor routes.
@@ -18,6 +21,8 @@ An evidence-backed, versioned reference for humans, LLMs and software comparing 
 ## Local use (Node.js 18+, no packages)
 
 ```sh
+node scripts/registry.mjs fields linked
+node scripts/registry.mjs decide examples/criteria/low-budget-zdr.json
 node scripts/registry.mjs validate
 node scripts/registry.mjs test
 node scripts/registry.mjs query --as-of 2026-12-15 --zdr --no-training
@@ -26,6 +31,6 @@ node scripts/registry.mjs generate
 node scripts/registry.mjs check
 ```
 
-Query results are documentary candidates only, never a routing authorization. Combined budget and privacy queries fail closed until a plan-to-route compatibility mapping is documented. Run separate exploratory filters if needed. No account, secrets, paid inference or hosted CI is needed.
+Query results are documentary candidates only, never a routing authorization. Combined budget/privacy queries require explicitly documented plan-to-route compatibility. The decision interface returns eligible, ineligible and undetermined candidates plus coverage gaps; never interpret a conditional frontier as an overall market winner. No account, secrets, paid inference or hosted CI is needed.
 
 Canonical files: registry/providers/*.json. Generated files: docs/comparisons/ and dist/. Update records, not derived tables. The snapshot date is explicit in registry/meta.json. See methodology for freshness and limitations. No license grant has yet been selected by the owner.

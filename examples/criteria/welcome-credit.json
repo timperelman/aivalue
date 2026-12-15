@@ -1,0 +1,10 @@
+{
+  "scope": "offer",
+  "objectives": [
+    {
+      "key": "offer.metric.welcome_credit",
+      "direction": "max",
+      "unit": "CAD"
+    }
+  ]
+}

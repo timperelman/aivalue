@@ -1,0 +1,29 @@
+{
+  "scope": "linked",
+  "require": [
+    {
+      "key": "route.model",
+      "op": "eq",
+      "value": "MiniMax M4",
+      "unit": "category"
+    },
+    {
+      "key": "plan.price",
+      "op": "lte",
+      "value": 10,
+      "unit": "USD/month"
+    }
+  ],
+  "objectives": [
+    {
+      "key": "plan.price",
+      "direction": "min",
+      "unit": "USD/month"
+    },
+    {
+      "key": "link.metric.monthly_vendor_allowance",
+      "direction": "max",
+      "unit": "vendor_list_USD/month"
+    }
+  ]
+}

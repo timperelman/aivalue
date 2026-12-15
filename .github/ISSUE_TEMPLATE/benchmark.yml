@@ -1,0 +1,11 @@
+name: Benchmark or decision criterion
+description: Submit reproducible value evidence or request a comparison metric.
+title: "[Evaluation] "
+body:
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Criterion or benchmark and why it matters
+      description: Specify exact model/route, workload, units, source or reproducible evidence, and observed date if available. Public/synthetic inputs only.
+    validations:
+      required: true

@@ -9,8 +9,11 @@ Snapshot: 2026-12-15. Provider declarations, not independent assurance. Stale cl
 | CheapestInference | core | USD 22 | month | reserved | One daily 8-hour block, one request at a time, no token ceiling during block; models: DeepSeek V4.1 Flash, MiMo V2.6 Flash | [source](https://www.cheapestinference.com/pools/) |
 | CheapestInference | frontier | USD 71 | month | reserved | One daily 8-hour block, one request at a time, no token ceiling during block; models: GLM 5.3, MiniMax M3 | [source](https://www.cheapestinference.com/pools/) |
 | CheapestInference | flagship | USD 199 | month | reserved | One daily 8-hour block, one request at a time, no token ceiling during block; models: Kimi K3.1 Pro, Qwen3.8 Max | [source](https://www.cheapestinference.com/pools/) |
+| Canada Quant Labs | digby-payg | Metered | usage | payg | Digby-Dart-1 core API; rate per million tokens; no claim about minimum deposit, taxes or account-specific eligibility. | [source](https://cql.ca/) |
 | OpenCode | go | USD 10 | month | subscription | Shared model allowances, multiple quota windows. | [source](https://opencode.ai/docs/console/go/) |
 | OpenCode | go-plus | USD 40 | month | subscription | Higher limits; up to 10% multimonth discount. | [source](https://opencode.ai/docs/console/go/) |
 | OpenCode | teams | USD 20 | member_month | subscription | Per member; distinct limits. | [source](https://opencode.ai/docs/console/go/) |
 | OpenKodo | lite | USD 4.99 | month | subscription | Up to $60 vendor-list usage, model-dependent. | [source](https://openkodo.ai/pricing) |
+| OpenKodo | go | USD 9.90 | month | subscription | Shared model-weighted allowance. Pricing example confirms MiniMax M4 ($40 vendor-list monthly allowance); DeepSeek V4.1 Flash ($120) exact variant not resolved. No automatic spending authorized. | [source](https://openkodo.ai/pricing) |
+| OpenKodo | pro | USD 19.90 | month | subscription | Advertises up to $250 vendor-list usage, model-dependent; exact model mapping not established. | [source](https://openkodo.ai/pricing) |
 | Vora Compute | launch | EUR 9.90 | month | subscription | First year for signups until Dec 31; then EUR29.90 plus tax; no token counting advertised. | [source](https://voracompute.com/) |

@@ -1,0 +1,24 @@
+name: Provider or correction
+description: Submit a new service, price, privacy claim, model route or promotion.
+title: "[Registry] "
+body:
+  - type: input
+    id: provider
+    attributes:
+      label: Provider and model/plan if applicable
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Source URL
+      description: Official source preferred; community leads are welcome.
+    validations:
+      required: true
+  - type: textarea
+    id: claim
+    attributes:
+      label: What should be added or corrected?
+      description: Include units, scope, observed date, expiry and uncertainty when known. Do not include secrets or private data.
+    validations:
+      required: true
