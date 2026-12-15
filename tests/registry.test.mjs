@@ -15,5 +15,8 @@ check("deterministic generation",JSON.stringify(render(ps,day))===JSON.stringify
 synthetic.routes[0].training="permitted";check("contributor excluded",query([synthetic],{asOf:day,zdr:true,noTraining:true}).length===0);
 synthetic.routes[0].training="unknown";check("unknown training excluded",query([synthetic],{asOf:day,zdr:true,noTraining:true}).length===0);
 synthetic.plans=[{amount:"1",currency:"EUR",period:"month",observed_at:day,review_after:"2099-01-01"}];check("currency not silently converted",query([synthetic],{asOf:day,budget:"10"}).length===0);
+synthetic.plans[0].currency="USD";synthetic.routes[0].training="prohibited";check("combined eligibility requires plan-route evidence",query([synthetic],{asOf:day,budget:"10",zdr:true,noTraining:true}).length===0);
+check("discovery retained in provider lookup",query(ps,{asOf:day,provider:ps[0].id})[0].discovery!==undefined);
+check("missing sources rejected",validate([{...ps[0],sources:undefined}]).length>0);
 console.log(n+" tests passed");
 }

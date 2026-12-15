@@ -26,6 +26,6 @@ node scripts/registry.mjs generate
 node scripts/registry.mjs check
 ```
 
-Query results are documentary candidates only, never a routing authorization. Budget and privacy are independent filters: plan-to-route compatibility requires evidence. No account, secrets, paid inference or hosted CI is needed.
+Query results are documentary candidates only, never a routing authorization. Combined budget and privacy queries fail closed until a plan-to-route compatibility mapping is documented. Run separate exploratory filters if needed. No account, secrets, paid inference or hosted CI is needed.
 
 Canonical files: registry/providers/*.json. Generated files: docs/comparisons/ and dist/. Update records, not derived tables. The snapshot date is explicit in registry/meta.json. See methodology for freshness and limitations. No license grant has yet been selected by the owner.

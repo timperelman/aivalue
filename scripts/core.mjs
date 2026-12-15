@@ -7,6 +7,7 @@ export function validate(records){
   if(typeof p.id!=="string"||!/^[a-z0-9-]+$/.test(p.id)||ids.has(p.id))fail(p.id,"invalid or duplicate provider ID");ids.add(p.id);
   if(p.schema_version!=="1.0.0"||typeof p.name!=="string"||!p.name||!p.discovery||p.discovery.status!=="unverified_lead"||!date(p.discovery.date))fail(p.id,"invalid provider header");
   if(p.website!==null&&(typeof p.website!=="string"||!/^https:\/\//.test(p.website)))fail(p.id,"invalid website");
+  if(!Array.isArray(p.sources)){fail(p.id,"missing sources");continue}
   const sources=new Set();
   for(const s of p.sources||[]){if(typeof s.id!=="string"||sources.has(s.id)||!/^https:\/\//.test(s.url)||!date(s.observed_at)||!s.locator)fail(p.id,"invalid or duplicate source");sources.add(s.id)}
   for(const kind of ["plans","routes","offers","observations"]){
@@ -32,8 +33,10 @@ export function query(records,opts){
   const plans=p.plans.filter(c=>fresh(c,opts.asOf)&&(!opts.budget||c.currency==="USD"&&c.period==="month"&&Number(c.amount)<=Number(opts.budget)));
   const routes=p.routes.filter(c=>fresh(c,opts.asOf)&&(!opts.zdr||c.retention==="declared_zero")&&(!opts.noTraining||c.training==="prohibited")&&(!opts.noCache||c.cache==="none")&&(!opts.automated||c.automated_use==="permitted"));
   if(opts.budget&&!plans.length)continue;
+  // No plan-to-route mapping is documented in v1; combined eligibility fails closed.
+  if(opts.budget&&(opts.zdr||opts.noTraining||opts.noCache||opts.automated))continue;
   if((opts.zdr||opts.noTraining||opts.noCache||opts.automated)&&!routes.length)continue;
-  out.push({id:p.id,name:p.name,plans,routes,offers:p.offers.filter(c=>fresh(c,opts.asOf)),sources:p.sources,qualification:"documentary_candidates_only; no plan-route compatibility inferred"});
+  out.push({id:p.id,name:p.name,website:p.website,category:p.category,discovery:p.discovery,observations:p.observations.filter(c=>fresh(c,opts.asOf)),plans,routes,offers:p.offers.filter(c=>fresh(c,opts.asOf)),sources:p.sources,qualification:"documentary_candidates_only; no plan-route compatibility inferred"});
  }
  return out;
 }
