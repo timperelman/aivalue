@@ -1,0 +1,128 @@
+{
+  "as_of": "2026-12-15",
+  "source_commit": "061eab15407eabae22286829c66427cd3b057e75",
+  "plan": "docs/execution-plan.json",
+  "status": "PARTIAL_NOT_TERMINALLY_ACCEPTED",
+  "tasks": [
+    {
+      "id": "AV-01",
+      "status": "PARTIAL",
+      "evidence_or_residual": "Exact-source V8 and CLI dispatch run; native Node E2E not run because GitHub DNS/archive transfer blocked."
+    },
+    {
+      "id": "AV-02",
+      "status": "PARTIAL",
+      "evidence_or_residual": "73 identities accounted for; Cline/Kilo corrected, Pi/hackathon excluded, unresolved identities preserved. Further service/endpoint scope reconciliation needed."
+    },
+    {
+      "id": "AV-03",
+      "status": "PARTIAL",
+      "evidence_or_residual": "Metric dictionary, basis, provenance, effective dates and typed comparisons integrated; full semantic dictionary enforcement remains incomplete."
+    },
+    {
+      "id": "AV-04",
+      "status": "PARTIAL",
+      "evidence_or_residual": "All 15 named subscription leads reviewed or attempted; Charm Hyper inaccessible; exact model caps, fallback, account/rights terms incomplete."
+    },
+    {
+      "id": "AV-05",
+      "status": "PARTIAL",
+      "evidence_or_residual": "Metered/confidential provider sources reviewed, scoped claims added; attestation and exact route rights/rates not universally verified."
+    },
+    {
+      "id": "AV-06",
+      "status": "IMPLEMENTED_DOCUMENTARY",
+      "evidence_or_residual": "73/73 baseline entries have primary documentary observations or explicit unsuccessful/insufficient source attempts. This does not establish comprehensive discovery of the external market or full route qualification."
+    },
+    {
+      "id": "AV-07",
+      "status": "PARTIAL",
+      "evidence_or_residual": "As-of, inclusive start, exclusive end/review and contradiction handling integrated; exact timezone and grandfathered account terms incomplete."
+    },
+    {
+      "id": "AV-08",
+      "status": "PARTIAL",
+      "evidence_or_residual": "Exact token/cache decimal metering and noncomparability of vendor-credit units integrated; joint quota feasibility, deposits, ancillary fees and complete entitlement rules not established."
+    },
+    {
+      "id": "AV-09",
+      "status": "PARTIAL",
+      "evidence_or_residual": "Decision-relevant evidence gaps surfaced by priority and sources; stronger quantified value-of-information/interval dominance not implemented."
+    },
+    {
+      "id": "AV-10",
+      "status": "PARTIAL",
+      "evidence_or_residual": "Pareto plus explicit lexicographic selection, abstention and example decisions executed; native consumer and complete arbitrary criterion coverage not established."
+    },
+    {
+      "id": "AV-11",
+      "status": "PARTIAL",
+      "evidence_or_residual": "Manual due source enumeration, source review and digest comparison implemented; autonomous live fetch/refresh not executed, no raw page digest captured."
+    },
+    {
+      "id": "AV-12",
+      "status": "IMPLEMENTED_CONNECTOR_VERIFIED",
+      "evidence_or_residual": "Semantic changes and expiry crossing implemented; actual prior-to-current diff returned 167 events; exact-source connector verification only."
+    },
+    {
+      "id": "AV-13",
+      "status": "PARTIAL",
+      "evidence_or_residual": "Ten offer records incl. future start and conflicting dates/conditions; exact timezone, account eligibility and full current market offer inventory remain open."
+    },
+    {
+      "id": "AV-14",
+      "status": "IMPLEMENTED_CONNECTOR_VERIFIED",
+      "evidence_or_residual": "Versioned receipt schema and measurement aggregation, decimal charge and failed attempts; fixture exclusion verified."
+    },
+    {
+      "id": "AV-15",
+      "status": "IMPLEMENTED_CONNECTOR_VERIFIED",
+      "evidence_or_residual": "Decision consumes matching current real receipt groups, scopes evidence and excludes published fixtures; no real provider observations available."
+    },
+    {
+      "id": "AV-16",
+      "status": "BLOCKED",
+      "evidence_or_residual": "No authorized provider credentials with verified permitted benchmarking, workload/cost and rights. No live comparison performed."
+    },
+    {
+      "id": "AV-17",
+      "status": "PARTIAL",
+      "evidence_or_residual": "Existing templates, guestbook, issue #5, gaps, receipt example and new-provider/generator paths; independent human usability not observed."
+    },
+    {
+      "id": "AV-18",
+      "status": "PARTIAL",
+      "evidence_or_residual": "Compact index, agent entrypoint and CLI examples; no independent downstream human/agent cold-use validation."
+    },
+    {
+      "id": "AV-19",
+      "status": "IMPLEMENTED_CONNECTOR_VERIFIED",
+      "evidence_or_residual": "Pinned snapshot and export Git blob manifest; no GitHub Release object claimed."
+    },
+    {
+      "id": "AV-20",
+      "status": "PARTIAL",
+      "evidence_or_residual": "Exact-source connector checks: 60 assertions, 19 CLI dispatch paths, 73 canonical blobs, nine derived exports, 14 source/input blobs; native and independent acceptance open."
+    },
+    {
+      "id": "AV-21",
+      "status": "CONDITIONAL_NOT_ACTIVATED",
+      "evidence_or_residual": "No evidence static Markdown/export access fails a real consumer need."
+    },
+    {
+      "id": "AV-22",
+      "status": "CONDITIONAL_NOT_ACTIVATED",
+      "evidence_or_residual": "No real downstream MCP consumer requirement demonstrated."
+    },
+    {
+      "id": "AV-23",
+      "status": "CONDITIONAL_NOT_ACTIVATED",
+      "evidence_or_residual": "No approved scheduler or available authorized Discussions administration route; manual workflow remains."
+    },
+    {
+      "id": "AV-24",
+      "status": "PARTIAL",
+      "evidence_or_residual": "Baseline review and pinned data snapshot delivered; market-complete, current, decision-grade evidence and original terminal acceptance remain open."
+    }
+  ]
+}

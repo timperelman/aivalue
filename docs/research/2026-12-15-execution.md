@@ -13,3 +13,7 @@ Reviewed official materials for Cline, Kilo, Pi, Merry Shipmas, Baseten, Firewor
 ## Fourth evidence tranche
 
 All remaining catalogue leads were checked through official product/pricing pages or documented inaccessible/insufficient retrieval. The resulting evidence is intentionally product-level for most entries, not a complete route qualification. Asari's previously unresolved identity and exact serverless rates are recorded; CometAPI's future campaign cannot qualify before launch. No free credit claimed or inference called. Remaining source and exact endpoint gaps stay open.
+
+## Integrated connector execution and residuals
+
+Pinned source: [061eab15407eabae22286829c66427cd3b057e75](https://github.com/timperelman/aivalue/commit/061eab15407eabae22286829c66427cd3b057e75). [Release manifest](../releases/2026-12-15-061eab1.json) and [24-task execution receipt](2026-12-15-execution-status.json). Exact source/inputs and provider data matched Git blob hashes; 60 assertions and 19 CLI dispatch paths passed using connector V8 and a virtual filesystem. The native Node CLI, independent consumer validation, and matched provider inference were not run. Native clone/archive transfer failed; no unauthorized cloud compute, provider inference or CI was used. The original plan remains the acceptance contract. The receipt is evidence, not a new task queue.

@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "release_kind": "pinned_git_snapshot",
+  "as_of": "2026-12-15",
+  "source_commit": "061eab15407eabae22286829c66427cd3b057e75",
+  "source_tree": "92f7f8c23742f4a99504770ffca999f3226a8c21",
+  "hash_algorithm": "Git blob SHA-1 (blob header + UTF-8 bytes)",
+  "exports": {
+    "dist/index.json": "004165a88db67b4ff0a144c7aea3fcb9ccb08da5",
+    "docs/comparisons/providers.md": "1b51be1f26bab2aa8cbd7df6e77b59a8d63c4d94",
+    "docs/comparisons/subscriptions.md": "a4da901e4745cada3292b806b1501f63cf8eb34e",
+    "docs/comparisons/privacy.md": "3c7e663314449d7829720c61ed9c8c5926b30706",
+    "docs/comparisons/promotions.md": "a3708b9f48f522f93d39ba8b8123f2fcdc59c689",
+    "dist/registry.json": "78a909f0bb08e58587aaed14261c3c3e0a235b13",
+    "dist/providers.jsonl": "880c748d4a85f5173f5cfe964f8e87bc8419fe0b",
+    "dist/active-promotions.json": "3f85c4bee064234468621f59b1a0a7b79b482a6b",
+    "dist/offers.csv": "69f89047f8776a60e1ef111538c2d4180ee4023b"
+  },
+  "canonical_provider_blobs_verified": 73,
+  "source_input_blobs_verified": 14,
+  "verification": {
+    "environment": "Connector V8, exact-source readback, import stripping and virtual filesystem; not native Node or independent browser/user acceptance",
+    "assertions_passed": 60,
+    "cli_paths_passed": 19,
+    "cli_paths": [
+      "validate",
+      "test",
+      "check",
+      "fields",
+      "low-budget-zdr",
+      "minimax-allowance",
+      "private-payg",
+      "multi-objective",
+      "due",
+      "due scoped",
+      "changes",
+      "measurements fixture exclusion",
+      "decide with fixture",
+      "new-provider",
+      "overwrite rejection",
+      "generate fixture",
+      "check fixture",
+      "restore generate",
+      "restore check"
+    ],
+    "native_node": "NOT_RUN: clone/archive transfer unavailable",
+    "live_inference": "NOT_RUN: no authorized provider credentials and bounded cost/rights evidence"
+  },
+  "coverage": {
+    "entries": 73,
+    "documentary": 69,
+    "linked": 18,
+    "plans": 71,
+    "routes": 113,
+    "offers": 10,
+    "unreviewed_entries": 0,
+    "unavailable_or_insufficient": 4
+  },
+  "known_limits": [
+    "Documentary source coverage does not establish full route qualification.",
+    "Some providers and privacy, rate, rights and account criteria remain unresolved.",
+    "No empirical measured provider comparison.",
+    "Native Node and live refresh acceptance remain open."
+  ]
+}

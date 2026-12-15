@@ -48,3 +48,7 @@ Canonical files: registry/providers/*.json. Generated files: docs/comparisons/ a
 Software: [MIT](LICENSES/MIT.txt). Original documentation and registry/database content, including generated data: [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Commercial reuse and adaptation are permitted under the applicable terms. See [scope, attribution and third-party rights](LICENSE.md) and [machine-readable license allocation](REUSE.toml).
 
 Measured evidence can be supplied to `decide` using `--receipts`; see [evaluation protocol](evaluations/protocols/accepted-task-cost.md). The engine distinguishes documentary and contributed measured evidence.
+
+### Verified snapshot (2026-12-15)
+
+[Release manifest](docs/releases/2026-12-15-061eab1.json) pins the source and nine derived exports. [Execution receipt](docs/research/2026-12-15-execution-status.json) reconciles the 24 original tasks and distinguishes connector verification from open native and empirical acceptance.
