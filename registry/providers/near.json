@@ -9,9 +9,34 @@
     "status": "unverified_lead",
     "summary": "TEE/incognito routing lead."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://near.ai/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "TEE-hosted open models and response attestation claim"
+    }
+  ],
   "plans": [],
-  "routes": [],
+  "routes": [
+    {
+      "id": "tee-api",
+      "model": "TEE-hosted open models (model unspecified)",
+      "source": "home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Provider claims hardware-signed proof with response and Intel TDX/NVIDIA GPU TEE; exact model/rate, retention, training and client verification unresolved.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": []
+  "observations": [],
+  "decision_scope": "inference_candidate"
 }

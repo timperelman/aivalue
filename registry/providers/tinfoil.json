@@ -9,9 +9,230 @@
     "status": "unverified_lead",
     "summary": "Attested CPU/GPU enclave lead."
   },
-  "sources": [],
-  "plans": [],
-  "routes": [],
+  "sources": [
+    {
+      "id": "privacy",
+      "url": "https://tinfoil.sh/privacy",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Section 2: inference API content, enclave cache and auxiliary services"
+    },
+    {
+      "id": "faq",
+      "url": "https://tinfoil.sh/security-and-privacy-faq",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Attestation scope and admitted enclave set"
+    },
+    {
+      "id": "pricing",
+      "url": "https://tinfoil.sh/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Inference API model rate table"
+    }
+  ],
+  "plans": [
+    {
+      "id": "deepseek-v4-1-flash-payg",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published model rates; excludes auxiliary services and tax.",
+      "route_ids": [
+        "deepseek-v4-1-flash"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.6,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.01,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.45,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "glm-5-3-payg",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published model rates; excludes auxiliary services and tax.",
+      "route_ids": [
+        "glm-5-3"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 1.8,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.45,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 5.75,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "kimi-k3-1-pro-payg",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published model rates; excludes auxiliary services and tax.",
+      "route_ids": [
+        "kimi-k3-1-pro"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 4,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.4,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 20,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "gpt-oss-payg",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published model rates; excludes auxiliary services and tax.",
+      "route_ids": [
+        "gpt-oss"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.6,
+          "unit": "USD/Mtoken"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "inference-api",
+      "model": "Secure enclave inference API (model-specific pricing unresolved)",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "volatile_kv",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Provider states prompts/responses not retained after response; temporary prefix state inside encrypted enclave memory, evicted over time, not persistent across restart. Optional chat/auxiliary tools excluded; attestation not verified by AIValue.",
+      "effective_until": null
+    },
+    {
+      "id": "deepseek-v4-1-flash",
+      "model": "DeepSeek V4.1 Flash",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "volatile_kv",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Provider declaration for core inference API, encrypted enclave prefix cache, client attestation required. Exact model version when not named remains unresolved.",
+      "effective_until": null
+    },
+    {
+      "id": "glm-5-3",
+      "model": "GLM 5.3",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "volatile_kv",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Provider declaration for core inference API, encrypted enclave prefix cache, client attestation required. Exact model version when not named remains unresolved.",
+      "effective_until": null
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "model": "Kimi K3.1 Pro",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "volatile_kv",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Provider declaration for core inference API, encrypted enclave prefix cache, client attestation required. Exact model version when not named remains unresolved.",
+      "effective_until": null
+    },
+    {
+      "id": "gpt-oss",
+      "model": "GPT-OSS (variant unspecified)",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "volatile_kv",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Provider declaration for core inference API, encrypted enclave prefix cache, client attestation required. Exact model version when not named remains unresolved.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": []
+  "observations": [
+    {
+      "id": "attestation",
+      "source": "faq",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Provider documents verification of boot software, inference server, weights, GPU and request encryption key. Client verification remains necessary."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

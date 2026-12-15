@@ -1,4 +1,4 @@
-import {validateDecisionData} from "./decision.mjs";
+import {validateDecisionData,freshForDecision} from "./decision.mjs";
 export function validate(records){
  const errors=[],ids=new Set();
  const fail=(p,m)=>errors.push(`${p}: ${m}`);
@@ -10,12 +10,15 @@ export function validate(records){
   if(p.website!==null&&(typeof p.website!=="string"||!/^https:\/\//.test(p.website)))fail(p.id,"invalid website");
   if(!Array.isArray(p.sources)){fail(p.id,"missing sources");continue}
   const sources=new Set();
-  for(const s of p.sources||[]){if(typeof s.id!=="string"||sources.has(s.id)||!/^https:\/\//.test(s.url)||!date(s.observed_at)||!s.locator)fail(p.id,"invalid or duplicate source");sources.add(s.id)}
+  if(p.decision_scope!==undefined&&!["non_inference_catalogue","inference_candidate","unresolved"].includes(p.decision_scope))fail(p.id,"invalid decision scope");
+  for(const s of p.sources||[]){if(!s||typeof s!=="object"){fail(p.id,"invalid source");continue}if(typeof s.id!=="string"||sources.has(s.id)||typeof s.url!=="string"||!/^https:\/\//.test(s.url)||!date(s.observed_at)||!s.locator)fail(p.id,"invalid or duplicate source");sources.add(s.id)}
   for(const kind of ["plans","routes","offers","observations"]){
    const keys=new Set();if(!Array.isArray(p[kind])){fail(p.id,"missing "+kind);continue}
    for(const c of p[kind]){
+    if(!c||typeof c!=="object"){fail(p.id,"invalid "+kind+" claim");continue}
     if(typeof c.id!=="string"||!c.id||keys.has(c.id))fail(p.id,"duplicate/invalid "+kind+" ID");keys.add(c.id);
     if(!sources.has(c.source)||c.evidence!=="provider_declaration"||!date(c.observed_at)||!date(c.review_after)||c.review_after<c.observed_at)fail(p.id,"invalid evidence "+c.id);
+    if(c.effective_from!=null&&(!date(c.effective_from)||(c.effective_until!=null&&c.effective_from>=c.effective_until)))fail(p.id,"invalid effective start "+c.id);
     if(c.effective_until!=null&&(!date(c.effective_until)||c.effective_until<=c.observed_at))fail(p.id,"invalid expiry "+c.id);
     if(kind==="plans"&&(!/^[A-Z]{3}$/.test(c.currency)||!(c.period==="usage"?c.amount===null:typeof c.amount==="string"&&/^(0|[1-9]\d*)(\.\d{1,2})?$/.test(c.amount)&&["month","member_month"].includes(c.period))))fail(p.id,"invalid price "+c.id);
     if(kind==="routes"&&(!["declared_zero","retained","unknown"].includes(c.retention)||!["prohibited","permitted","unknown"].includes(c.training)||!["unknown","volatile_kv","persistent_possible","none"].includes(c.cache)||!["unknown","permitted","restricted","prohibited"].includes(c.automated_use)||!["unknown","provider_claimed","client_verified"].includes(c.attestation)||!c.model))fail(p.id,"invalid route "+c.id);
@@ -25,7 +28,7 @@ export function validate(records){
  return errors.concat(validateDecisionData(records));
 }
 
-export function fresh(c,asOf){return c.observed_at<=asOf&&asOf<c.review_after&&(c.effective_until==null||asOf<c.effective_until)}
+export function fresh(c,asOf){return freshForDecision(c,asOf)}
 
 export function query(records,opts){
  const out=[];

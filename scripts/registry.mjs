@@ -3,6 +3,8 @@ import path from "node:path";
 import {fileURLToPath} from "node:url";
 import {validate,query,render} from "./core.mjs";
 import {decide,newProvider,fieldIndex} from "./decision.mjs";
+import {dueSources,semanticChanges,receiptMetrics} from "./lifecycle.mjs";
+import {runLifecycleTests} from "../tests/lifecycle.test.mjs";
 import {runDecisionTests} from "../tests/decision.test.mjs";
 import {runTests} from "../tests/registry.test.mjs";
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
@@ -12,7 +14,7 @@ const day=read("registry/meta.json").snapshot;
 const [cmd,...args]=process.argv.slice(2);
 const errors=validate(records);if(errors.length)throw Error(errors.join("\n"));
 if(cmd==="validate"){console.log("Valid providers: "+records.length)}
-else if(cmd==="test"){runTests(records,day);runDecisionTests(records,day)}
+else if(cmd==="test"){runTests(records,day);runDecisionTests(records,day);runLifecycleTests(records,day)}
 else if(cmd==="generate"||cmd==="check"){
  for(const [p,c] of Object.entries(render(records,day))){
   const dest=path.join(root,p);
@@ -20,14 +22,24 @@ else if(cmd==="generate"||cmd==="check"){
   else{fs.mkdirSync(path.dirname(dest),{recursive:true});fs.writeFileSync(dest,c)}
  }
  console.log(cmd+" OK")
+}else if(cmd==="due"){
+ if(args.length<1||args.length>2)throw Error("Usage: due YYYY-MM-DD [criteria.json]");
+ const spec=args[1]?JSON.parse(fs.readFileSync(args[1],"utf8")):null;console.log(JSON.stringify(dueSources(records,args[0],spec),null,2));
+}else if(cmd==="changes"){
+ if(args.length!==2)throw Error("Usage: changes previous-registry.json YYYY-MM-DD");
+ const before=JSON.parse(fs.readFileSync(args[0],"utf8"));console.log(JSON.stringify(semanticChanges(before.providers,records,args[1],before.as_of??args[1]),null,2));
+}else if(cmd==="measurements"){
+ if(args.length!==2)throw Error("Usage: measurements receipts.json YYYY-MM-DD");
+ console.log(JSON.stringify(receiptMetrics(JSON.parse(fs.readFileSync(args[0],"utf8")),args[1]),null,2));
 }else if(cmd==="fields"){
  if(args.length<1||args.length>2)throw Error("Usage: fields plan|route|linked|offer [YYYY-MM-DD]");
  console.log(JSON.stringify(fieldIndex(records,args[1]||new Date().toISOString().slice(0,10),args[0]),null,2));
 }else if(cmd==="decide"){
- if(args.length!==1)throw Error("Usage: decide criteria.json (or - for stdin)");
+ if(!(args.length===1||args.length===3&&args[1]==="--receipts"))throw Error("Usage: decide criteria.json (or - for stdin) [--receipts receipts.json]");
  const spec=JSON.parse(fs.readFileSync(args[0]==="-"?0:args[0],"utf8"));
  if(spec.as_of===undefined)spec.as_of=new Date().toISOString().slice(0,10);
- console.log(JSON.stringify(decide(records,spec),null,2));
+ const measurements=args.length===3?receiptMetrics(JSON.parse(fs.readFileSync(args[2],"utf8")),spec.as_of):[];
+ console.log(JSON.stringify(decide(records,spec,measurements),null,2));
 }else if(cmd==="new-provider"){
  if(args.length!==3)throw Error("Usage: new-provider slug \"Name\" https://website/");
  const p=newProvider(args[0],args[1],args[2],new Date().toISOString().slice(0,10));
@@ -40,4 +52,4 @@ else if(cmd==="generate"||cmd==="check"){
  if(!opts.asOf||!/^\d{4}-\d{2}-\d{2}$/.test(opts.asOf)||isNaN(Date.parse(opts.asOf))||new Date(opts.asOf).toISOString().slice(0,10)!==opts.asOf)throw Error("Explicit valid --as-of YYYY-MM-DD required");
  if(opts.budget!==undefined&&!/^(0|[1-9]\d*)(\.\d{1,2})?$/.test(opts.budget))throw Error("Invalid USD budget");
  console.log(JSON.stringify(query(records,opts),null,2));
-}else throw Error("Use validate | test | generate | check | query | decide | fields | new-provider");
+}else throw Error("Use validate | test | generate | check | query | decide | fields | due | changes | measurements | new-provider");

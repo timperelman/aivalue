@@ -14,6 +14,11 @@ Snapshot: 2026-12-15. Provider declarations, not independent assurance. Stale cl
 
 | Provider | Offer | Evidence |
 | --- | --- | --- |
+| AIReiter | Advertised early-bird pricing ends Dec 25; exact boundary and eligibility unresolved; renewal rate locked while subscribed. | [source](https://aireiter.com/) |
 | Canada Quant Labs | CAD 20 welcome credit after verified email; no expiry stated. | [source](https://cql.ca/) |
 | Dahl Inference / GONKA | First 100M tokens advertised free. | [source](https://inference.dahl.global/) |
+| dl.new | Pricing advertises 50% off first month Starter/Plus/Max until Dec 20 PT; terms state Dec 12 PT. Conflicting eligibility/end date; do not rank as active confirmed offer. | [source](https://dl.new/pricing) |
+| Inference.net | $5 welcome credit on first eligible payment; no fixed end stated. | [source](https://inference.net/subscription/) |
 | OpenDesign Go | $8 first month; up to $220 advertised usage on Flash Eco. Exact expiry not established; countdown is not a reliable absolute date. | [source](https://go.open-design.ai/) |
+| OpenDesign Go | New default workspace only: one-time $0.50 starter credit, valid three days from activation; existing/extra workspaces excluded. No fixed campaign end stated. | [source](https://open-design.ai/help/billing/) |
+| Sail Research | $5 monthly free credits when a payment method is attached; prepaid usage pricing, not unconditional free access. | [source](https://docs.sailresearch.com/pricing) |

@@ -9,9 +9,31 @@
     "status": "unverified_lead",
     "summary": "Reported $4, bankable allowance; retention exceptions."
   },
-  "sources": [],
-  "plans": [],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://api.pgsgrove.com/plan/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Coding plan overview and banked usage"
+    }
+  ],
+  "plans": [
+    {
+      "id": "entry",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "3.99",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Starting monthly price; banking applies only above this price. Five-hour window, weekly and daily Flash allowance on eligible plans; model-specific terms and privacy not established."
+    }
+  ],
   "routes": [],
   "offers": [],
-  "observations": []
+  "observations": [],
+  "decision_scope": "inference_candidate"
 }

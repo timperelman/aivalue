@@ -89,7 +89,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 15,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -103,7 +104,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 15,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -117,7 +119,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 15,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -131,7 +134,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 15,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -145,7 +149,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 15,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -159,7 +164,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 15,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -173,7 +179,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -187,7 +194,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 15,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -201,7 +209,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 15,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -215,7 +224,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -229,7 +239,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 15,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -243,7 +254,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 200,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -257,7 +269,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -271,7 +284,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -285,7 +299,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 15,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -299,7 +314,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 15,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -313,7 +329,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 20,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -327,7 +344,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 15,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -341,7 +359,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -355,7 +374,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 30,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -369,7 +389,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -383,7 +404,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -397,7 +419,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -411,7 +434,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 100,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -425,7 +449,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 100,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         }
@@ -494,7 +519,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -508,7 +534,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -522,7 +549,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -536,7 +564,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -550,7 +579,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -564,7 +594,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -578,7 +609,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 120,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -592,7 +624,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -606,7 +639,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -620,7 +654,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 180,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -634,7 +669,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -648,7 +684,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 400,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -662,7 +699,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 240,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -676,7 +714,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 180,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -690,7 +729,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -704,7 +744,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -718,7 +759,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 80,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -732,7 +774,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 60,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -746,7 +789,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 180,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -760,7 +804,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 90,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -774,7 +819,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 180,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -788,7 +834,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 240,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -802,7 +849,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 120,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -816,7 +864,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 200,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         },
@@ -830,7 +879,8 @@
           "metrics": {
             "monthly_vendor_allowance": {
               "value": 200,
-              "unit": "vendor_list_USD/month"
+              "unit": "vendor_list_USD/month",
+              "basis": "opencode-vendor-list"
             }
           }
         }
@@ -1326,5 +1376,6 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22"
     }
-  ]
+  ],
+  "decision_scope": "inference_candidate"
 }

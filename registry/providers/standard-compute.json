@@ -9,9 +9,104 @@
     "status": "unverified_lead",
     "summary": "Reported $19; no short or weekly caps; configurable ZDR."
   },
-  "sources": [],
-  "plans": [],
+  "sources": [
+    {
+      "id": "facts",
+      "url": "https://standardcompute.com/standard-compute-facts",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Plans, compute budget, privacy, model list date and trial"
+    }
+  ],
+  "plans": [
+    {
+      "id": "starter",
+      "source": "facts",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "19",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Monthly compute budget equals price, no short/week windows; unused resets. Provider-specific route and account settings not mapped.",
+      "metrics": {
+        "monthly_compute_budget": {
+          "value": 19,
+          "unit": "USD/month",
+          "basis": "standard-compute-v1"
+        }
+      }
+    },
+    {
+      "id": "economy",
+      "source": "facts",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "39",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Monthly compute budget equals price, no short/week windows; unused resets. Provider-specific route and account settings not mapped.",
+      "metrics": {
+        "monthly_compute_budget": {
+          "value": 39,
+          "unit": "USD/month",
+          "basis": "standard-compute-v1"
+        }
+      }
+    },
+    {
+      "id": "standard",
+      "source": "facts",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "89",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Monthly compute budget equals price, no short/week windows; unused resets. Provider-specific route and account settings not mapped.",
+      "metrics": {
+        "monthly_compute_budget": {
+          "value": 89,
+          "unit": "USD/month",
+          "basis": "standard-compute-v1"
+        }
+      }
+    },
+    {
+      "id": "pro",
+      "source": "facts",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "249",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Monthly compute budget equals price, no short/week windows; unused resets. Provider-specific route and account settings not mapped.",
+      "metrics": {
+        "monthly_compute_budget": {
+          "value": 249,
+          "unit": "USD/month",
+          "basis": "standard-compute-v1"
+        }
+      }
+    }
+  ],
   "routes": [],
   "offers": [],
-  "observations": []
+  "observations": [
+    {
+      "id": "privacy",
+      "source": "facts",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Gateway declares no prompt/response storage/training, optional upstream ZDR and region rules; region rule does not constrain gateway itself. Model list dated Dec 6; exact scope requires fresh endpoint evidence."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

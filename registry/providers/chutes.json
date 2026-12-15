@@ -9,9 +9,50 @@
     "status": "unverified_lead",
     "summary": "Confidential route availability reported; qualify exact endpoint."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "inference",
+      "url": "https://chutes.ai/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Supported TEE request encryption and runtime flow"
+    },
+    {
+      "id": "pricing",
+      "url": "https://chutes.ai/pricing/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Prepaid model metering"
+    }
+  ],
   "plans": [],
-  "routes": [],
+  "routes": [
+    {
+      "id": "supported-tee",
+      "model": "Supported TEE models (model unspecified)",
+      "source": "inference",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Client encrypts supported TEE requests, serving enclave decrypts and encrypts response. Exact retention, training, cache and client verification not established.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": []
+  "observations": [
+    {
+      "id": "prepaid",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Current pricing page describes prepaid metered credits; subscription availability and exact live model rates unresolved."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

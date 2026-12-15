@@ -9,9 +9,100 @@
     "status": "unverified_lead",
     "summary": "Reported $29, 2x credits; route review needed."
   },
-  "sources": [],
-  "plans": [],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://devpass.llmgateway.io/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Plan table, daily pacing and premium fair-use"
+    }
+  ],
+  "plans": [
+    {
+      "id": "lite",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "29",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "2x price usage at provider rates; rolling daily cap, premium weekly fair-use cap, unused rollover up to monthly price; exact routes and upstream policies unresolved.",
+      "metrics": {
+        "monthly_compute_budget": {
+          "value": 58,
+          "unit": "USD/month",
+          "basis": "devpass-v1"
+        },
+        "daily_pacing_fraction": {
+          "value": 0.08,
+          "unit": "fraction"
+        },
+        "premium_week_fraction": {
+          "value": 0.1,
+          "unit": "fraction"
+        }
+      }
+    },
+    {
+      "id": "pro",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "79",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "2x price usage at provider rates; rolling daily cap, premium weekly fair-use cap, unused rollover up to monthly price; exact routes and upstream policies unresolved.",
+      "metrics": {
+        "monthly_compute_budget": {
+          "value": 158,
+          "unit": "USD/month",
+          "basis": "devpass-v1"
+        },
+        "daily_pacing_fraction": {
+          "value": 0.09,
+          "unit": "fraction"
+        },
+        "premium_week_fraction": {
+          "value": 0.12,
+          "unit": "fraction"
+        }
+      }
+    },
+    {
+      "id": "max",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "179",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "2x price usage at provider rates; rolling daily cap, premium weekly fair-use cap, unused rollover up to monthly price; exact routes and upstream policies unresolved.",
+      "metrics": {
+        "monthly_compute_budget": {
+          "value": 358,
+          "unit": "USD/month",
+          "basis": "devpass-v1"
+        },
+        "daily_pacing_fraction": {
+          "value": 0.1,
+          "unit": "fraction"
+        },
+        "premium_week_fraction": {
+          "value": 0.15,
+          "unit": "fraction"
+        }
+      }
+    }
+  ],
   "routes": [],
   "offers": [],
-  "observations": []
+  "observations": [],
+  "decision_scope": "inference_candidate"
 }

@@ -39,3 +39,14 @@ Built-in keys: provider.id, provider.category, plan.id, plan.mechanism, plan.pri
 - No implicit FX, no annual-to-monthly conversion, no automatic quota extrapolation, no invented performance. Contribute comparable evidence rather than normalizing incompatible vendor-credit units.
 
 For agents without Node, read [aggregate JSON](../dist/registry.json) or individual records; apply identical constraints and cite source. To resolve gaps, prioritize candidates whose missing facts could change the frontier; check official current pricing, terms, model IDs, routes, quota and account constraints. For a criterion not yet modeled, add a typed scoped metric or explicitly abstain. Arbitrary natural-language criteria are not automatically computable without operational definitions/evidence.
+
+## Evidence gaps, scope and preference
+
+Non-inference catalogue entries are retained but excluded from inference-plan/route coverage. Unknown identity remains a gap. `gaps` identifies unresolved candidate predicates and provider coverage, not irrelevant objectives of already failed hard constraints. Each claim includes source pinpoint. `preference: "lexicographic"` selects in explicitly provided objective order, preserving ties. `basis` on metrics and criteria distinguishes measurement/credit bases; incompatible bases cannot jointly rank. See [metric dictionary](../registry/metrics.json). Vendor allowance comparisons now abstain across unverified provider-specific price bases, correcting the earlier example's overstrong value conclusion.
+
+## Incremental research and workload estimates
+`node scripts/registry.mjs due YYYY-MM-DD [criteria.json]` lists due/discovery sources and priorities without network or state changes. `node scripts/registry.mjs changes previous-registry.json YYYY-MM-DD` emits stable-ID semantic changes versus the current checkout. Cached reads/writes may be provided as disjoint token volumes; missing rates for nonzero components abstain. Exact decimal result is included in provenance; no assumption of full workload cost. See evaluation receipt protocol for separate empirical metrics.
+
+### Measured decision criteria
+
+`node scripts/registry.mjs decide criteria.json --receipts receipts.json` consumes validated current real receipt groups in the exact linked plan/route/model scope. Use `measurement.cost_per_accepted`, `measurement.acceptance_fraction`, `measurement.effective_output_tokens_per_second`, or `measurement.human_ms` with their units and exact workload/config basis from the `measurements` command. Multiple unmatched cohorts abstain; fixtures are excluded. Receipts are contributed claims, not independently verified observations. Hard thresholds on a basis-specific metric require the corresponding explicit basis. No receipt means unknown, never zero. The `changes` command uses the prior snapshot date to detect expiry crossings.

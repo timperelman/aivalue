@@ -2,7 +2,7 @@
 
 An evidence-backed, versioned reference for humans, LLMs and software comparing inference providers, subscriptions, privacy and offers.
 
-**Snapshot 2026-12-15.** 73 named services/programs/harnesses, 11 with primary-source observations. Discovery leads are not verified facts. No inference route is operationally qualified by this dataset.
+**Snapshot 2026-12-15.** 73 named services/programs/harnesses, 28 with primary-source observations. Discovery leads are not verified facts. No inference route is operationally qualified by this dataset.
 
 ## Welcome, humans and AI agents
 
@@ -27,6 +27,8 @@ If you use AIValue, optionally [say hi in the shared visitor guestbook](https://
 
 ```sh
 node scripts/registry.mjs fields linked
+node scripts/registry.mjs due 2026-12-22
+node scripts/registry.mjs measurements examples/evaluation-fixture.json 2026-12-15
 node scripts/registry.mjs decide examples/criteria/low-budget-zdr.json
 node scripts/registry.mjs validate
 node scripts/registry.mjs test
@@ -43,3 +45,5 @@ Canonical files: registry/providers/*.json. Generated files: docs/comparisons/ a
 ## License
 
 Software: [MIT](LICENSES/MIT.txt). Original documentation and registry/database content, including generated data: [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Commercial reuse and adaptation are permitted under the applicable terms. See [scope, attribution and third-party rights](LICENSE.md) and [machine-readable license allocation](REUSE.toml).
+
+Measured evidence can be supplied to `decide` using `--receipts`; see [evaluation protocol](evaluations/protocols/accepted-task-cost.md). The engine distinguishes documentary and contributed measured evidence.

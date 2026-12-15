@@ -9,9 +9,27 @@
     "status": "unverified_lead",
     "summary": "Confidential GPU lead."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "home",
+      "url": "https://www.premai.io/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Enclave encrypted inference product"
+    }
+  ],
   "plans": [],
   "routes": [],
   "offers": [],
-  "observations": []
+  "observations": [
+    {
+      "id": "enclave",
+      "source": "home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Enclave product for encrypted inference is advertised; model, price, policy and verification scope unresolved."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

@@ -9,9 +9,57 @@
     "status": "unverified_lead",
     "summary": "Reported $10; Privacy Pack for ZDR."
   },
-  "sources": [],
-  "plans": [],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://ozore.com/pricing-direct",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Plan price and credits; top-ups and refresh"
+    }
+  ],
+  "plans": [
+    {
+      "id": "basic",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "10",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Monthly credits at published model discount; extra wallet credits roll over. Pro includes Privacy Pack, not established for Basic or specific routes.",
+      "metrics": {
+        "monthly_compute_budget": {
+          "value": 20,
+          "unit": "USD/month",
+          "basis": "ozore-v1"
+        }
+      }
+    },
+    {
+      "id": "pro",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "35",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Monthly credits at published model discount; extra wallet credits roll over. Pro includes Privacy Pack, not established for Basic or specific routes.",
+      "metrics": {
+        "monthly_compute_budget": {
+          "value": 70,
+          "unit": "USD/month",
+          "basis": "ozore-v1"
+        }
+      }
+    }
+  ],
   "routes": [],
   "offers": [],
-  "observations": []
+  "observations": [],
+  "decision_scope": "inference_candidate"
 }

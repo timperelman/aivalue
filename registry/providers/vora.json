@@ -16,6 +16,20 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Inference product and launch pricing"
+    },
+    {
+      "id": "api",
+      "url": "https://inference.voracompute.com/docs",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Compatible endpoints; qwen4-35b-a3b model"
+    },
+    {
+      "id": "api-privacy",
+      "url": "https://inference.voracompute.com/docs/privacy",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Request metrics; Where; account retention"
     }
   ],
   "plans": [
@@ -26,14 +40,39 @@
       "currency": "EUR",
       "period": "month",
       "mechanism": "subscription",
-      "details": "First year for signups until Dec 31; then EUR29.90 plus tax; no token counting advertised.",
+      "details": "First year for signups until Dec 31; then EUR29.90 plus tax; no token counting advertised. Core model and API documented separately at api source; verify subscription eligibility at checkout.",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
-      "effective_until": "2027-01-01"
+      "effective_until": "2027-01-01",
+      "route_ids": [
+        "qwen4-35b-a3b"
+      ]
     }
   ],
-  "routes": [],
+  "routes": [
+    {
+      "id": "qwen4-35b-a3b",
+      "model": "Qwen4 35B-A3B",
+      "source": "api-privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "EU Qwen core API; provider says inference providers do not retain prompts or train on them; metrics retained; optional chat/web features excluded; cache behavior and account-specific access unverified.",
+      "effective_until": null,
+      "metrics": {
+        "processing_region": {
+          "value": "EU",
+          "unit": "category"
+        }
+      }
+    }
+  ],
   "offers": [
     {
       "id": "launch",
@@ -63,6 +102,15 @@
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22"
+    },
+    {
+      "id": "api-model",
+      "source": "api",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Core API documents qwen4-35b-a3b; OpenAI Chat Completions and stateless Responses, Anthropic Messages."
     }
-  ]
+  ],
+  "decision_scope": "inference_candidate"
 }

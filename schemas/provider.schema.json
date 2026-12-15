@@ -249,6 +249,13 @@
       "items": {
         "$ref": "#/$defs/claim"
       }
+    },
+    "decision_scope": {
+      "enum": [
+        "non_inference_catalogue",
+        "inference_candidate",
+        "unresolved"
+      ]
     }
   },
   "$defs": {
@@ -285,6 +292,13 @@
             "null"
           ],
           "format": "date"
+        },
+        "effective_from": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "format": "date"
         }
       }
     },
@@ -311,6 +325,10 @@
             }
           },
           "unit": {
+            "type": "string",
+            "minLength": 1
+          },
+          "basis": {
             "type": "string",
             "minLength": 1
           }
