@@ -1,4 +1,4 @@
-import {meteredCost,freshForDecision,decide} from "../scripts/decision.mjs";
+import {meteredCost,freshForDecision,decide,newProvider} from "../scripts/decision.mjs";
 import {dueSources,compareObservation,semanticChanges,validateReceipt,receiptMetrics} from "../scripts/lifecycle.mjs";
 export function runLifecycleTests(ps,day){
  const check=(name,ok)=>{if(!ok)throw Error("FAIL "+name);console.log("PASS "+name)};
@@ -15,4 +15,6 @@ export function runLifecycleTests(ps,day){
  const r={...receipt,kind:"real"};check("sample arithmetic",receiptMetrics([r],day)[0].cost_per_accepted===0.003);
  check("no successes undefined",receiptMetrics([{...r,attempts:r.attempts.map(a=>({...a,accepted:false}))}],day)[0].cost_per_accepted===null);
  check("different workload versions separate",receiptMetrics([r,{...r,id:"fixture-2",workload_version:"2"}],day).length===2);
+ const p=newProvider("fixture","Fixture","https://example.com/",day);p.id=r.provider_id;p.sources=[{id:"s",url:"https://example.com/",locator:"fixture"}];const c={source:"s",observed_at:day,review_after:"2099-01-01",evidence:"provider_declaration"};p.routes=[{...c,id:r.route_id,model:r.model,retention:"declared_zero",training:"prohibited",cache:"unknown",automated_use:"unknown",attestation:"unknown",details:"fixture"}];p.plans=[{...c,id:r.plan_id,amount:"1",currency:"CAD",period:"month",mechanism:"subscription",route_ids:[r.route_id],details:"fixture"}];const groups=receiptMetrics([r],day);const spec={as_of:day,scope:"linked",objectives:[{key:"measurement.cost_per_accepted",direction:"min",unit:"CAD/accepted_task",basis:groups[0].basis}]};check("measured receipt consumed by decision",decide([p],spec,groups).frontier.length===1);check("no receipt no ranking",decide([p],spec,[]).frontier.length===0);
+ p.offers=[{...c,id:"offer",summary:"fixture",effective_until:"2027-01-01"}];check("unchanged offer expires across snapshots",semanticChanges([p],[p],"2027-01-01",day).some(x=>x.kind==="expired_as_of"));
 }

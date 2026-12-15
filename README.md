@@ -45,3 +45,5 @@ Canonical files: registry/providers/*.json. Generated files: docs/comparisons/ a
 ## License
 
 Software: [MIT](LICENSES/MIT.txt). Original documentation and registry/database content, including generated data: [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Commercial reuse and adaptation are permitted under the applicable terms. See [scope, attribution and third-party rights](LICENSE.md) and [machine-readable license allocation](REUSE.toml).
+
+Measured evidence can be supplied to `decide` using `--receipts`; see [evaluation protocol](evaluations/protocols/accepted-task-cost.md). The engine distinguishes documentary and contributed measured evidence.

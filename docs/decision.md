@@ -46,3 +46,7 @@ Non-inference catalogue entries are retained but excluded from inference-plan/ro
 
 ## Incremental research and workload estimates
 `node scripts/registry.mjs due YYYY-MM-DD [criteria.json]` lists due/discovery sources and priorities without network or state changes. `node scripts/registry.mjs changes previous-registry.json YYYY-MM-DD` emits stable-ID semantic changes versus the current checkout. Cached reads/writes may be provided as disjoint token volumes; missing rates for nonzero components abstain. Exact decimal result is included in provenance; no assumption of full workload cost. See evaluation receipt protocol for separate empirical metrics.
+
+### Measured decision criteria
+
+`node scripts/registry.mjs decide criteria.json --receipts receipts.json` consumes validated current real receipt groups in the exact linked plan/route/model scope. Use `measurement.cost_per_accepted`, `measurement.acceptance_fraction`, `measurement.effective_output_tokens_per_second`, or `measurement.human_ms` with their units and exact workload/config basis from the `measurements` command. Multiple unmatched cohorts abstain; fixtures are excluded. Receipts are contributed claims, not independently verified observations. Hard thresholds on a basis-specific metric require the corresponding explicit basis. No receipt means unknown, never zero. The `changes` command uses the prior snapshot date to detect expiry crossings.

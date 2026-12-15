@@ -17,8 +17,8 @@ export function compareObservation(previous,current){
  return {status:previous?.sha256===current.sha256?"unchanged":"changed_candidate",advance_verified:false,sha256:current.sha256};
 }
 
-export function semanticChanges(before,after,asOf){
- if(!validDate(asOf))throw Error("Invalid as-of");
+export function semanticChanges(before,after,asOf,previousAsOf=asOf){
+ if(!validDate(asOf)||!validDate(previousAsOf)||previousAsOf>asOf)throw Error("Invalid as-of range");
  const collect=records=>{const m=new Map();for(const p of records){m.set(p.id,{id:p.id,category:p.category,decision_scope:p.decision_scope,name:p.name,website:p.website});for(const k of ["plans","routes","offers","observations","sources"]){for(const c of p[k]){const {route_metrics,...rest}=c;m.set(p.id+"/"+k+"/"+c.id,rest);for(const v of route_metrics||[])m.set(p.id+"/"+k+"/"+c.id+"/link/"+v.id,v)}}}return m};
  const stable=x=>x===undefined?undefined:JSON.stringify(x,(_,v)=>v&&typeof v==="object"&&!Array.isArray(v)?Object.fromEntries(Object.keys(v).sort().map(k=>[k,v[k]])):v);
  const semantic=c=>c===undefined?undefined:Object.fromEntries(Object.entries(c).filter(([k])=>!["observed_at","review_after"].includes(k)));
@@ -27,7 +27,7 @@ export function semanticChanges(before,after,asOf){
   const x=a.get(id),y=b.get(id);let kind;
   if(x===undefined)kind="added";else if(y===undefined)kind="removed";else if(stable(x)!==stable(y))kind=stable(semantic(x))===stable(semantic(y))?"observation_updated":"corrected";
   if(kind)events.push({id,kind,before:x??null,after:y??null});
-  if(y&&y.effective_until&&y.effective_until<=asOf&&(!x?.effective_until||x.effective_until>asOf||kind==="added"))events.push({id,kind:"expired_as_of",effective_until:y.effective_until});
+  if(y&&y.effective_until&&y.effective_until<=asOf&&(!x?.effective_until||x.effective_until>previousAsOf||kind==="added"))events.push({id,kind:"expired_as_of",effective_until:y.effective_until});
  }
  return events;
 }

@@ -4,3 +4,5 @@ Use public or synthetic version-pinned tasks with explicit acceptance oracles; f
 
 ## Receipt ingestion
 Use schemas/evaluation.schema.json and examples/evaluation-fixture.json as the format. `node scripts/registry.mjs measurements receipts.json YYYY-MM-DD` validates and aggregates only current real receipts, separately by exact provider/plan/route/model, workload/version, oracle, harness/config and currency. Fixture records are excluded. Charges are decimal strings; failed attempts and human time remain included. Report Wilson intervals and sample counts; no pooled cross-cohort claims. This does not independently verify submitted receipts. No real measurements are present at this point.
+
+The `decide` CLI accepts `--receipts receipts.json`; the caller specifies comparable workload/config basis on measurement criteria. A fixture does not participate. Exact plan, route and model match is required. No external provider has been measured by this execution.

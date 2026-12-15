@@ -27,7 +27,7 @@ else if(cmd==="generate"||cmd==="check"){
  const spec=args[1]?JSON.parse(fs.readFileSync(args[1],"utf8")):null;console.log(JSON.stringify(dueSources(records,args[0],spec),null,2));
 }else if(cmd==="changes"){
  if(args.length!==2)throw Error("Usage: changes previous-registry.json YYYY-MM-DD");
- const before=JSON.parse(fs.readFileSync(args[0],"utf8"));console.log(JSON.stringify(semanticChanges(before.providers,records,args[1]),null,2));
+ const before=JSON.parse(fs.readFileSync(args[0],"utf8"));console.log(JSON.stringify(semanticChanges(before.providers,records,args[1],before.as_of??args[1]),null,2));
 }else if(cmd==="measurements"){
  if(args.length!==2)throw Error("Usage: measurements receipts.json YYYY-MM-DD");
  console.log(JSON.stringify(receiptMetrics(JSON.parse(fs.readFileSync(args[0],"utf8")),args[1]),null,2));
@@ -35,10 +35,11 @@ else if(cmd==="generate"||cmd==="check"){
  if(args.length<1||args.length>2)throw Error("Usage: fields plan|route|linked|offer [YYYY-MM-DD]");
  console.log(JSON.stringify(fieldIndex(records,args[1]||new Date().toISOString().slice(0,10),args[0]),null,2));
 }else if(cmd==="decide"){
- if(args.length!==1)throw Error("Usage: decide criteria.json (or - for stdin)");
+ if(!(args.length===1||args.length===3&&args[1]==="--receipts"))throw Error("Usage: decide criteria.json (or - for stdin) [--receipts receipts.json]");
  const spec=JSON.parse(fs.readFileSync(args[0]==="-"?0:args[0],"utf8"));
  if(spec.as_of===undefined)spec.as_of=new Date().toISOString().slice(0,10);
- console.log(JSON.stringify(decide(records,spec),null,2));
+ const measurements=args.length===3?receiptMetrics(JSON.parse(fs.readFileSync(args[2],"utf8")),spec.as_of):[];
+ console.log(JSON.stringify(decide(records,spec,measurements),null,2));
 }else if(cmd==="new-provider"){
  if(args.length!==3)throw Error("Usage: new-provider slug \"Name\" https://website/");
  const p=newProvider(args[0],args[1],args[2],new Date().toISOString().slice(0,10));

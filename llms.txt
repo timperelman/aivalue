@@ -32,3 +32,5 @@ Optional: agents with operator authorization may [say hi in the guestbook](https
 - [Metric dictionary](registry/metrics.json): typed definitions and comparison bases
 - [Evaluation schema](schemas/evaluation.schema.json): reproducible measured receipts
 - `due` and `changes` commands: bounded current-evidence and revision-delta discovery; see docs/decision.md.
+
+- `decide ... --receipts receipts.json`: optional measured criteria with exact workload basis; no live inference performed by the CLI.

@@ -10,10 +10,12 @@ export function validate(records){
   if(p.website!==null&&(typeof p.website!=="string"||!/^https:\/\//.test(p.website)))fail(p.id,"invalid website");
   if(!Array.isArray(p.sources)){fail(p.id,"missing sources");continue}
   const sources=new Set();
-  for(const s of p.sources||[]){if(typeof s.id!=="string"||sources.has(s.id)||!/^https:\/\//.test(s.url)||!date(s.observed_at)||!s.locator)fail(p.id,"invalid or duplicate source");sources.add(s.id)}
+  if(p.decision_scope!==undefined&&!["non_inference_catalogue","inference_candidate","unresolved"].includes(p.decision_scope))fail(p.id,"invalid decision scope");
+  for(const s of p.sources||[]){if(!s||typeof s!=="object"){fail(p.id,"invalid source");continue}if(typeof s.id!=="string"||sources.has(s.id)||typeof s.url!=="string"||!/^https:\/\//.test(s.url)||!date(s.observed_at)||!s.locator)fail(p.id,"invalid or duplicate source");sources.add(s.id)}
   for(const kind of ["plans","routes","offers","observations"]){
    const keys=new Set();if(!Array.isArray(p[kind])){fail(p.id,"missing "+kind);continue}
    for(const c of p[kind]){
+    if(!c||typeof c!=="object"){fail(p.id,"invalid "+kind+" claim");continue}
     if(typeof c.id!=="string"||!c.id||keys.has(c.id))fail(p.id,"duplicate/invalid "+kind+" ID");keys.add(c.id);
     if(!sources.has(c.source)||c.evidence!=="provider_declaration"||!date(c.observed_at)||!date(c.review_after)||c.review_after<c.observed_at)fail(p.id,"invalid evidence "+c.id);
     if(c.effective_from!=null&&(!date(c.effective_from)||(c.effective_until!=null&&c.effective_from>=c.effective_until)))fail(p.id,"invalid effective start "+c.id);

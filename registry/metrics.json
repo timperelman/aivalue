@@ -329,6 +329,38 @@
       ],
       "definition": "service tier; exact scope and source required.",
       "basis_required": false
+    },
+    "measurement.cost_per_accepted": {
+      "type": "number",
+      "units": [
+        "currency/accepted_task"
+      ],
+      "definition": "All recorded charges per accepted attempt; undefined if zero accepted.",
+      "basis_required": true
+    },
+    "measurement.acceptance_fraction": {
+      "type": "number",
+      "units": [
+        "fraction"
+      ],
+      "definition": "Accepted attempts divided by all recorded attempts; uncertainty and sample count in provenance.",
+      "basis_required": true
+    },
+    "measurement.effective_output_tokens_per_second": {
+      "type": "number",
+      "units": [
+        "token/s"
+      ],
+      "definition": "Output token total divided by total recorded attempt wall time; includes failures.",
+      "basis_required": true
+    },
+    "measurement.human_ms": {
+      "type": "number",
+      "units": [
+        "ms"
+      ],
+      "definition": "Total measured human effort in cohort.",
+      "basis_required": true
     }
   }
 }
