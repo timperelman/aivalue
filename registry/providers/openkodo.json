@@ -23,40 +23,238 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Gateway ZDR and retention by model"
+    },
+    {
+      "id": "billing-december",
+      "url": "https://openkodo.ai/docs/billing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Usage allowance: model/plan table, December changes, plan cap table"
+    },
+    {
+      "id": "faq-december",
+      "url": "https://openkodo.ai/docs/faq",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Plan differences, fixed 5-hour/7-day windows, legacy subscriber transition"
     }
   ],
   "plans": [
     {
       "id": "lite",
-      "source": "pricing",
+      "source": "billing-december",
       "amount": "4.99",
       "currency": "USD",
       "period": "month",
       "mechanism": "subscription",
-      "details": "Up to $60 vendor-list usage, model-dependent.",
-      "evidence": "provider_declaration",
-      "observed_at": "2026-12-15",
-      "review_after": "2026-12-22"
-    },
-    {
-      "id": "go",
-      "source": "pricing",
-      "amount": "9.90",
-      "currency": "USD",
-      "period": "month",
-      "mechanism": "subscription",
-      "details": "Shared model-weighted allowance. Pricing example confirms MiniMax M4 ($40 vendor-list monthly allowance); DeepSeek V4.1 Flash ($120) exact variant not resolved. No automatic spending authorized.",
+      "details": "December revised plan rules; model limits are shared proportional allowances, not additive. Fixed periods from billing start; eligible existing subscribers may remain on previous rules until renewal. Overflow uses funded wallet; no rollover. Excludes taxes.",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "route_ids": [
-        "minimax-m4"
+        "deepseek-v4-1-flash-1017",
+        "glm-5-3-flash",
+        "glm-5-3",
+        "deepseek-v4-pro-0813",
+        "hunyuan-4",
+        "hunyuan-4-flash"
       ],
       "route_metrics": [
         {
+          "id": "allowance-deepseek-v4-1-flash-1017",
+          "route_id": "deepseek-v4-1-flash-1017",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 60,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-glm-5-3-flash",
+          "route_id": "glm-5-3-flash",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 45,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-glm-5-3",
+          "route_id": "glm-5-3",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 35,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-deepseek-v4-pro-0813",
+          "route_id": "deepseek-v4-pro-0813",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 5,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-hunyuan-4",
+          "route_id": "hunyuan-4",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 5,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-hunyuan-4-flash",
+          "route_id": "hunyuan-4-flash",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 5,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "concurrency": {
+          "value": 5,
+          "unit": "request"
+        }
+      },
+      "quota_policy": {
+        "source": "billing-december",
+        "version": "december-2026-revised",
+        "basis": "openkodo-vendor-list",
+        "windows": {
+          "month": [
+            1,
+            1
+          ],
+          "week": [
+            15,
+            60
+          ],
+          "short": [
+            10,
+            60
+          ]
+        },
+        "window_semantics": {
+          "month": "billing_period",
+          "week": "fixed_7d_from_billing_start",
+          "short": "fixed_5h_from_billing_start"
+        },
+        "account_rules_required": true
+      }
+    },
+    {
+      "id": "go",
+      "source": "billing-december",
+      "amount": "9.90",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "December revised plan rules; model limits are shared proportional allowances, not additive. Fixed periods from billing start; eligible existing subscribers may remain on previous rules until renewal. Overflow uses funded wallet; no rollover. Excludes taxes.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "route_ids": [
+        "deepseek-v4-1-flash-1017",
+        "glm-5-3-flash",
+        "glm-5-3",
+        "minimax-m4",
+        "claude-haiku-5-5",
+        "deepseek-v4-1-flash-eco",
+        "deepseek-v4-pro-0813",
+        "hunyuan-4",
+        "hunyuan-4-flash"
+      ],
+      "route_metrics": [
+        {
+          "id": "allowance-deepseek-v4-1-flash-1017",
+          "route_id": "deepseek-v4-1-flash-1017",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 120,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-glm-5-3-flash",
+          "route_id": "glm-5-3-flash",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 90,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-glm-5-3",
+          "route_id": "glm-5-3",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 75,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
           "id": "allowance-minimax-m4",
           "route_id": "minimax-m4",
-          "source": "pricing",
+          "source": "billing-december",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22",
@@ -67,20 +265,305 @@
               "basis": "openkodo-vendor-list"
             }
           }
+        },
+        {
+          "id": "allowance-claude-haiku-5-5",
+          "route_id": "claude-haiku-5-5",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 25,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-deepseek-v4-1-flash-eco",
+          "route_id": "deepseek-v4-1-flash-eco",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 20,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-deepseek-v4-pro-0813",
+          "route_id": "deepseek-v4-pro-0813",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 15,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-hunyuan-4",
+          "route_id": "hunyuan-4",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 10,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-hunyuan-4-flash",
+          "route_id": "hunyuan-4-flash",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 10,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
         }
-      ]
+      ],
+      "metrics": {
+        "concurrency": {
+          "value": 15,
+          "unit": "request"
+        }
+      },
+      "quota_policy": {
+        "source": "billing-december",
+        "version": "december-2026-revised",
+        "basis": "openkodo-vendor-list",
+        "windows": {
+          "month": [
+            1,
+            1
+          ],
+          "week": [
+            30,
+            120
+          ],
+          "short": [
+            20,
+            120
+          ]
+        },
+        "window_semantics": {
+          "month": "billing_period",
+          "week": "fixed_7d_from_billing_start",
+          "short": "fixed_5h_from_billing_start"
+        },
+        "account_rules_required": true
+      }
     },
     {
       "id": "pro",
-      "source": "pricing",
+      "source": "billing-december",
       "amount": "19.90",
       "currency": "USD",
       "period": "month",
       "mechanism": "subscription",
-      "details": "Advertises up to $250 vendor-list usage, model-dependent; exact model mapping not established.",
+      "details": "December revised plan rules; model limits are shared proportional allowances, not additive. Fixed periods from billing start; eligible existing subscribers may remain on previous rules until renewal. Additional closed-model links not established by the numeric table. Overflow uses funded wallet; no rollover. Excludes taxes.",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
-      "review_after": "2026-12-22"
+      "review_after": "2026-12-22",
+      "route_ids": [
+        "deepseek-v4-1-flash-1017",
+        "glm-5-3-flash",
+        "glm-5-3",
+        "minimax-m4",
+        "claude-haiku-5-5",
+        "deepseek-v4-1-flash-eco",
+        "deepseek-v4-pro-0813",
+        "hunyuan-4",
+        "hunyuan-4-flash"
+      ],
+      "route_metrics": [
+        {
+          "id": "allowance-deepseek-v4-1-flash-1017",
+          "route_id": "deepseek-v4-1-flash-1017",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 250,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-glm-5-3-flash",
+          "route_id": "glm-5-3-flash",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 180,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-glm-5-3",
+          "route_id": "glm-5-3",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 150,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-minimax-m4",
+          "route_id": "minimax-m4",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 80,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-claude-haiku-5-5",
+          "route_id": "claude-haiku-5-5",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 50,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-deepseek-v4-1-flash-eco",
+          "route_id": "deepseek-v4-1-flash-eco",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 40,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-deepseek-v4-pro-0813",
+          "route_id": "deepseek-v4-pro-0813",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 30,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-hunyuan-4",
+          "route_id": "hunyuan-4",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 20,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        },
+        {
+          "id": "allowance-hunyuan-4-flash",
+          "route_id": "hunyuan-4-flash",
+          "source": "billing-december",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 20,
+              "unit": "vendor_list_USD/month",
+              "basis": "openkodo-vendor-list"
+            }
+          }
+        }
+      ],
+      "metrics": {
+        "concurrency": {
+          "value": 30,
+          "unit": "request"
+        }
+      },
+      "quota_policy": {
+        "source": "billing-december",
+        "version": "december-2026-revised",
+        "basis": "openkodo-vendor-list",
+        "windows": {
+          "month": [
+            1,
+            1
+          ],
+          "week": [
+            60,
+            250
+          ],
+          "short": [
+            40,
+            250
+          ]
+        },
+        "window_semantics": {
+          "month": "billing_period",
+          "week": "fixed_7d_from_billing_start",
+          "short": "fixed_5h_from_billing_start"
+        },
+        "account_rules_required": true
+      }
     }
   ],
   "routes": [
@@ -267,6 +750,14 @@
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22"
+    },
+    {
+      "id": "december-transition",
+      "source": "faq-december",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Revised limits apply to new billing periods or explicit switch. Legacy current periods can retain previous limits. Confirm actual account rule version before estimating remaining quota."
     }
   ],
   "decision_scope": "inference_candidate"

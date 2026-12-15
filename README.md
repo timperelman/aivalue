@@ -2,7 +2,7 @@
 
 An evidence-backed, versioned reference for humans, LLMs and software comparing inference providers, subscriptions, privacy and offers.
 
-**Snapshot 2026-12-15.** 73 named services/programs/harnesses, 69 with primary-source observations. Discovery leads are not verified facts. No inference route is operationally qualified by this dataset.
+**Snapshot 2026-12-15.** 73 named services/programs/harnesses, 73 with primary-source observations. Discovery leads are not verified facts. No inference route is operationally qualified by this dataset.
 
 ## Welcome, humans and AI agents
 
@@ -28,6 +28,8 @@ If you use AIValue, optionally [say hi in the shared visitor guestbook](https://
 
 ```sh
 node scripts/registry.mjs fields linked
+node scripts/registry.mjs quota examples/quota-openkodo.json
+node scripts/registry.mjs decide examples/criteria/mimo-credit-fit.json
 node scripts/registry.mjs due 2026-12-22
 node scripts/registry.mjs measurements examples/evaluation-fixture.json 2026-12-15
 node scripts/registry.mjs decide examples/criteria/low-budget-zdr.json
@@ -52,3 +54,5 @@ Measured evidence can be supplied to `decide` using `--receipts`; see [evaluatio
 ### Verified snapshot (2026-12-15)
 
 [Release manifest](docs/releases/2026-12-15-061eab1.json) pins the source and nine derived exports. [Execution receipt](docs/research/2026-12-15-execution-status.json) reconciles the 24 original tasks and distinguishes connector verification from open native and empirical acceptance.
+
+Updated verified snapshot: [quota and credit-feasibility release](docs/releases/2026-12-15-9427f49.json) (73 documentary catalogue entries, conditional decisions; native CLI acceptance still pending).

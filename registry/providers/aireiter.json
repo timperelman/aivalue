@@ -28,7 +28,10 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-18",
       "effective_until": null,
-      "summary": "Advertised early-bird pricing ends Dec 25; exact boundary and eligibility unresolved; renewal rate locked while subscribed."
+      "summary": "Advertised early-bird pricing ends Dec 25; exact boundary and eligibility unresolved; renewal rate locked while subscribed.",
+      "eligibility_conditions": [
+        "offer_eligibility_confirmed"
+      ]
     }
   ],
   "observations": [

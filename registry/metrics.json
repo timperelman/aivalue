@@ -361,6 +361,70 @@
       ],
       "definition": "Total measured human effort in cohort.",
       "basis_required": true
+    },
+    "plan.metric.weekly_credits": {
+      "type": "number",
+      "units": [
+        "credit/week"
+      ],
+      "definition": "weekly credits; provider-specific credit or scoped evidence, not currency or tokens.",
+      "basis_required": true
+    },
+    "plan.metric.short_credits": {
+      "type": "number",
+      "units": [
+        "credit/5h"
+      ],
+      "definition": "short credits; provider-specific credit or scoped evidence, not currency or tokens.",
+      "basis_required": true
+    },
+    "plan.metric.monthly_credits": {
+      "type": "number",
+      "units": [
+        "credit/month"
+      ],
+      "definition": "monthly credits; provider-specific credit or scoped evidence, not currency or tokens.",
+      "basis_required": true
+    },
+    "link.metric.credit_input_per_token": {
+      "type": "number",
+      "units": [
+        "credit/token"
+      ],
+      "definition": "credit input per token; provider-specific credit or scoped evidence, not currency or tokens.",
+      "basis_required": true
+    },
+    "link.metric.credit_cached_input_per_token": {
+      "type": "number",
+      "units": [
+        "credit/token"
+      ],
+      "definition": "credit cached input per token; provider-specific credit or scoped evidence, not currency or tokens.",
+      "basis_required": true
+    },
+    "link.metric.credit_output_per_token": {
+      "type": "number",
+      "units": [
+        "credit/token"
+      ],
+      "definition": "credit output per token; provider-specific credit or scoped evidence, not currency or tokens.",
+      "basis_required": true
+    },
+    "workload.subscription_credits": {
+      "type": "number",
+      "units": [
+        "credit"
+      ],
+      "definition": "Total documented regular-rate credit debit for explicit disjoint text-token workload, not account usage or currency.",
+      "basis_required": true
+    },
+    "workload.included_credit_fit": {
+      "type": "boolean",
+      "units": [
+        "boolean"
+      ],
+      "definition": "Whether explicit whole-month single-route workload fits published credit pool at regular rates; other usage and account entitlement excluded.",
+      "basis_required": true
     }
   }
 }

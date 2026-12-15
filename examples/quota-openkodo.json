@@ -1,0 +1,39 @@
+{
+  "as_of": "2026-12-15",
+  "provider_id": "openkodo",
+  "plan_id": "go",
+  "basis": "openkodo-vendor-list",
+  "rule_version": "december-2026-revised",
+  "windows": {
+    "month": [
+      {
+        "route_id": "minimax-m4",
+        "debit": "20"
+      },
+      {
+        "route_id": "deepseek-v4-1-flash-1017",
+        "debit": "60"
+      }
+    ],
+    "week": [
+      {
+        "route_id": "minimax-m4",
+        "debit": "8"
+      },
+      {
+        "route_id": "deepseek-v4-1-flash-1017",
+        "debit": "12"
+      }
+    ],
+    "short": [
+      {
+        "route_id": "minimax-m4",
+        "debit": "4"
+      },
+      {
+        "route_id": "deepseek-v4-1-flash-1017",
+        "debit": "6"
+      }
+    ]
+  }
+}

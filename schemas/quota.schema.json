@@ -1,0 +1,76 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AIValue joint subscription quota specification",
+  "type": "object",
+  "required": [
+    "as_of",
+    "provider_id",
+    "plan_id",
+    "basis",
+    "rule_version",
+    "windows"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "as_of": {
+      "type": "string",
+      "format": "date"
+    },
+    "provider_id": {
+      "type": "string"
+    },
+    "plan_id": {
+      "type": "string"
+    },
+    "basis": {
+      "type": "string"
+    },
+    "rule_version": {
+      "type": "string"
+    },
+    "windows": {
+      "type": "object",
+      "required": [
+        "month",
+        "week",
+        "short"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "month": {
+          "$ref": "#/$defs/window"
+        },
+        "week": {
+          "$ref": "#/$defs/window"
+        },
+        "short": {
+          "$ref": "#/$defs/window"
+        }
+      }
+    }
+  },
+  "$defs": {
+    "window": {
+      "type": "array",
+      "maxItems": 1000,
+      "items": {
+        "type": "object",
+        "required": [
+          "route_id",
+          "debit"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "route_id": {
+            "type": "string",
+            "minLength": 1
+          },
+          "debit": {
+            "type": "string",
+            "pattern": "^(0|[1-9][0-9]{0,11})(\\.[0-9]{1,12})?$"
+          }
+        }
+      }
+    }
+  }
+}

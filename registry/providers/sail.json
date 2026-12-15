@@ -499,7 +499,10 @@
           "value": 5,
           "unit": "USD"
         }
-      }
+      },
+      "eligibility_conditions": [
+        "offer_eligibility_confirmed"
+      ]
     }
   ],
   "observations": [

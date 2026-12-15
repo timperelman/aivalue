@@ -1,5 +1,5 @@
 import {validateDecisionData,freshForDecision} from "./decision.mjs";
-export function validate(records){
+export function validate(records,dictionary){
  const errors=[],ids=new Set();
  const fail=(p,m)=>errors.push(`${p}: ${m}`);
  const date=x=>typeof x==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&!isNaN(Date.parse(x))&&new Date(x).toISOString().slice(0,10)===x;
@@ -25,7 +25,7 @@ export function validate(records){
    }
   }
  }
- return errors.concat(validateDecisionData(records));
+ return errors.concat(validateDecisionData(records),dictionary===undefined?[]:validateMetricDictionary(records,dictionary));
 }
 
 export function fresh(c,asOf){return freshForDecision(c,asOf)}
@@ -71,4 +71,18 @@ export function render(records,asOf){
  const csv=x=>'"'+String(x??"").replaceAll('"','""')+'"';
  obj["dist/offers.csv"]=[["provider","offer","end_exclusive","evidence"],...active].map(r=>r.map(csv).join(",")).join("\n")+"\n";
  return obj;
+}
+
+export function validateMetricDictionary(records,dictionary){
+ if(!dictionary||dictionary.schema_version!=="1.0.0"||!dictionary.definitions||typeof dictionary.definitions!=="object")return ["Invalid metric dictionary"];
+ const errors=[];
+ for(const p of records){
+  if(!p||!Array.isArray(p.plans)||!Array.isArray(p.routes)||!Array.isArray(p.offers))continue;
+  for(const [kind,items] of [["plan",p.plans],["route",p.routes],["offer",p.offers],["link",p.plans.flatMap(a=>Array.isArray(a?.route_metrics)?a.route_metrics:[])]])
+   for(const a of items)for(const [k,v] of Object.entries(a?.metrics||{})){
+    const key=kind+".metric."+k,d=dictionary.definitions[key];
+    if(!d||!v||d.type!==typeof v.value||!Array.isArray(d.units)||!d.units.includes(v.unit)||d.basis_required&&!v.basis)errors.push(p.id+"/"+a.id+": metric dictionary mismatch "+key);
+   }
+ }
+ return errors;
 }

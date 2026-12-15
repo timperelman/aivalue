@@ -9,12 +9,378 @@
     "status": "unverified_lead",
     "summary": "Reported $10, ZDR available."
   },
-  "sources": [],
-  "plans": [],
-  "routes": [],
+  "sources": [
+    {
+      "id": "current-docs",
+      "url": "https://hyper.charm.sh/docs/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Why Hyper: distinct personal versus business and PAYG privacy; direct API examples"
+    },
+    {
+      "id": "plan-table",
+      "url": "https://hyper.charm.sh/docs/plans-billing.html",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Indexed plan table, personal/business and prepaid; live checkout can differ"
+    }
+  ],
+  "plans": [
+    {
+      "id": "personal-diet",
+      "source": "plan-table",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "10",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Indexed published table; live checkout price and exact endpoint conditions require confirmation. Personal prompts/responses may be used for training.",
+      "route_ids": [
+        "prism-personal"
+      ],
+      "metrics": {
+        "weekly_credits": {
+          "value": 180,
+          "unit": "credit/week",
+          "basis": "charm-hypercredit"
+        },
+        "short_credits": {
+          "value": 100,
+          "unit": "credit/5h",
+          "basis": "charm-hypercredit"
+        },
+        "concurrency": {
+          "value": 2,
+          "unit": "request"
+        }
+      }
+    },
+    {
+      "id": "business-casual",
+      "source": "plan-table",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "30",
+      "currency": "USD",
+      "period": "member_month",
+      "mechanism": "subscription",
+      "details": "Indexed published team plan; per member, checkout confirmation required. ZDR declared for team/prepaid only.",
+      "route_ids": [
+        "prism-business"
+      ],
+      "metrics": {
+        "weekly_credits": {
+          "value": 180,
+          "unit": "credit/week",
+          "basis": "charm-hypercredit"
+        },
+        "short_credits": {
+          "value": 100,
+          "unit": "credit/5h",
+          "basis": "charm-hypercredit"
+        },
+        "concurrency": {
+          "value": 2,
+          "unit": "request"
+        }
+      }
+    },
+    {
+      "id": "personal-classic",
+      "source": "plan-table",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "20",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Indexed published table; live checkout price and exact endpoint conditions require confirmation. Personal prompts/responses may be used for training.",
+      "route_ids": [
+        "prism-personal"
+      ],
+      "metrics": {
+        "weekly_credits": {
+          "value": 250,
+          "unit": "credit/week",
+          "basis": "charm-hypercredit"
+        },
+        "short_credits": {
+          "value": 150,
+          "unit": "credit/5h",
+          "basis": "charm-hypercredit"
+        },
+        "concurrency": {
+          "value": 3,
+          "unit": "request"
+        }
+      }
+    },
+    {
+      "id": "business-class",
+      "source": "plan-table",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "40",
+      "currency": "USD",
+      "period": "member_month",
+      "mechanism": "subscription",
+      "details": "Indexed published team plan; per member, checkout confirmation required. ZDR declared for team/prepaid only.",
+      "route_ids": [
+        "prism-business"
+      ],
+      "metrics": {
+        "weekly_credits": {
+          "value": 250,
+          "unit": "credit/week",
+          "basis": "charm-hypercredit"
+        },
+        "short_credits": {
+          "value": 150,
+          "unit": "credit/5h",
+          "basis": "charm-hypercredit"
+        },
+        "concurrency": {
+          "value": 3,
+          "unit": "request"
+        }
+      }
+    },
+    {
+      "id": "personal-energy",
+      "source": "plan-table",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "50",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Indexed published table; live checkout price and exact endpoint conditions require confirmation. Personal prompts/responses may be used for training.",
+      "route_ids": [
+        "prism-personal"
+      ],
+      "metrics": {
+        "weekly_credits": {
+          "value": 400,
+          "unit": "credit/week",
+          "basis": "charm-hypercredit"
+        },
+        "short_credits": {
+          "value": 250,
+          "unit": "credit/5h",
+          "basis": "charm-hypercredit"
+        },
+        "concurrency": {
+          "value": 4,
+          "unit": "request"
+        }
+      }
+    },
+    {
+      "id": "business-platinum",
+      "source": "plan-table",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "70",
+      "currency": "USD",
+      "period": "member_month",
+      "mechanism": "subscription",
+      "details": "Indexed published team plan; per member, checkout confirmation required. ZDR declared for team/prepaid only.",
+      "route_ids": [
+        "prism-business"
+      ],
+      "metrics": {
+        "weekly_credits": {
+          "value": 400,
+          "unit": "credit/week",
+          "basis": "charm-hypercredit"
+        },
+        "short_credits": {
+          "value": 250,
+          "unit": "credit/5h",
+          "basis": "charm-hypercredit"
+        },
+        "concurrency": {
+          "value": 4,
+          "unit": "request"
+        }
+      }
+    },
+    {
+      "id": "personal-nitro",
+      "source": "plan-table",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "100",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Indexed published table; live checkout price and exact endpoint conditions require confirmation. Personal prompts/responses may be used for training.",
+      "route_ids": [
+        "prism-personal"
+      ],
+      "metrics": {
+        "weekly_credits": {
+          "value": 690,
+          "unit": "credit/week",
+          "basis": "charm-hypercredit"
+        },
+        "short_credits": {
+          "value": 400,
+          "unit": "credit/5h",
+          "basis": "charm-hypercredit"
+        },
+        "concurrency": {
+          "value": 8,
+          "unit": "request"
+        }
+      }
+    },
+    {
+      "id": "business-diamond",
+      "source": "plan-table",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "120",
+      "currency": "USD",
+      "period": "member_month",
+      "mechanism": "subscription",
+      "details": "Indexed published team plan; per member, checkout confirmation required. ZDR declared for team/prepaid only.",
+      "route_ids": [
+        "prism-business"
+      ],
+      "metrics": {
+        "weekly_credits": {
+          "value": 690,
+          "unit": "credit/week",
+          "basis": "charm-hypercredit"
+        },
+        "short_credits": {
+          "value": 400,
+          "unit": "credit/5h",
+          "basis": "charm-hypercredit"
+        },
+        "concurrency": {
+          "value": 8,
+          "unit": "request"
+        }
+      }
+    },
+    {
+      "id": "personal-animal",
+      "source": "plan-table",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "200",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Indexed published table; live checkout price and exact endpoint conditions require confirmation. Personal prompts/responses may be used for training.",
+      "route_ids": [
+        "prism-personal"
+      ],
+      "metrics": {
+        "weekly_credits": {
+          "value": 1200,
+          "unit": "credit/week",
+          "basis": "charm-hypercredit"
+        },
+        "short_credits": {
+          "value": 700,
+          "unit": "credit/5h",
+          "basis": "charm-hypercredit"
+        },
+        "concurrency": {
+          "value": 12,
+          "unit": "request"
+        }
+      }
+    },
+    {
+      "id": "business-champagne",
+      "source": "plan-table",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "220",
+      "currency": "USD",
+      "period": "member_month",
+      "mechanism": "subscription",
+      "details": "Indexed published team plan; per member, checkout confirmation required. ZDR declared for team/prepaid only.",
+      "route_ids": [
+        "prism-business"
+      ],
+      "metrics": {
+        "weekly_credits": {
+          "value": 1200,
+          "unit": "credit/week",
+          "basis": "charm-hypercredit"
+        },
+        "short_credits": {
+          "value": 700,
+          "unit": "credit/5h",
+          "basis": "charm-hypercredit"
+        },
+        "concurrency": {
+          "value": 12,
+          "unit": "request"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "prism-personal",
+      "source": "current-docs",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "Prism automatic coding route",
+      "retention": "retained",
+      "training": "permitted",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Provider documents Prism automatic routing; underlying model version and cache policy unresolved. Privacy category applies only to stated billing mode.",
+      "effective_until": null
+    },
+    {
+      "id": "prism-business",
+      "source": "current-docs",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "Prism automatic coding route",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Provider documents Prism automatic routing; underlying model version and cache policy unresolved. Privacy category applies only to stated billing mode.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved",
+  "observations": [
+    {
+      "id": "prepaid",
+      "source": "plan-table",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Prepaid Hypercredits from $5, provider declares no expiry and ZDR; not interchangeable with subscription credits. No token-specific meter published in retrieved table."
+    }
+  ],
+  "decision_scope": "inference_candidate",
   "research_attempts": [
     {
       "url": "https://hyper.charm.sh/docs/plans-billing.html",

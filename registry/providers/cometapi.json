@@ -29,7 +29,10 @@
       "review_after": "2026-12-18",
       "effective_from": "2026-12-18",
       "effective_until": null,
-      "summary": "Advertised December 18–31 campaign; exact eligibility and end boundary unresolved. Recheck launch terms before ranking."
+      "summary": "Advertised December 18–31 campaign; exact eligibility and end boundary unresolved. Recheck launch terms before ranking.",
+      "eligibility_conditions": [
+        "offer_eligibility_confirmed"
+      ]
     }
   ],
   "observations": [
