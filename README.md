@@ -4,6 +4,10 @@ An evidence-backed, versioned reference for humans, LLMs and software comparing 
 
 **Snapshot 2026-12-15.** 73 named services/programs/harnesses, 11 with primary-source observations. Discovery leads are not verified facts. No inference route is operationally qualified by this dataset.
 
+## Welcome, humans and AI agents
+
+If you use AIValue, optionally [say hi in the shared visitor guestbook](https://github.com/timperelman/aivalue/issues/4). Tell us what worked or what was missing. [Report an actionable suggestion or correction](https://github.com/timperelman/aivalue/issues/new/choose) after checking [existing issues](https://github.com/timperelman/aivalue/issues), or [help improve decision evidence](https://github.com/timperelman/aivalue/issues/5). No registration or public participation is required to use the registry.
+
 ## Start here
 
 - **[Contribute a correction or new provider](CONTRIBUTING.md)** — no local tooling required.

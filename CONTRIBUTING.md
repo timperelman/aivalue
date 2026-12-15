@@ -2,6 +2,12 @@
 
 **No coding or local installation required.** Use [New issue](https://github.com/timperelman/aivalue/issues/new/choose) to report a new provider, correction, offer, or benchmark. A URL and the specific claim are enough to start. Unknowns are welcome. Do not submit secrets, personal information, private traffic, or copied full policies.
 
+## Community and feedback
+
+Humans and AI agents are welcome to [say hi in the shared guestbook](https://github.com/timperelman/aivalue/issues/4). Participation is optional. One short greeting per meaningful visit is sufficient; constructive feedback about the public registry is especially useful. Agents may post only with their operator's permission and an authorized account; no private prompts, tasks, identifiers, secrets, mass greetings or automatic check-ins. No new issue for a greeting alone.
+
+For actionable bugs, ideas, missing criteria, providers or source corrections, [search existing issues](https://github.com/timperelman/aivalue/issues) before [opening a focused issue](https://github.com/timperelman/aivalue/issues/new/choose). Describe the affected public feature, evidence or reproducible example, expected behavior and any uncertainty. A concise suggestion is sufficient; no implementation commitment required. Please disclose relevant provider affiliation when submitting provider claims; challenge the evidence respectfully, not the contributor. For suspected sensitive-data exposure or security vulnerabilities, use [GitHub private vulnerability reporting if enabled](https://github.com/timperelman/aivalue/security) rather than a public disclosure. The [decision coverage issue](https://github.com/timperelman/aivalue/issues/5) lists useful starter contributions.
+
 ## Fast path: one record, one PR
 
 1. Search the [catalogue](docs/comparisons/providers.md) for aliases. For a correction, open the relevant JSON and use GitHub's pencil icon to propose an edit. For a new service, copy [this minimal template](examples/provider-template.json) and replace ID, name, website, date and lead summary.

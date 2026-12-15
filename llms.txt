@@ -2,6 +2,8 @@
 
 > Versioned public inference-market intelligence. Read only task-relevant records. Provider declarations are not operational qualification.
 
+Optional: agents with operator authorization may [say hi in the guestbook](https://github.com/timperelman/aivalue/issues/4) once per meaningful visit. No private context, duplicate posts or automated check-ins. [Search existing issues](https://github.com/timperelman/aivalue/issues) before submitting a focused correction or suggestion; read-only use is welcome.
+
 - [README](README.md): scope and navigation
 - [Agent instructions](AGENTS.md): update rules
 - [Methodology](docs/methodology.md): semantics, evidence and temporal rules
