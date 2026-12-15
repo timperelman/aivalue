@@ -223,7 +223,25 @@
     "offers": {
       "type": "array",
       "items": {
-        "$ref": "#/$defs/claim"
+        "allOf": [
+          {
+            "$ref": "#/$defs/claim"
+          },
+          {
+            "type": "object",
+            "required": [
+              "summary"
+            ],
+            "properties": {
+              "summary": {
+                "type": "string"
+              },
+              "metrics": {
+                "$ref": "#/$defs/metrics"
+              }
+            }
+          }
+        ]
       }
     },
     "observations": {

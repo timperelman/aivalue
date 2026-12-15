@@ -13,7 +13,11 @@ node scripts/registry.mjs decide examples/criteria/minimax-allowance.json
 
 Supply any JSON file or stdin (argument "-"). Default as_of is current UTC date; set YYYY-MM-DD explicitly for reproducibility. The registry uses the checked-out data and exclusive review/expiry boundaries; for historical comparisons check out the appropriate Git revision. It cannot predict future prices. Stale/future evidence is excluded and shown as a coverage gap. The published Markdown is a dated snapshot, not a live service.
 
-Choose scope: plan (subscription fee etc.), route (model/privacy), linked (only explicit plan-to-route coverage). No unproven joins. The low-budget example requires documented retention only; add no-training and other requirements as needed. Price is a fee, not proof of enough usage. PAYG workload estimate is uncached input/output tokens only, not full accepted-task cost. Account state, fees, taxes, usage rights, geographic restrictions, capacity and actual service quality need separate evidence.
+Choose scope: plan (subscription fee etc.), route (model/privacy), linked (only explicit plan-to-route coverage), or offer (dated promotions/credits). Unknown expiry offers remain undetermined, even when advertised. No unproven joins. The low-budget example requires documented retention only; add no-training and other requirements as needed. Price is a fee, not proof of enough usage. PAYG workload estimate is uncached input/output tokens only, not full accepted-task cost. Account state, fees, taxes, usage rights, geographic restrictions, capacity and actual service quality need separate evidence.
+
+## Discover available criteria
+
+Run `node scripts/registry.mjs fields linked` (or plan, route, offer) to get the current typed keys, units, provider coverage and observation counts. An optional second argument is an explicit as-of date. This is generated from actual scoped evidence, not an exhaustive list of desirable properties. See [criteria schema](../schemas/criteria.schema.json).
 
 ## Criteria syntax
 
@@ -22,7 +26,7 @@ Choose scope: plan (subscription fee etc.), route (model/privacy), linked (only 
 - provider_ids: optional explicit provider subset.
 - workload: optional {input_tokens,output_tokens}, nonnegative integers for uncached text cost.
 
-Built-in keys: provider.id, provider.category, plan.id, plan.mechanism, plan.price (currency/period, e.g. USD/month), route.model, route.retention, route.training, route.cache, route.automated_use, route.attestation (category). Arbitrary new typed metrics are supported as plan.metric.<name>, route.metric.<name> and link.metric.<name> (exact plan/model combination) without changing the engine. Use the same metric definition and units across candidates (e.g. concurrency/request, context_tokens/token, tool_calling/boolean, benchmark-specific acceptance fraction with identical workload and method). Do not conflate metrics from different benchmark versions. workload.uncached_text_cost is calculated for linked PAYG plans with explicit rates, in original currency.
+Built-in keys: provider.id, provider.category, plan.id, plan.mechanism, plan.price (currency/period, e.g. USD/month), route.model, route.retention, route.training, route.cache, route.automated_use, route.attestation (category), offer.id (category), offer.expiry_known (boolean). Arbitrary new typed metrics are supported as plan.metric.<name>, route.metric.<name> and link.metric.<name> (exact plan/model combination) and offer.metric.<name> without changing the engine. Use the same metric definition and units across candidates (e.g. concurrency/request, context_tokens/token, tool_calling/boolean, benchmark-specific acceptance fraction with identical workload and method). Do not conflate metrics from different benchmark versions. workload.uncached_text_cost is calculated for linked PAYG plans with explicit rates, in original currency.
 
 ## Output semantics
 

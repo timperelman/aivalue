@@ -42,7 +42,17 @@
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
       "review_after": "2026-12-18",
-      "effective_until": "2027-01-01"
+      "effective_until": "2027-01-01",
+      "metrics": {
+        "intro_monthly_price": {
+          "value": 9.9,
+          "unit": "EUR/month"
+        },
+        "regular_monthly_price": {
+          "value": 29.9,
+          "unit": "EUR/month"
+        }
+      }
     }
   ],
   "observations": [

@@ -21,6 +21,7 @@ An evidence-backed, versioned reference for humans, LLMs and software comparing 
 ## Local use (Node.js 18+, no packages)
 
 ```sh
+node scripts/registry.mjs fields linked
 node scripts/registry.mjs decide examples/criteria/low-budget-zdr.json
 node scripts/registry.mjs validate
 node scripts/registry.mjs test

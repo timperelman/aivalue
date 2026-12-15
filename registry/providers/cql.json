@@ -108,7 +108,13 @@
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
       "review_after": "2026-12-18",
-      "effective_until": null
+      "effective_until": null,
+      "metrics": {
+        "welcome_credit": {
+          "value": 20,
+          "unit": "CAD"
+        }
+      }
     }
   ],
   "observations": [

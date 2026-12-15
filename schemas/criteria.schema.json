@@ -14,7 +14,8 @@
       "enum": [
         "plan",
         "route",
-        "linked"
+        "linked",
+        "offer"
       ]
     },
     "provider_ids": {

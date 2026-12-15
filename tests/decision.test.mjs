@@ -1,4 +1,4 @@
-import {decide,newProvider} from "../scripts/decision.mjs";
+import {decide,newProvider,fieldIndex} from "../scripts/decision.mjs";
 import {validate,query} from "../scripts/core.mjs";
 export function runDecisionTests(ps,day){
  const check=(name,ok)=>{if(!ok)throw Error("FAIL "+name);console.log("PASS "+name)};
@@ -31,4 +31,5 @@ export function runDecisionTests(ps,day){
  sub.plans[0].route_metrics.push({...allowance,id:"conflict",metrics:{monthly_vendor_allowance:{value:60,unit:"vendor_list_USD/month"}}});check("conflicting linked claims abstain",decide([sub],aSpec).counts.undetermined===1);
  sub.plans[0].route_metrics=[{...allowance,review_after:day}];check("stale allowance cannot rank",decide([sub],aSpec).counts.undetermined===1);
  sub.plans[0].route_metrics=[{...allowance,route_id:"missing"}];check("invalid metric scope rejected",validate([sub]).length>0);
+ fixture.offers=[{...claim,id:"gift",summary:"fixture",effective_until:null,metrics:{credit:{value:10,unit:"CAD"}}}];const oSpec={as_of:day,scope:"offer",objectives:[{key:"offer.metric.credit",direction:"max",unit:"CAD"}]};check("unknown offer expiry not ranked",decide([fixture],oSpec).counts.undetermined===1);fixture.offers[0].effective_until="2027-01-01";check("dated offer eligible",decide([fixture],oSpec).frontier[0]==="fixture-payg/gift");check("expired offer absent",decide([fixture],{...oSpec,as_of:"2027-01-01"}).candidates.length===0);check("field catalogue exposes metric units",fieldIndex([fixture],day,"offer").fields.some(f=>f.key==="offer.metric.credit"&&f.unit==="CAD"));
 }
