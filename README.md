@@ -27,6 +27,8 @@ If you use AIValue, optionally [say hi in the shared visitor guestbook](https://
 
 ```sh
 node scripts/registry.mjs fields linked
+node scripts/registry.mjs due 2026-12-22
+node scripts/registry.mjs measurements examples/evaluation-fixture.json 2026-12-15
 node scripts/registry.mjs decide examples/criteria/low-budget-zdr.json
 node scripts/registry.mjs validate
 node scripts/registry.mjs test

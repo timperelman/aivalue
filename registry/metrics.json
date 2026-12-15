@@ -276,6 +276,13 @@
       ],
       "definition": "regular monthly price; see source and scope.",
       "basis_required": false
+    },
+    "workload.metered_text_cost": {
+      "type": "number",
+      "units": [
+        "currency"
+      ],
+      "definition": "Disjoint uncached input/output and cached read/write token volumes priced by exact scoped rate; excludes non-token charges."
     }
   }
 }

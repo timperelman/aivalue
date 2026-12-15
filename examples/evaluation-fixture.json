@@ -1,0 +1,41 @@
+[
+  {
+    "kind": "fixture",
+    "id": "fixture-1",
+    "provider_id": "cql",
+    "plan_id": "digby-payg",
+    "route_id": "digby-dart-1",
+    "model": "Digby-Dart-1",
+    "workload_id": "public-demo",
+    "workload_version": "1",
+    "oracle_id": "exact-answer",
+    "harness_version": "1",
+    "config_id": "default",
+    "currency": "CAD",
+    "observed_at": "2026-12-15",
+    "review_after": "2027-01-01",
+    "attempts": [
+      {
+        "id": "1",
+        "accepted": true,
+        "wall_ms": 1000,
+        "input_tokens": 100,
+        "output_tokens": 20,
+        "human_ms": 0,
+        "charged": "0.001"
+      },
+      {
+        "id": "2",
+        "accepted": false,
+        "wall_ms": 2000,
+        "input_tokens": 100,
+        "output_tokens": 30,
+        "human_ms": 0,
+        "charged": "0.002"
+      }
+    ],
+    "evidence": [
+      "https://example.com/fixture"
+    ]
+  }
+]

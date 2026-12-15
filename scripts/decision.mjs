@@ -31,7 +31,7 @@ export function decide(records,spec){
  for(const c of require){if(!c||!keyOk(c.key)||!["eq","neq","lte","gte","lt","gt","in"].includes(c.op)||typeof c.unit!=="string"||!c.unit||(c.op==="in"? !Array.isArray(c.value)||!c.value.length||c.value.some(x=>!validMetric({value:x,unit:c.unit})):!validMetric(c)))throw Error("Invalid constraint");if(["lte","gte","lt","gt"].includes(c.op)&&typeof c.value!=="number")throw Error("Ordered constraint needs number")}
  const objectiveKeys=new Set();for(const o of objectives){if(!o||!keyOk(o.key)||!["min","max"].includes(o.direction)||typeof o.unit!=="string"||!o.unit||objectiveKeys.has(o.key))throw Error("Invalid/duplicate objective");objectiveKeys.add(o.key)}
  if(spec.provider_ids!==undefined&&(!Array.isArray(spec.provider_ids)||!spec.provider_ids.length||spec.provider_ids.some(x=>typeof x!=="string"||!records.some(p=>p.id===x))))throw Error("Unknown provider selection");
- const w=spec.workload;if(w!==undefined&&(!w||Object.keys(w).some(k=>!["input_tokens","output_tokens"].includes(k))||!["input_tokens","output_tokens"].every(k=>Number.isSafeInteger(w[k])&&w[k]>=0)))throw Error("Workload requires safe nonnegative integer input/output tokens; uncached text only");
+ const w=spec.workload;if(w!==undefined&&(!w||Object.keys(w).some(k=>!["input_tokens","output_tokens","cached_input_tokens","cache_write_tokens"].includes(k))||!["input_tokens","output_tokens","cached_input_tokens","cache_write_tokens"].every(k=>Number.isSafeInteger(w[k]??0)&&(w[k]??0)>=0)||!["input_tokens","output_tokens"].every(k=>Object.hasOwn(w,k))))throw Error("Workload requires safe nonnegative integer input/output tokens; explicit uncached input/output; optional cached read and write counts");
  const entries=[],coverage=[],asOf=spec.as_of;
  function datum(value,unit,origin){return {value,unit,origin}}
  for(const p of records.filter(p=>!spec.provider_ids||spec.provider_ids.includes(p.id)).sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0)){
@@ -50,9 +50,8 @@ export function decide(records,spec){
    if(o){const s=source(o,"offer");put("offer.id",o.id,"category",s);put("offer.expiry_known",o.effective_until!=null,"boolean",s);for(const [k,v] of Object.entries(o.metrics||{}))put("offer.metric."+k,v.value,v.unit,s,v.basis)}
    if(a&&r){const seen=new Set(),conflicts=new Set();for(const c of a.route_metrics||[]){if(c.route_id!==r.id||!freshForDecision(c,asOf))continue;for(const [k,v] of Object.entries(c.metrics)){const key="link.metric."+k;if(seen.has(key)){delete m[key];conflicts.add(key);continue}seen.add(key);put(key,v.value,v.unit,source(c,"link_metric"),v.basis)}}}
    if(w&&a?.mechanism==="payg"&&a.period==="usage"&&a.metrics?.input_rate&&a.metrics?.output_rate){
-    const i=a.metrics.input_rate,o=a.metrics.output_rate;
-    const cost=(w.input_tokens*i.value+w.output_tokens*o.value)/1e6;
-    if(Number.isFinite(cost))put("workload.uncached_text_cost",Number(cost.toPrecision(12)),a.currency,{formula:"(input_tokens*input_rate + output_tokens*output_rate)/1e6",source:source(a,"plan"),workload:w,excludes:"tax, deposit, tools, caching, retries, verification"});
+    const cost=meteredCost(a.metrics,w,a.currency);
+    if(cost){const cached=(w.cached_input_tokens??0)+(w.cache_write_tokens??0)>0;const key=cached?"workload.metered_text_cost":"workload.uncached_text_cost";put(key,cost.value,a.currency,{formula:"sum(disjoint token volumes * documented component rates)/1e6",exact_decimal:cost.exact,source:source(a,"plan"),workload:w,excludes:"tax, deposit, tool fees, retries, verification"});}
    }
    const unknown=[],failed=[];
    if(o&&o.effective_until==null)unknown.push({key:"offer.effective_until",reason:"expiry_unconfirmed; recheck offer availability"});
@@ -91,4 +90,11 @@ export function fieldIndex(records,asOf,scope){
   f.observations++;if(!f.provider_ids.includes(c.provider_id))f.provider_ids.push(c.provider_id);
  }
  return {as_of:asOf,scope,candidate_count:d.candidates.length,fields:[...fields.values()].sort((a,b)=>a.key<b.key?-1:a.key>b.key?1:a.unit<b.unit?-1:a.unit>b.unit?1:0),coverage:d.coverage.map(({provider_id,candidates,stale_or_future,unmapped,status})=>({provider_id,candidates,stale_or_future,unmapped,status}))};
+}
+
+export function meteredCost(metrics,w,currency){
+ const components=[["input_tokens","input_rate"],["output_tokens","output_rate"],["cached_input_tokens","cached_input_rate"],["cache_write_tokens","cache_write_rate"]];
+ let total=0n;
+ for(const [key,rate] of components){const n=w[key]??0;if(n===0)continue;const r=metrics[rate];if(!r||r.unit!==currency+"/Mtoken"||typeof r.value!=="number"||!Number.isFinite(r.value)||r.value<0)return null;const s=String(r.value);if(!/^\d+(\.\d{1,12})?$/.test(s))return null;const [a,b=""]=s.split(".");total+=BigInt(n)*(BigInt(a)*1000000000000n+BigInt(b.padEnd(12,"0")))}
+ const scale=1000000000000000000n;const str=(total/scale).toString()+"."+(total%scale).toString().padStart(18,"0");const numeric=Number(str);return Number.isFinite(numeric)?{exact:str.replace(/0+$/,"").replace(/\.$/,""),value:numeric}:null;
 }

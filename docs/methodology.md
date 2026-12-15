@@ -22,3 +22,6 @@ A fresh consumer can locate relevant providers, differentiate claims from leads,
 See [decision guide](decision.md) for generic typed criteria and conditional Pareto selection. See [contribution guide](../CONTRIBUTING.md) for low-friction updates. No blanket approval, unsupported eligibility or universal ranking.
 
 Metric definitions and units are in registry/metrics.json; provider-specific usage credits carry separate bases. `effective_from` is inclusive, `review_after` and `effective_until` exclusive. Scope classification is documentary or unresolved; non-inference catalogue entries are not silently deleted.
+
+## Manual-first refresh
+Use `due` to obtain bounded batches from canonical sources; inspect official pages via authorized browser/web or connector. A failed retrieval never changes observation dates. `compareObservation` classifies actual digest receipts but does not fetch or approve content. Semantic source review remains required. `changes` compares an explicitly pinned prior aggregate against current canonical records. No active scheduled refresh or crawler.
