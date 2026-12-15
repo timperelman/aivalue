@@ -9,10 +9,50 @@
     "status": "unverified_lead",
     "summary": "EU/US, configurable ZDR reported."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "service",
+      "url": "https://nebius.com/services/token-factory/inference-service",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Security FAQ and zero-retention mode; shared inference service"
+    },
+    {
+      "id": "model",
+      "url": "https://nebius.com/models/zai-org/GLM-5.3-Flash",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "GLM-5.3-Flash model offering"
+    }
+  ],
   "plans": [],
-  "routes": [],
+  "routes": [
+    {
+      "id": "glm-5-3-flash",
+      "source": "model",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "GLM 5.3 Flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Shared Token Factory model; exact current price and enabled zero-retention configuration unresolved.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved"
+  "observations": [
+    {
+      "id": "privacy-scope",
+      "source": "service",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Provider advertises zero-retention mode with no training and facilities in EU/US; actual mode, cache, routing, model-specific location and account terms unresolved."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

@@ -9,10 +9,50 @@
     "status": "unverified_lead",
     "summary": "Route qualification needed."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "terms",
+      "url": "https://novita.ai/legal/terms-of-service",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Sections 6.4 and 10.2: hosted models only, exceptions and third-party API boundary"
+    },
+    {
+      "id": "model-announcement",
+      "url": "https://blogs.novita.ai/minimax-m3-1-flash-on-novita-ai/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Serverless model launch announcement"
+    }
+  ],
   "plans": [],
-  "routes": [],
+  "routes": [
+    {
+      "id": "minimax-m3-1-flash",
+      "source": "model-announcement",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "MiniMax M3.1 Flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Serverless listing established. Novita-hosted versus third-party classification and exact rate need verification; provider terms do not extend own ZDR promise to third-party APIs.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved"
+  "observations": [
+    {
+      "id": "privacy-scope",
+      "source": "terms",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Hosted-model content not used for training by default; retention exceptions include legal requirements, service delivery and technical support. Third-party APIs subject to different terms. Exact endpoint classification unresolved."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

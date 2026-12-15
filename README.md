@@ -2,7 +2,7 @@
 
 An evidence-backed, versioned reference for humans, LLMs and software comparing inference providers, subscriptions, privacy and offers.
 
-**Snapshot 2026-12-15.** 73 named services/programs/harnesses, 28 with primary-source observations. Discovery leads are not verified facts. No inference route is operationally qualified by this dataset.
+**Snapshot 2026-12-15.** 73 named services/programs/harnesses, 39 with primary-source observations. Discovery leads are not verified facts. No inference route is operationally qualified by this dataset.
 
 ## Welcome, humans and AI agents
 
@@ -21,6 +21,7 @@ If you use AIValue, optionally [say hi in the shared visitor guestbook](https://
 - [Discovery directories](registry/discovery-sources.json) — leads for subsequent sweeps.
 - [Methodology and design](docs/methodology.md), [initial research](docs/research/2026-12-15.md), [evaluation protocol](evaluations/protocols/accepted-task-cost.md).
 - [Agent instructions](AGENTS.md) and [LLM entrypoint](llms.txt).
+- [Compact provider/model index](dist/index.json) — use before retrieving individual records.
 - Machine-readable: [JSON](dist/registry.json), [JSONL](dist/providers.jsonl), [offers CSV](dist/offers.csv), [dated offers JSON](dist/active-promotions.json).
 
 ## Local use (Node.js 18+, no packages)

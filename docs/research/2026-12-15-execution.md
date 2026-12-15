@@ -5,3 +5,7 @@ Sources rechecked: Synthetic pricing/model billing, NanoGPT pricing/privacy, Ope
 ## Second evidence tranche
 
 Additional official pages retrieved for Synthetic, dl.new, Inference.net, Sail, Tinfoil, Privatemode, Standard Compute, Ozore, DevPass, Silk Compute, Command Code, Phoenix Grove, AIReiter, OpenRouter, Vercel, DeepInfra, Chutes, NEAR and Prem. See canonical records; exact unknowns remain. Charm Hyper full documentation inaccessible. dl.new pricing and terms disagree on promotion end/free recurrence; no confirmed active offer. OpenDesign gateway declaration alone no longer establishes upstream ZDR. No inference requests, purchase, account checks or attestation verification performed.
+
+## Third evidence tranche
+
+Reviewed official materials for Cline, Kilo, Pi, Merry Shipmas, Baseten, Fireworks, Together, Novita, Nebius, Parasail and Private Inference. Cline and Kilo now explicitly in the inference decision universe; Pi and the event remain excluded from inference-plan comparisons. Together terms restrict competitive benchmarking; no such execution was performed. Baseten audit announcement is a provider report, not AIValue independent assurance. Fireworks cache exception and Private Inference auto-routing exception preserved. No live inference or account settings were inspected.

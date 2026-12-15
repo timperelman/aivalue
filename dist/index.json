@@ -1,0 +1,877 @@
+{
+  "schema_version": "1.0.0",
+  "as_of": "2026-12-15",
+  "providers": [
+    {
+      "id": "aireiter",
+      "name": "AIReiter",
+      "category": "gateway",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/aireiter.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "articul8",
+      "name": "Articul8 Bivia",
+      "category": "hosted",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/articul8.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "asari",
+      "name": "Asari AI",
+      "category": "hosted",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/asari.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "baseten",
+      "name": "Baseten",
+      "category": "hosted",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/baseten.json",
+      "documentary_sources": 4,
+      "models": [
+        "DeepSeek V4.1 Flash 1214",
+        "GLM 5.3",
+        "GLM 5.3 Flash",
+        "GPT-OSS 120B",
+        "Kimi K3.1 Pro"
+      ],
+      "linked_plans": 5
+    },
+    {
+      "id": "byteplus",
+      "name": "BytePlus",
+      "category": "model-lab",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/byteplus.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "charm-hyper",
+      "name": "Charm Hyper",
+      "category": "subscription",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/charm-hyper.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "cheapestinference",
+      "name": "CheapestInference",
+      "category": "reserved",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/cheapestinference.json",
+      "documentary_sources": 3,
+      "models": [
+        "DeepSeek V4.1 Flash",
+        "GLM 5.3",
+        "Kimi K3.1 Pro",
+        "MiMo V2.6 Flash",
+        "MiniMax M3",
+        "Qwen3.8 Max"
+      ],
+      "linked_plans": 3
+    },
+    {
+      "id": "chutes",
+      "name": "Chutes",
+      "category": "distributed",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/chutes.json",
+      "documentary_sources": 2,
+      "models": [
+        "Supported TEE models (model unspecified)"
+      ],
+      "linked_plans": 0
+    },
+    {
+      "id": "cline",
+      "name": "Cline",
+      "category": "gateway",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/cline.json",
+      "documentary_sources": 3,
+      "models": [
+        "Managed Cline inference (model unspecified)"
+      ],
+      "linked_plans": 0
+    },
+    {
+      "id": "cometapi",
+      "name": "CometAPI",
+      "category": "gateway",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/cometapi.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "command-code",
+      "name": "Command Code",
+      "category": "subscription",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/command-code.json",
+      "documentary_sources": 1,
+      "models": [
+        "Beam 1.0 Contributor",
+        "DeepSeek V4.1 Flash"
+      ],
+      "linked_plans": 1
+    },
+    {
+      "id": "confidential-ai",
+      "name": "Confidential AI",
+      "category": "confidential",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/confidential-ai.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "cql",
+      "name": "Canada Quant Labs",
+      "category": "hosted",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/cql.json",
+      "documentary_sources": 2,
+      "models": [
+        "Digby-Dart-1",
+        "core LLM/multimodal inference"
+      ],
+      "linked_plans": 1
+    },
+    {
+      "id": "dahl",
+      "name": "Dahl Inference / GONKA",
+      "category": "distributed",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/dahl.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "deepinfra",
+      "name": "DeepInfra",
+      "category": "hosted",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/deepinfra.json",
+      "documentary_sources": 1,
+      "models": [
+        "Provider-hosted API models (specific model unresolved)"
+      ],
+      "linked_plans": 0
+    },
+    {
+      "id": "devpass",
+      "name": "DevPass",
+      "category": "subscription",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/devpass.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "dl-new",
+      "name": "dl.new",
+      "category": "subscription",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/dl-new.json",
+      "documentary_sources": 4,
+      "models": [
+        "DeepSeek V4.1 Flash",
+        "GLM 5.3 Flash",
+        "Hy4 Flash",
+        "Kimi K3.1"
+      ],
+      "linked_plans": 4
+    },
+    {
+      "id": "enclave42",
+      "name": "Enclave42",
+      "category": "confidential",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/enclave42.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "fireworks",
+      "name": "Fireworks",
+      "category": "hosted",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/fireworks.json",
+      "documentary_sources": 4,
+      "models": [
+        "MiniMax M3.1 Flash"
+      ],
+      "linked_plans": 1
+    },
+    {
+      "id": "freeinference",
+      "name": "FreeInference",
+      "category": "research",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/freeinference.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "hetzner",
+      "name": "Hetzner",
+      "category": "infrastructure",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/hetzner.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "inference-net",
+      "name": "Inference.net",
+      "category": "subscription",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/inference-net.json",
+      "documentary_sources": 3,
+      "models": [
+        "DeepSeek V4.1 Flash 1017",
+        "GLM 5.3",
+        "GLM 5.3 Flash",
+        "Kimi K3.1 Pro"
+      ],
+      "linked_plans": 5
+    },
+    {
+      "id": "infomaniak",
+      "name": "Infomaniak",
+      "category": "regional",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/infomaniak.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "ionos",
+      "name": "IONOS",
+      "category": "regional",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/ionos.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "kilo",
+      "name": "Kilo",
+      "category": "gateway",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/kilo.json",
+      "documentary_sources": 2,
+      "models": [
+        "NVIDIA free trial models (exact ID unresolved)"
+      ],
+      "linked_plans": 0
+    },
+    {
+      "id": "kimi",
+      "name": "Kimi",
+      "category": "model-lab",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/kimi.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "malibu",
+      "name": "Malibu",
+      "category": "distributed",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/malibu.json",
+      "documentary_sources": 1,
+      "models": [
+        "TEE routes (specific model not resolved)",
+        "community Apple Silicon"
+      ],
+      "linked_plans": 0
+    },
+    {
+      "id": "maple",
+      "name": "Maple",
+      "category": "confidential",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/maple.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "merry-shipmas",
+      "name": "Merry Shipmas",
+      "category": "grant",
+      "decision_scope": "non_inference_catalogue",
+      "path": "registry/providers/merry-shipmas.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "mimo",
+      "name": "Xiaomi MiMo",
+      "category": "model-lab",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/mimo.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "minimax",
+      "name": "MiniMax",
+      "category": "model-lab",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/minimax.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "nanogpt",
+      "name": "NanoGPT",
+      "category": "gateway",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/nanogpt.json",
+      "documentary_sources": 2,
+      "models": [
+        "DeepSeek V4.1 Flash 1017 Uncensored TEE"
+      ],
+      "linked_plans": 0
+    },
+    {
+      "id": "near",
+      "name": "NEAR AI",
+      "category": "confidential",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/near.json",
+      "documentary_sources": 1,
+      "models": [
+        "TEE-hosted open models (model unspecified)"
+      ],
+      "linked_plans": 0
+    },
+    {
+      "id": "nebius",
+      "name": "Nebius Token Factory",
+      "category": "hosted",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/nebius.json",
+      "documentary_sources": 2,
+      "models": [
+        "GLM 5.3 Flash"
+      ],
+      "linked_plans": 0
+    },
+    {
+      "id": "neuralwatt",
+      "name": "Neuralwatt",
+      "category": "hosted",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/neuralwatt.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "nodion",
+      "name": "Nodion",
+      "category": "subscription",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/nodion.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "novita",
+      "name": "Novita",
+      "category": "hosted",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/novita.json",
+      "documentary_sources": 2,
+      "models": [
+        "MiniMax M3.1 Flash"
+      ],
+      "linked_plans": 0
+    },
+    {
+      "id": "open-design",
+      "name": "OpenDesign Go",
+      "category": "subscription",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/open-design.json",
+      "documentary_sources": 3,
+      "models": [
+        "DeepSeek V4.1 Flash",
+        "DeepSeek V4.1 Flash Eco",
+        "GLM-5.3 Flash",
+        "MiMo V2.6 Flash"
+      ],
+      "linked_plans": 4
+    },
+    {
+      "id": "opencode",
+      "name": "OpenCode",
+      "category": "subscription",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/opencode.json",
+      "documentary_sources": 2,
+      "models": [
+        "Beam Contributor",
+        "Claude Haiku 5.5",
+        "DeepSeek V4 Pro",
+        "DeepSeek V4.1 Flash 1214",
+        "GLM-5.3",
+        "GLM-5.3-Flash",
+        "GLM-5.4",
+        "GPT 5.6 Luna",
+        "GPT 6 Luna",
+        "Gemini 4 Argon",
+        "Grok 4.7",
+        "Hy4",
+        "Hy4 flash",
+        "Iceman Contributor Free",
+        "Kimi K3",
+        "Kimi K3.1 Pro",
+        "LongCat 2.5",
+        "MiMo-V2.6-Flash",
+        "MiMo-V2.6-Pro",
+        "MiniMax M3",
+        "MiniMax M3.1 Flash",
+        "MiniMax M4",
+        "Muse Ember 1.1 Free",
+        "Muse Spark 1.2 Contributor",
+        "Muse Spark 1.3 Contributor",
+        "Qwen3.7 Plus",
+        "Qwen3.8 Flash",
+        "Qwen3.8 Max",
+        "Qwen4 Max",
+        "Step 5",
+        "SubQ Savant 1.4 Free"
+      ],
+      "linked_plans": 2
+    },
+    {
+      "id": "openkodo",
+      "name": "OpenKodo",
+      "category": "subscription",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/openkodo.json",
+      "documentary_sources": 2,
+      "models": [
+        "Claude Haiku 5.5",
+        "DeepSeek V4 Pro 0813",
+        "DeepSeek V4.1 Flash 1017",
+        "DeepSeek V4.1 Flash Eco",
+        "GLM-5.3",
+        "GLM-5.3 Flash",
+        "Hunyuan 4",
+        "Hunyuan 4 Flash",
+        "MiniMax M4",
+        "Top closed-source Claude models",
+        "Top closed-source GPT models"
+      ],
+      "linked_plans": 1
+    },
+    {
+      "id": "openrouter",
+      "name": "OpenRouter",
+      "category": "gateway",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/openrouter.json",
+      "documentary_sources": 1,
+      "models": [
+        "ZDR-only inference routing (model unspecified)"
+      ],
+      "linked_plans": 0
+    },
+    {
+      "id": "ovhcloud",
+      "name": "OVHcloud",
+      "category": "regional",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/ovhcloud.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "ozore",
+      "name": "Ozore",
+      "category": "subscription",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/ozore.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "packet",
+      "name": "Packet.ai",
+      "category": "hosted",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/packet.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "parasail",
+      "name": "Parasail",
+      "category": "distributed",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/parasail.json",
+      "documentary_sources": 2,
+      "models": [
+        "MiniMax M3.1 Flash"
+      ],
+      "linked_plans": 1
+    },
+    {
+      "id": "phala",
+      "name": "Phala",
+      "category": "confidential",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/phala.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "phoenix-grove",
+      "name": "Phoenix Grove",
+      "category": "subscription",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/phoenix-grove.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "pi",
+      "name": "Pi",
+      "category": "harness",
+      "decision_scope": "non_inference_catalogue",
+      "path": "registry/providers/pi.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "ppq",
+      "name": "PPQ.AI",
+      "category": "gateway",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/ppq.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "prem",
+      "name": "Prem AI",
+      "category": "confidential",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/prem.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "private-inference",
+      "name": "Private Inference",
+      "category": "confidential",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/private-inference.json",
+      "documentary_sources": 3,
+      "models": [
+        "Claude Sonnet 5.5",
+        "DeepSeek V4 Pro"
+      ],
+      "linked_plans": 0
+    },
+    {
+      "id": "privatemode",
+      "name": "Privatemode",
+      "category": "confidential",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/privatemode.json",
+      "documentary_sources": 2,
+      "models": [
+        "GLM 5.3",
+        "GLM 5.3 Flash",
+        "gpt-oss-120b"
+      ],
+      "linked_plans": 3
+    },
+    {
+      "id": "qwencloud",
+      "name": "QwenCloud / Alibaba Cloud",
+      "category": "model-lab",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/qwencloud.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "redpill",
+      "name": "Redpill",
+      "category": "confidential",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/redpill.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "regolo",
+      "name": "Regolo",
+      "category": "regional",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/regolo.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "rightnow",
+      "name": "RightNow AI",
+      "category": "hosted",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/rightnow.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "sail",
+      "name": "Sail Research",
+      "category": "hosted",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/sail.json",
+      "documentary_sources": 2,
+      "models": [
+        "DeepSeek V4.1 Flash 1017",
+        "GLM 5.3",
+        "GLM 5.3 Flash",
+        "Kimi K3.1 Pro"
+      ],
+      "linked_plans": 12
+    },
+    {
+      "id": "scaleway",
+      "name": "Scaleway",
+      "category": "regional",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/scaleway.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "siliconflow",
+      "name": "SiliconFlow",
+      "category": "hosted",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/siliconflow.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "silk-compute",
+      "name": "Silk Compute",
+      "category": "subscription",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/silk-compute.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "stackit",
+      "name": "STACKIT",
+      "category": "regional",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/stackit.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "standard-compute",
+      "name": "Standard Compute",
+      "category": "subscription",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/standard-compute.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "stepfun",
+      "name": "StepFun",
+      "category": "model-lab",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/stepfun.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "synap402",
+      "name": "Synap402",
+      "category": "gateway",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/synap402.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "synthetic",
+      "name": "Synthetic",
+      "category": "subscription",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/synthetic.json",
+      "documentary_sources": 5,
+      "models": [
+        "Amazon Ergo (beta)",
+        "DeepSeek V4.1 Flash 1017",
+        "DeepSeek V4.1 Flash 1214 (beta)",
+        "GLM 4.7 Flash",
+        "GLM 5.3 (beta)",
+        "GLM 5.3 Flash",
+        "Inkling 2 Mini (beta)",
+        "Kimi K3.1 Pro",
+        "Qwen3.8 27B",
+        "gpt-oss-120b"
+      ],
+      "linked_plans": 4
+    },
+    {
+      "id": "tinfoil",
+      "name": "Tinfoil",
+      "category": "confidential",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/tinfoil.json",
+      "documentary_sources": 3,
+      "models": [
+        "DeepSeek V4.1 Flash",
+        "GLM 5.3",
+        "GPT-OSS (variant unspecified)",
+        "Kimi K3.1 Pro",
+        "Secure enclave inference API (model-specific pricing unresolved)"
+      ],
+      "linked_plans": 4
+    },
+    {
+      "id": "together",
+      "name": "Together AI",
+      "category": "hosted",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/together.json",
+      "documentary_sources": 2,
+      "models": [
+        "DeepSeek V4.1 Flash 1017",
+        "GLM 5.3 Flash",
+        "Kimi K3.1 Pro",
+        "MiniMax M3.1 Flash"
+      ],
+      "linked_plans": 4
+    },
+    {
+      "id": "venice",
+      "name": "Venice",
+      "category": "gateway",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/venice.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "vercel",
+      "name": "Vercel AI Gateway",
+      "category": "gateway",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/vercel.json",
+      "documentary_sources": 2,
+      "models": [
+        "AI Gateway ZDR-configured inference (model unspecified)"
+      ],
+      "linked_plans": 0
+    },
+    {
+      "id": "verda",
+      "name": "Verda",
+      "category": "regional",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/verda.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "vora",
+      "name": "Vora Compute",
+      "category": "subscription",
+      "decision_scope": "inference_candidate",
+      "path": "registry/providers/vora.json",
+      "documentary_sources": 3,
+      "models": [
+        "Qwen4 35B-A3B"
+      ],
+      "linked_plans": 1
+    },
+    {
+      "id": "zai",
+      "name": "Z.ai",
+      "category": "model-lab",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/zai.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "zenmux",
+      "name": "ZenMux",
+      "category": "gateway",
+      "decision_scope": "unresolved",
+      "path": "registry/providers/zenmux.json",
+      "documentary_sources": 0,
+      "models": [],
+      "linked_plans": 0
+    }
+  ]
+}

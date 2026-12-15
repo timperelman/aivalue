@@ -9,10 +9,80 @@
     "status": "unverified_lead",
     "summary": "Route qualification needed."
   },
-  "sources": [],
-  "plans": [],
-  "routes": [],
+  "sources": [
+    {
+      "id": "model",
+      "url": "https://www.parasail.io/models/minimax-m31-flash",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Dec 15 UTC token rate table and exact endpoint"
+    },
+    {
+      "id": "elastic",
+      "url": "https://www.parasail.io/blog/what-are-elastic-endpoints",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Elastic versus serverless price multiplier"
+    }
+  ],
+  "plans": [
+    {
+      "id": "minimax-m3-1-flash-serverless",
+      "source": "model",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Serverless base price as of Dec 15 UTC; excludes other tiers and taxes.",
+      "route_ids": [
+        "minimax-m3-1-flash"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.015,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.6,
+          "unit": "USD/Mtoken"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "minimax-m3-1-flash",
+      "source": "model",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "MiniMax M3.1 Flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Endpoint parasail-minimax-m31-flash, model-specific serverless listing; retention, training, fallback and residency unresolved.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved"
+  "observations": [
+    {
+      "id": "elastic-premium",
+      "source": "elastic",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Elastic Endpoints priced 25% above corresponding serverless input/output/cache rates; dedicated terms separate."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

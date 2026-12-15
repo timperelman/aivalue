@@ -2,6 +2,7 @@ import {meteredCost,freshForDecision,decide,newProvider} from "../scripts/decisi
 import {dueSources,compareObservation,semanticChanges,validateReceipt,receiptMetrics} from "../scripts/lifecycle.mjs";
 export function runLifecycleTests(ps,day){
  const check=(name,ok)=>{if(!ok)throw Error("FAIL "+name);console.log("PASS "+name)};
+ let rejected=false;try{decide(ps,{as_of:day,scope:"linked",workload:{input_tokens:null,output_tokens:0}})}catch{rejected=true}check("null workload tokens rejected",rejected);
  check("inclusive start boundary",!freshForDecision({observed_at:day,effective_from:"2099-01-01",review_after:"2099-01-02"},day));
  check("no-op semantic diff",semanticChanges(ps,[...ps].reverse(),day).length===0);
  check("failed fetch never advances",compareObservation({}, {status:"unavailable"}).advance_verified===false);
