@@ -52,12 +52,22 @@
       "route_ids": [
         "minimax-m4"
       ],
-      "metrics": {
-        "usage_scope": {
-          "value": "coding_agent",
-          "unit": "category"
+      "route_metrics": [
+        {
+          "id": "allowance-minimax-m4",
+          "route_id": "minimax-m4",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "metrics": {
+            "monthly_vendor_allowance": {
+              "value": 40,
+              "unit": "vendor_list_USD/month"
+            }
+          }
         }
-      }
+      ]
     },
     {
       "id": "pro",

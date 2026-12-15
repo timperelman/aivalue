@@ -1,3 +1,5 @@
+export function freshForDecision(c,asOf){return c.observed_at<=asOf&&asOf<c.review_after&&(c.effective_until==null||asOf<c.effective_until)}
+
 export function validDate(x){return typeof x==="string"&&/^\d{4}-\d{2}-\d{2}$/.test(x)&&!isNaN(Date.parse(x))&&new Date(x).toISOString().slice(0,10)===x}
 
 export function validMetric(x){return x&&typeof x==="object"&&typeof x.unit==="string"&&x.unit.length>0&&["number","string","boolean"].includes(typeof x.value)&&(typeof x.value!=="number"||Number.isFinite(x.value))&&x.value!=="unknown"}
@@ -7,10 +9,12 @@ export function validateDecisionData(records){
  for(const p of records){
   if(!p||!Array.isArray(p.plans)||!Array.isArray(p.routes))continue;
   const ids=new Set(p.routes.filter(Boolean).map(r=>r.id));
+  const sourceIds=new Set((p.sources||[]).filter(Boolean).map(s=>s.id));
   for(const [kind,items] of [["plan",p.plans],["route",p.routes]])for(const item of items){
    if(!item||typeof item!=="object")continue;
    if(item.route_ids!==undefined&&(kind!=="plan"||!Array.isArray(item.route_ids)||!item.route_ids.length||new Set(item.route_ids).size!==item.route_ids.length||item.route_ids.some(id=>typeof id!=="string"||!ids.has(id))))errors.push(`${p.id}/${item.id}: invalid route links`);
    if(item.metrics!==undefined&&(!item.metrics||typeof item.metrics!=="object"||Array.isArray(item.metrics)||Object.entries(item.metrics).some(([k,v])=>!/^[a-z][a-z0-9_]*$/.test(k)||!validMetric(v))))errors.push(`${p.id}/${item.id}: invalid metric`);
+   if(item.route_metrics!==undefined){const xs=item.route_metrics;if(kind!=="plan"||!Array.isArray(xs)||new Set(xs.map(x=>x?.id)).size!==xs.length||xs.some(x=>!x||typeof x.id!=="string"||!item.route_ids?.includes(x.route_id)||!sourceIds.has(x.source)||x.evidence!=="provider_declaration"||!validDate(x.observed_at)||!validDate(x.review_after)||x.review_after<=x.observed_at||(x.effective_until!=null&&(!validDate(x.effective_until)||x.effective_until<=x.observed_at))||!x.metrics||typeof x.metrics!=="object"||Array.isArray(x.metrics)||Object.entries(x.metrics).some(([k,v])=>!/^[a-z][a-z0-9_]*$/.test(k)||!validMetric(v))))errors.push(`${p.id}/${item.id}: invalid linked metrics`);}
    if(kind==="plan"&&item.period==="usage"&&(item.mechanism!=="payg"||item.amount!==null||!item.route_ids?.length||!item.metrics||["input_rate","output_rate"].some(k=>!validMetric(item.metrics[k])||item.metrics[k].unit!==`${item.currency}/Mtoken`||typeof item.metrics[k].value!=="number"||item.metrics[k].value<0)))errors.push(`${p.id}/${item.id}: invalid PAYG rates`);
   }
  }
@@ -22,7 +26,7 @@ export function decide(records,spec){
  const allowed=new Set(["as_of","scope","require","objectives","workload","provider_ids"]);for(const k of Object.keys(spec))if(!allowed.has(k))throw Error("Unknown decision option: "+k);
  const require=spec.require??[],objectives=spec.objectives??[];
  if(!Array.isArray(require)||!Array.isArray(objectives))throw Error("require/objectives must be arrays");
- const keyOk=k=>typeof k==="string"&&/^(provider|plan|route|workload)\.[a-z][a-z0-9_.]*$/.test(k);
+ const keyOk=k=>typeof k==="string"&&/^(provider|plan|route|link|workload)\.[a-z][a-z0-9_.]*$/.test(k);
  for(const c of require){if(!c||!keyOk(c.key)||!["eq","neq","lte","gte","lt","gt","in"].includes(c.op)||typeof c.unit!=="string"||!c.unit||(c.op==="in"? !Array.isArray(c.value)||!c.value.length||c.value.some(x=>!validMetric({value:x,unit:c.unit})):!validMetric(c)))throw Error("Invalid constraint");if(["lte","gte","lt","gt"].includes(c.op)&&typeof c.value!=="number")throw Error("Ordered constraint needs number")}
  const objectiveKeys=new Set();for(const o of objectives){if(!o||!keyOk(o.key)||!["min","max"].includes(o.direction)||typeof o.unit!=="string"||!o.unit||objectiveKeys.has(o.key))throw Error("Invalid/duplicate objective");objectiveKeys.add(o.key)}
  if(spec.provider_ids!==undefined&&(!Array.isArray(spec.provider_ids)||!spec.provider_ids.length||spec.provider_ids.some(x=>typeof x!=="string"||!records.some(p=>p.id===x))))throw Error("Unknown provider selection");
@@ -32,7 +36,8 @@ export function decide(records,spec){
  for(const p of records.filter(p=>!spec.provider_ids||spec.provider_ids.includes(p.id)).sort((a,b)=>a.id<b.id?-1:a.id>b.id?1:0)){
   const rows=spec.scope==="plan"?p.plans.map(a=>[a,null]):spec.scope==="route"?p.routes.map(r=>[null,r]):p.plans.flatMap(a=>(a.route_ids||[]).map(id=>[a,p.routes.find(r=>r.id===id)]));
   const current=rows.filter(([a,r])=>(!a||(a.observed_at<=asOf&&asOf<a.review_after&&(a.effective_until==null||asOf<a.effective_until)))&&(!r||(r.observed_at<=asOf&&asOf<r.review_after&&(r.effective_until==null||asOf<r.effective_until)))&&(!r||r.observed_at<=asOf));
-  coverage.push({provider_id:p.id,candidates:current.length,stale_or_future:rows.length-current.length,status:current.length?"documentary_candidates":rows.length?"needs_refresh":"missing_scoped_evidence",source_urls:p.sources.map(s=>s.url),discovery:p.discovery});
+  const missingLinks=spec.scope==="linked"?{plans:p.plans.filter(a=>freshForDecision(a,asOf)&&!current.some(([x])=>x?.id===a.id)).map(a=>a.id),routes:p.routes.filter(r=>freshForDecision(r,asOf)&&!current.some(([,x])=>x?.id===r.id)).map(r=>r.id)}:{plans:[],routes:[]};
+  coverage.push({provider_id:p.id,candidates:current.length,stale_or_future:rows.length-current.length,unmapped:missingLinks,status:current.length?"documentary_candidates":rows.length?"needs_refresh":"missing_scoped_evidence",source_urls:p.sources.map(s=>s.url),discovery:p.discovery});
   for(const [a,r] of current){
    const m=Object.create(null);
    const put=(k,v,u,o)=>{if(v!==null&&v!==undefined&&v!=="unknown")m[k]=datum(v,u,o)};
@@ -40,6 +45,7 @@ export function decide(records,spec){
    put("provider.id",p.id,"category",null);put("provider.category",p.category,"category",null);
    if(a){const s=source(a,"plan");put("plan.id",a.id,"category",s);put("plan.mechanism",a.mechanism,"category",s);if(a.amount!==null)put("plan.price",Number(a.amount),`${a.currency}/${a.period}`,s);for(const [k,v] of Object.entries(a.metrics||{}))put("plan.metric."+k,v.value,v.unit,s)}
    if(r){const s=source(r,"route");for(const k of ["model","retention","training","cache","automated_use","attestation"])put("route."+k,r[k],"category",s);for(const [k,v] of Object.entries(r.metrics||{}))put("route.metric."+k,v.value,v.unit,s)}
+   if(a&&r){const seen=new Set(),conflicts=new Set();for(const c of a.route_metrics||[]){if(c.route_id!==r.id||!freshForDecision(c,asOf))continue;for(const [k,v] of Object.entries(c.metrics)){const key="link.metric."+k;if(seen.has(key)){delete m[key];conflicts.add(key);continue}seen.add(key);put(key,v.value,v.unit,source(c,"link_metric"))}}}
    if(w&&a?.mechanism==="payg"&&a.period==="usage"&&a.metrics?.input_rate&&a.metrics?.output_rate){
     const i=a.metrics.input_rate,o=a.metrics.output_rate;
     const cost=(w.input_tokens*i.value+w.output_tokens*o.value)/1e6;
@@ -56,8 +62,8 @@ export function decide(records,spec){
  const eligible=entries.filter(x=>x.status==="eligible");
  const dominates=(a,b)=>objectives.length>0&&objectives.every(o=>o.direction==="min"?a.metrics[o.key].value<=b.metrics[o.key].value:a.metrics[o.key].value>=b.metrics[o.key].value)&&objectives.some(o=>o.direction==="min"?a.metrics[o.key].value<b.metrics[o.key].value:a.metrics[o.key].value>b.metrics[o.key].value);
  const frontier=eligible.filter(x=>!eligible.some(y=>dominates(y,x))).map(x=>x.id).sort();
- const unresolved=entries.filter(x=>x.status==="undetermined").length+coverage.filter(x=>!x.candidates).length;
- return {schema_version:"1.0.0",as_of:asOf,scope:spec.scope,criteria:spec,decision_status:!eligible.length?"no_documented_match":!objectives.length?"filtered_not_ranked":unresolved?"conditional_frontier_incomplete":"conditional_frontier",frontier:objectives.length?frontier:[],counts:{eligible:eligible.length,ineligible:entries.filter(x=>x.status==="ineligible").length,undetermined:entries.filter(x=>x.status==="undetermined").length,providers_without_current_candidates:coverage.filter(x=>!x.candidates).length},candidates:entries,coverage,qualification:"documentary comparison only; provider claims, not operational admission; account eligibility, tax, actual capacity and unspecified criteria remain unproven; frontier is conditional on evidence"};
+ const unresolved=entries.filter(x=>x.status==="undetermined").length+coverage.filter(x=>!x.candidates||x.unmapped.plans.length||x.unmapped.routes.length||x.stale_or_future).length;
+ return {schema_version:"1.0.0",as_of:asOf,scope:spec.scope,criteria:spec,decision_status:!eligible.length?"no_documented_match":!objectives.length?"filtered_not_ranked":unresolved?"conditional_frontier_incomplete":"conditional_frontier",frontier:objectives.length?frontier:[],counts:{eligible:eligible.length,ineligible:entries.filter(x=>x.status==="ineligible").length,undetermined:entries.filter(x=>x.status==="undetermined").length,providers_without_current_candidates:coverage.filter(x=>!x.candidates).length,providers_with_unmapped_or_stale:coverage.filter(x=>x.unmapped.plans.length||x.unmapped.routes.length||x.stale_or_future).length},candidates:entries,coverage,qualification:"documentary comparison only; provider claims, not operational admission; account eligibility, tax, actual capacity and unspecified criteria remain unproven; frontier is conditional on evidence"};
 }
 
 export function newProvider(id,name,website,date,category="unclassified",summary="New discovery; needs primary-source review."){

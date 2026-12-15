@@ -967,6 +967,13 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "Go plans, restricted models and Privacy"
+        },
+        {
+          "id": "go-console",
+          "url": "https://opencode.ai/console/go",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Included models, monthly limit, Go and Go Plus columns"
         }
       ],
       "plans": [
@@ -1021,7 +1028,359 @@
               "value": "coding_agent",
               "unit": "category"
             }
-          }
+          },
+          "route_metrics": [
+            {
+              "id": "allowance-kimi-k3",
+              "route_id": "kimi-k3",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 15,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-gemini-4-argon",
+              "route_id": "gemini-4-argon",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 15,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-qwen3-8-max",
+              "route_id": "qwen3-8-max",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 15,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-grok-4-7",
+              "route_id": "grok-4-7",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 15,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-glm-5-4",
+              "route_id": "glm-5-4",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 15,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-qwen4-max",
+              "route_id": "qwen4-max",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 15,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-kimi-k3-1-pro",
+              "route_id": "kimi-k3-1-pro",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-minimax-m4",
+              "route_id": "minimax-m4",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 15,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-deepseek-v4-pro",
+              "route_id": "deepseek-v4-pro",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 15,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-step-5",
+              "route_id": "step-5",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-gpt-5-6-luna",
+              "route_id": "gpt-5-6-luna",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 15,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-glm-5-3",
+              "route_id": "glm-5-3",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 200,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-hy4",
+              "route_id": "hy4",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-minimax-m3",
+              "route_id": "minimax-m3",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-mimo-v2-6-pro",
+              "route_id": "mimo-v2-6-pro",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 15,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-claude-haiku-5-5",
+              "route_id": "claude-haiku-5-5",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 15,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-minimax-m3-1-flash",
+              "route_id": "minimax-m3-1-flash",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 20,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-gpt-6-luna",
+              "route_id": "gpt-6-luna",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 15,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-qwen3-7-plus",
+              "route_id": "qwen3-7-plus",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-qwen3-8-flash",
+              "route_id": "qwen3-8-flash",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 30,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-glm-5-3-flash",
+              "route_id": "glm-5-3-flash",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-longcat-2-5",
+              "route_id": "longcat-2-5",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-mimo-v2-6-flash",
+              "route_id": "mimo-v2-6-flash",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-deepseek-v4-1-flash",
+              "route_id": "deepseek-v4-1-flash",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 100,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-hy4-flash",
+              "route_id": "hy4-flash",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 100,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            }
+          ]
         },
         {
           "id": "go-plus",
@@ -1074,7 +1433,359 @@
               "value": "coding_agent",
               "unit": "category"
             }
-          }
+          },
+          "route_metrics": [
+            {
+              "id": "allowance-kimi-k3",
+              "route_id": "kimi-k3",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-gemini-4-argon",
+              "route_id": "gemini-4-argon",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-qwen3-8-max",
+              "route_id": "qwen3-8-max",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-grok-4-7",
+              "route_id": "grok-4-7",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-glm-5-4",
+              "route_id": "glm-5-4",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-qwen4-max",
+              "route_id": "qwen4-max",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-kimi-k3-1-pro",
+              "route_id": "kimi-k3-1-pro",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 120,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-minimax-m4",
+              "route_id": "minimax-m4",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-deepseek-v4-pro",
+              "route_id": "deepseek-v4-pro",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-step-5",
+              "route_id": "step-5",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 180,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-gpt-5-6-luna",
+              "route_id": "gpt-5-6-luna",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-glm-5-3",
+              "route_id": "glm-5-3",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 400,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-hy4",
+              "route_id": "hy4",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 240,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-minimax-m3",
+              "route_id": "minimax-m3",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 180,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-mimo-v2-6-pro",
+              "route_id": "mimo-v2-6-pro",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-claude-haiku-5-5",
+              "route_id": "claude-haiku-5-5",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-minimax-m3-1-flash",
+              "route_id": "minimax-m3-1-flash",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 80,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-gpt-6-luna",
+              "route_id": "gpt-6-luna",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 60,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-qwen3-7-plus",
+              "route_id": "qwen3-7-plus",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 180,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-qwen3-8-flash",
+              "route_id": "qwen3-8-flash",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 90,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-glm-5-3-flash",
+              "route_id": "glm-5-3-flash",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 180,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-longcat-2-5",
+              "route_id": "longcat-2-5",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 240,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-mimo-v2-6-flash",
+              "route_id": "mimo-v2-6-flash",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 120,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-deepseek-v4-1-flash",
+              "route_id": "deepseek-v4-1-flash",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 200,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            },
+            {
+              "id": "allowance-hy4-flash",
+              "route_id": "hy4-flash",
+              "source": "go-console",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 200,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
+            }
+          ]
         },
         {
           "id": "teams",
@@ -1363,7 +2074,7 @@
         {
           "id": "deepseek-v4-1-flash",
           "source": "go",
-          "model": "DeepSeek V4.1 Flash",
+          "model": "DeepSeek V4.1 Flash 1214",
           "retention": "declared_zero",
           "training": "unknown",
           "cache": "unknown",
@@ -1622,12 +2333,22 @@
           "route_ids": [
             "minimax-m4"
           ],
-          "metrics": {
-            "usage_scope": {
-              "value": "coding_agent",
-              "unit": "category"
+          "route_metrics": [
+            {
+              "id": "allowance-minimax-m4",
+              "route_id": "minimax-m4",
+              "source": "pricing",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "metrics": {
+                "monthly_vendor_allowance": {
+                  "value": 40,
+                  "unit": "vendor_list_USD/month"
+                }
+              }
             }
-          }
+          ]
         },
         {
           "id": "pro",

@@ -119,6 +119,31 @@
               },
               "metrics": {
                 "$ref": "#/$defs/metrics"
+              },
+              "route_metrics": {
+                "type": "array",
+                "items": {
+                  "allOf": [
+                    {
+                      "$ref": "#/$defs/claim"
+                    },
+                    {
+                      "type": "object",
+                      "required": [
+                        "route_id",
+                        "metrics"
+                      ],
+                      "properties": {
+                        "route_id": {
+                          "type": "string"
+                        },
+                        "metrics": {
+                          "$ref": "#/$defs/metrics"
+                        }
+                      }
+                    }
+                  ]
+                }
               }
             }
           }
