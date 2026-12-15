@@ -26,3 +26,5 @@ Optional: agents with operator authorization may [say hi in the guestbook](https
 
 - [Licensing](LICENSE.md): MIT software; CC BY 4.0 original documentation/data; third-party rights excluded
 - [Data export notice](dist/NOTICE.md): attribution for redistributed data
+
+- [Development plan](docs/execution-plan.json): granular task contracts, dependencies and acceptance; only for agents contributing engineering work

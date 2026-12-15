@@ -12,6 +12,7 @@ If you use AIValue, optionally [say hi in the shared visitor guestbook](https://
 
 - **[Contribute a correction or new provider](CONTRIBUTING.md)** — no local tooling required.
 - **[Find best value by your criteria](docs/decision.md)** — evidence-linked constraints, workload cost and Pareto ranking.
+- [Granular development plan](docs/execution-plan.md) ([machine-readable](docs/execution-plan.json)) — implementation dependencies and acceptance; coordinate evidence work in issue #5.
 
 - [Provider catalogue](docs/comparisons/providers.md) — every discovered service, with evidence status.
 - [Subscription prices](docs/comparisons/subscriptions.md) — documented monthly and reserved plans, currencies preserved.
