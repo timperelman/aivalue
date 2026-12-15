@@ -9,10 +9,212 @@
     "status": "unverified_lead",
     "summary": "ZDR controls lead."
   },
-  "sources": [],
-  "plans": [],
-  "routes": [],
+  "sources": [
+    {
+      "id": "terms",
+      "url": "https://www.together.ai/terms-of-service",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "User content ZDR controls; competitive analysis and benchmarking restrictions"
+    },
+    {
+      "id": "pricing",
+      "url": "https://www.together.ai/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Token rates for standard serverless models"
+    }
+  ],
+  "plans": [
+    {
+      "id": "minimax-m3-1-flash-payg",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Standard serverless token rates, not geo-pinned tier; account terms and eligibility unresolved.",
+      "route_ids": [
+        "minimax-m3-1-flash"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.015,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.6,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "glm-5-3-flash-payg",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Standard serverless token rates, not geo-pinned tier; account terms and eligibility unresolved.",
+      "route_ids": [
+        "glm-5-3-flash"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.03,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.5,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017-payg",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Standard serverless token rates, not geo-pinned tier; account terms and eligibility unresolved.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1017"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.3,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.006,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.2,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "kimi-k3-1-pro-payg",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Standard serverless token rates, not geo-pinned tier; account terms and eligibility unresolved.",
+      "route_ids": [
+        "kimi-k3-1-pro"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 2,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.2,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 10,
+          "unit": "USD/Mtoken"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "minimax-m3-1-flash",
+      "source": "terms",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "MiniMax M3.1 Flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Standard serverless rates; provider describes prospective ZDR/no training if both account controls are disabled. Account setting, cache scope and precise endpoint agreement unverified; do not assume activated.",
+      "effective_until": null
+    },
+    {
+      "id": "glm-5-3-flash",
+      "source": "terms",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "GLM 5.3 Flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Standard serverless rates; provider describes prospective ZDR/no training if both account controls are disabled. Account setting, cache scope and precise endpoint agreement unverified; do not assume activated.",
+      "effective_until": null
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017",
+      "source": "terms",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Standard serverless rates; provider describes prospective ZDR/no training if both account controls are disabled. Account setting, cache scope and precise endpoint agreement unverified; do not assume activated.",
+      "effective_until": null
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "source": "terms",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "Kimi K3.1 Pro",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Standard serverless rates; provider describes prospective ZDR/no training if both account controls are disabled. Account setting, cache scope and precise endpoint agreement unverified; do not assume activated.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved"
+  "observations": [
+    {
+      "id": "benchmark-rights",
+      "source": "terms",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Terms restrict competitive analysis or benchmarking absent applicable permission. Do not use this registry as permission to execute competitive benchmarks. ZDR is opt-in through account privacy settings and applies prospectively."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

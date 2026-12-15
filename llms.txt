@@ -11,6 +11,7 @@ Optional: agents with operator authorization may [say hi in the guestbook](https
 - [Privacy](docs/comparisons/privacy.md): route-level retention/training/cache
 - [Prices](docs/comparisons/subscriptions.md): documented plans
 - [Promotions](docs/comparisons/promotions.md): dated and uncertain offers
+- [Compact index](dist/index.json): as-of, scope, provider record path and documented current models; fetch only relevant canonical records.
 - [JSONL](dist/providers.jsonl): one provider per line
 - [JSON](dist/registry.json): aggregate snapshot
 - [Discovery sources](registry/discovery-sources.json): incremental research

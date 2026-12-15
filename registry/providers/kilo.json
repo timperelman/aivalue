@@ -3,16 +3,56 @@
   "id": "kilo",
   "name": "Kilo",
   "website": "https://kilo.ai/",
-  "category": "harness",
+  "category": "gateway",
   "discovery": {
     "date": "2026-12-15",
     "status": "unverified_lead",
     "summary": "Provider-independent coding harness."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "gateway",
+      "url": "https://kilo.ai/docs/gateway/models-and-providers",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Model IDs; NVIDIA free trial use note; public model catalogue"
+    },
+    {
+      "id": "billing",
+      "url": "https://kilo.ai/docs/gateway/usage-and-billing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Free and BYOK; balance management; limits; token counting"
+    }
+  ],
   "plans": [],
-  "routes": [],
+  "routes": [
+    {
+      "id": "nvidia-free-unspecified",
+      "source": "gateway",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "NVIDIA free trial models (exact ID unresolved)",
+      "retention": "retained",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "restricted",
+      "attestation": "unknown",
+      "details": "NVIDIA free endpoints trial only; provider documentation warns against personal/confidential inputs and describes session logging for security/product improvement.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": [],
-  "decision_scope": "non_inference_catalogue"
+  "observations": [
+    {
+      "id": "metering",
+      "source": "billing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Managed usage at upstream rate without markup; no current processing fee on Kilo credit purchases. BYOK costs billed by provider, not free inference. Free-model per-IP cap 200 requests/hour; exact available models and trial rights need checking."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

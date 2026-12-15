@@ -9,10 +9,27 @@
     "status": "unverified_lead",
     "summary": "Confidential infrastructure lead."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "dec15-product-review",
+      "url": "https://phala.com/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Confidential AI product"
+    }
+  ],
   "plans": [],
   "routes": [],
   "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved"
+  "observations": [
+    {
+      "id": "dec15-product-review",
+      "source": "dec15-product-review",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Confidential AI and hardware-backed execution products advertised. No client attestation, exact price or retention verification performed."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

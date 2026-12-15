@@ -9,10 +9,266 @@
     "status": "unverified_lead",
     "summary": "Synchronous ZDR lead."
   },
-  "sources": [],
-  "plans": [],
-  "routes": [],
+  "sources": [
+    {
+      "id": "zdr-policy",
+      "url": "https://www.baseten.co/zdr-policy/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Meaning of ZDR; default products; transient behavior and async inference"
+    },
+    {
+      "id": "model-apis",
+      "url": "https://www.baseten.co/products/model-apis/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Default ZDR and no training on model API content"
+    },
+    {
+      "id": "pricing",
+      "url": "https://www.baseten.co/pricing/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Model APIs per-million-token pricing"
+    },
+    {
+      "id": "audit-announcement",
+      "url": "https://www.baseten.co/blog/audited-zero-data-retention-for-inference/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "December 9 audit; synchronous product scope"
+    }
+  ],
+  "plans": [
+    {
+      "id": "glm-5-3-flash-payg",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published synchronous model API rate; taxes/actual account terms not verified.",
+      "route_ids": [
+        "glm-5-3-flash"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.03,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.5,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "glm-5-3-payg",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published synchronous model API rate; taxes/actual account terms not verified.",
+      "route_ids": [
+        "glm-5-3"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 1.4,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.14,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 4.4,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-payg",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published synchronous model API rate; taxes/actual account terms not verified.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1214"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.3,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.007,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.2,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "kimi-k3-1-pro-payg",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published synchronous model API rate; taxes/actual account terms not verified.",
+      "route_ids": [
+        "kimi-k3-1-pro"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 2,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.2,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 10,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "gpt-oss-120b-payg",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published synchronous model API rate; taxes/actual account terms not verified.",
+      "route_ids": [
+        "gpt-oss-120b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.1,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.5,
+          "unit": "USD/Mtoken"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "glm-5-3-flash",
+      "source": "model-apis",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "GLM 5.3 Flash",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Synchronous Baseten Model APIs, default ZDR; customer changes, async and transient system behavior excluded. Cache implementation and actual account settings unresolved.",
+      "effective_until": null
+    },
+    {
+      "id": "glm-5-3",
+      "source": "model-apis",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "GLM 5.3",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Synchronous Baseten Model APIs, default ZDR; customer changes, async and transient system behavior excluded. Cache implementation and actual account settings unresolved.",
+      "effective_until": null
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214",
+      "source": "model-apis",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "DeepSeek V4.1 Flash 1214",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Synchronous Baseten Model APIs, default ZDR; customer changes, async and transient system behavior excluded. Cache implementation and actual account settings unresolved.",
+      "effective_until": null
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "source": "model-apis",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "Kimi K3.1 Pro",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Synchronous Baseten Model APIs, default ZDR; customer changes, async and transient system behavior excluded. Cache implementation and actual account settings unresolved.",
+      "effective_until": null
+    },
+    {
+      "id": "gpt-oss-120b",
+      "source": "model-apis",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "GPT-OSS 120B",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Synchronous Baseten Model APIs, default ZDR; customer changes, async and transient system behavior excluded. Cache implementation and actual account settings unresolved.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved"
+  "observations": [
+    {
+      "id": "audit-scope",
+      "source": "audit-announcement",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Provider reports independent audit of Model APIs on December 9, 2026; underlying report and client execution not verified here. Async and customer-selected retention are distinct."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

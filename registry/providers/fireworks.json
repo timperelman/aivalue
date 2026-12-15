@@ -9,10 +9,81 @@
     "status": "unverified_lead",
     "summary": "ZDR supported endpoint lead."
   },
-  "sources": [],
-  "plans": [],
-  "routes": [],
+  "sources": [
+    {
+      "id": "privacy",
+      "url": "https://fireworks.ai/privacy-policy",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Key privacy commitments; no training by default"
+    },
+    {
+      "id": "zdr-detail",
+      "url": "https://fireworks.ai/blog/what-zero-data-retention-means-at-fireworks",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "December 11, 2026; API cache and product exceptions"
+    },
+    {
+      "id": "model",
+      "url": "https://fireworks.ai/models/fireworks/minimax-m3p1-flash",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Model path and serverless API"
+    },
+    {
+      "id": "rate",
+      "url": "https://fireworks.ai/models?modelTypes=Serverless&serverless=true",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Serverless MiniMax M3.1 Flash listing"
+    }
+  ],
+  "plans": [
+    {
+      "id": "minimax-m3-1-flash-payg",
+      "source": "rate",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Serverless model; cache rate not established from listing.",
+      "route_ids": [
+        "minimax-m3-1-flash"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.6,
+          "unit": "USD/Mtoken"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "minimax-m3-1-flash",
+      "source": "zdr-detail",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "MiniMax M3.1 Flash",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Default serverless inference ZDR with account-only hashed prefix/KV cache up to 24h; cache persistence unspecified. Opt-in stored conversations and third-party routes excluded. No shared-model training by default.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
   "observations": [],
-  "decision_scope": "unresolved"
+  "decision_scope": "inference_candidate"
 }

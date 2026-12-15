@@ -14,5 +14,14 @@
   "routes": [],
   "offers": [],
   "observations": [],
-  "decision_scope": "unresolved"
+  "decision_scope": "unresolved",
+  "research_attempts": [
+    {
+      "url": "https://z.ai/",
+      "attempted_at": "2026-12-15",
+      "status": "unavailable_or_insufficient",
+      "residual": "Redirect to chat iframe; no usable API pricing or policy in retrieval.",
+      "revisit": "Official product, policy or rate documentation becomes accessible"
+    }
+  ]
 }

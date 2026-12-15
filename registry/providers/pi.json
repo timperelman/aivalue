@@ -2,17 +2,34 @@
   "schema_version": "1.0.0",
   "id": "pi",
   "name": "Pi",
-  "website": null,
+  "website": "https://pi.dev/",
   "category": "harness",
   "discovery": {
     "date": "2026-12-15",
     "status": "unverified_lead",
     "summary": "Provider-independent harness lead; official locator unresolved."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "quickstart",
+      "url": "https://docs.pi.dev/latest/quickstart",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Pi coding-agent installation and quickstart"
+    }
+  ],
   "plans": [],
   "routes": [],
   "offers": [],
-  "observations": [],
+  "observations": [
+    {
+      "id": "identity",
+      "source": "quickstart",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Coding-agent software, not evidence of a paid managed inference endpoint. Retained outside inference plan/route comparisons."
+    }
+  ],
   "decision_scope": "non_inference_catalogue"
 }

@@ -58,30 +58,110 @@
         "status": "unverified_lead",
         "summary": "Reported 1B launch tokens for first 10,000; specialized model."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://www.articul8.ai/bivia",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Bivia product and pricing"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Specialized decision model; provider advertises $0.042/M input and no generated-token charge, plus launch credit. Do not compare this specialized output directly with general LLM generation. Exact eligibility and retention unresolved."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
       "id": "asari",
       "name": "Asari AI",
-      "website": null,
+      "website": "https://asari.ai/",
       "category": "hosted",
       "discovery": {
         "date": "2026-12-15",
         "status": "unverified_lead",
         "summary": "Prior free credit reportedly exhausted; official identity URL unresolved."
       },
-      "sources": [],
-      "plans": [],
-      "routes": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://asari.ai/pricing",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Ultrafast serverless rate table and FAQ"
+        }
+      ],
+      "plans": [
+        {
+          "id": "ultrafast-payg",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Shared serverless; excludes unspecified charges and account terms.",
+          "route_ids": [
+            "deepseek-v4-1-flash-ultrafast"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.35,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.007,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 1.4,
+              "unit": "USD/Mtoken"
+            }
+          }
+        }
+      ],
+      "routes": [
+        {
+          "id": "deepseek-v4-1-flash-ultrafast",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "DeepSeek V4.1 Flash Ultrafast",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Serverless endpoint, provider-specific optimized stack; exact model revision and privacy unverified.",
+          "effective_until": null
+        }
+      ],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "DeepSeek V4.1 Flash Ultrafast serverless rates published: USD 0.35 input, 0.007 cached input and 1.40 output per million tokens. Rate limits, cache retention and privacy unresolved; performance claim not independently tested."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -94,12 +174,268 @@
         "status": "unverified_lead",
         "summary": "Synchronous ZDR lead."
       },
-      "sources": [],
-      "plans": [],
-      "routes": [],
+      "sources": [
+        {
+          "id": "zdr-policy",
+          "url": "https://www.baseten.co/zdr-policy/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Meaning of ZDR; default products; transient behavior and async inference"
+        },
+        {
+          "id": "model-apis",
+          "url": "https://www.baseten.co/products/model-apis/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Default ZDR and no training on model API content"
+        },
+        {
+          "id": "pricing",
+          "url": "https://www.baseten.co/pricing/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Model APIs per-million-token pricing"
+        },
+        {
+          "id": "audit-announcement",
+          "url": "https://www.baseten.co/blog/audited-zero-data-retention-for-inference/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "December 9 audit; synchronous product scope"
+        }
+      ],
+      "plans": [
+        {
+          "id": "glm-5-3-flash-payg",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Published synchronous model API rate; taxes/actual account terms not verified.",
+          "route_ids": [
+            "glm-5-3-flash"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.15,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.03,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.5,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "glm-5-3-payg",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Published synchronous model API rate; taxes/actual account terms not verified.",
+          "route_ids": [
+            "glm-5-3"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 1.4,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.14,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 4.4,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "deepseek-v4-1-flash-1214-payg",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Published synchronous model API rate; taxes/actual account terms not verified.",
+          "route_ids": [
+            "deepseek-v4-1-flash-1214"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.3,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.007,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 1.2,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "kimi-k3-1-pro-payg",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Published synchronous model API rate; taxes/actual account terms not verified.",
+          "route_ids": [
+            "kimi-k3-1-pro"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 2,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.2,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 10,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "gpt-oss-120b-payg",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Published synchronous model API rate; taxes/actual account terms not verified.",
+          "route_ids": [
+            "gpt-oss-120b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.1,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.5,
+              "unit": "USD/Mtoken"
+            }
+          }
+        }
+      ],
+      "routes": [
+        {
+          "id": "glm-5-3-flash",
+          "source": "model-apis",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "GLM 5.3 Flash",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Synchronous Baseten Model APIs, default ZDR; customer changes, async and transient system behavior excluded. Cache implementation and actual account settings unresolved.",
+          "effective_until": null
+        },
+        {
+          "id": "glm-5-3",
+          "source": "model-apis",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "GLM 5.3",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Synchronous Baseten Model APIs, default ZDR; customer changes, async and transient system behavior excluded. Cache implementation and actual account settings unresolved.",
+          "effective_until": null
+        },
+        {
+          "id": "deepseek-v4-1-flash-1214",
+          "source": "model-apis",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "DeepSeek V4.1 Flash 1214",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Synchronous Baseten Model APIs, default ZDR; customer changes, async and transient system behavior excluded. Cache implementation and actual account settings unresolved.",
+          "effective_until": null
+        },
+        {
+          "id": "kimi-k3-1-pro",
+          "source": "model-apis",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "Kimi K3.1 Pro",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Synchronous Baseten Model APIs, default ZDR; customer changes, async and transient system behavior excluded. Cache implementation and actual account settings unresolved.",
+          "effective_until": null
+        },
+        {
+          "id": "gpt-oss-120b",
+          "source": "model-apis",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "GPT-OSS 120B",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Synchronous Baseten Model APIs, default ZDR; customer changes, async and transient system behavior excluded. Cache implementation and actual account settings unresolved.",
+          "effective_until": null
+        }
+      ],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "audit-scope",
+          "source": "audit-announcement",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Provider reports independent audit of Model APIs on December 9, 2026; underlying report and client execution not verified here. Async and customer-selected retention are distinct."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -112,12 +448,29 @@
         "status": "unverified_lead",
         "summary": "Reported $10 entry and Christmas savings plan."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://ai.byteplus.com/en",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "ModelArk product and plan navigation"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Managed model platform and coding/monthly savings plans are advertised. Exact route, fee, usage rights and retention need verification."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -419,18 +772,73 @@
       "id": "cline",
       "name": "Cline",
       "website": "https://cline.bot/",
-      "category": "harness",
+      "category": "gateway",
       "discovery": {
         "date": "2026-12-15",
         "status": "unverified_lead",
         "summary": "Provider-independent coding harness."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "pricing",
+          "url": "https://cline.bot/pricing",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Open-source client and managed usage billing"
+        },
+        {
+          "id": "privacy",
+          "url": "https://cline.bot/privacy",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "User Content; AI Model Providers"
+        },
+        {
+          "id": "tos",
+          "url": "https://cline.bot/tos",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "User Content and third-party model terms"
+        }
+      ],
       "plans": [],
-      "routes": [],
+      "routes": [
+        {
+          "id": "managed-unspecified",
+          "source": "privacy",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "Managed Cline inference (model unspecified)",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Cline-managed credentials; upstream retention/training and exact model route unresolved.",
+          "effective_until": null
+        }
+      ],
       "offers": [],
-      "observations": [],
-      "decision_scope": "non_inference_catalogue"
+      "observations": [
+        {
+          "id": "managed-versus-byok",
+          "source": "privacy",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Cline receives requests and outputs for managed credits; direct BYOK does not go through that collection path. Upstream model terms can permit training unless opted out. Do not infer managed end-to-end ZDR from the client architecture."
+        },
+        {
+          "id": "usage-billing",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Free individual client; managed inference paid by usage, or BYOK. Model-specific rates and ClinePass conditions not established in this record."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -443,12 +851,40 @@
         "status": "unverified_lead",
         "summary": "Christmas token boost reported; privacy unresolved."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://www.cometapi.com/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Christmas campaign banner"
+        }
+      ],
       "plans": [],
       "routes": [],
-      "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "offers": [
+        {
+          "id": "christmas-2026",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-18",
+          "effective_from": "2026-12-18",
+          "effective_until": null,
+          "summary": "Advertised December 18–31 campaign; exact eligibility and end boundary unresolved. Recheck launch terms before ranking."
+        }
+      ],
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Campaign advertised for December 18–31, 2026. Account/model eligibility and precise end boundary unresolved. Not an active promotion on December 15."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -544,12 +980,29 @@
         "status": "unverified_lead",
         "summary": "Intel TDX/NVIDIA confidential GPU lead."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://confidential.ai/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Inference and dedicated capacity product"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Provider advertises confidential GPU and dedicated/serverless inference; B300 $7.50/GPU-hour and four-GPU dedicated example $30/hour. These are not token prices. Attestation and retention remain unverified."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -1098,12 +1551,29 @@
         "status": "unverified_lead",
         "summary": "Attested encrypted inference lead."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://enclave42.com/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Classic and confidential product modes"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Provider advertises client-encrypted confidential mode with Intel TDX/NVIDIA and wallet billing. Exact model, endpoint, price and privacy scope need verification."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -1116,12 +1586,83 @@
         "status": "unverified_lead",
         "summary": "ZDR supported endpoint lead."
       },
-      "sources": [],
-      "plans": [],
-      "routes": [],
+      "sources": [
+        {
+          "id": "privacy",
+          "url": "https://fireworks.ai/privacy-policy",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Key privacy commitments; no training by default"
+        },
+        {
+          "id": "zdr-detail",
+          "url": "https://fireworks.ai/blog/what-zero-data-retention-means-at-fireworks",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "December 11, 2026; API cache and product exceptions"
+        },
+        {
+          "id": "model",
+          "url": "https://fireworks.ai/models/fireworks/minimax-m3p1-flash",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Model path and serverless API"
+        },
+        {
+          "id": "rate",
+          "url": "https://fireworks.ai/models?modelTypes=Serverless&serverless=true",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Serverless MiniMax M3.1 Flash listing"
+        }
+      ],
+      "plans": [
+        {
+          "id": "minimax-m3-1-flash-payg",
+          "source": "rate",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Serverless model; cache rate not established from listing.",
+          "route_ids": [
+            "minimax-m3-1-flash"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.15,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.6,
+              "unit": "USD/Mtoken"
+            }
+          }
+        }
+      ],
+      "routes": [
+        {
+          "id": "minimax-m3-1-flash",
+          "source": "zdr-detail",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "MiniMax M3.1 Flash",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Default serverless inference ZDR with account-only hashed prefix/KV cache up to 24h; cache persistence unspecified. Opt-in stored conversations and third-party routes excluded. No shared-model training by default.",
+          "effective_until": null
+        }
+      ],
       "offers": [],
       "observations": [],
-      "decision_scope": "unresolved"
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -1134,12 +1675,29 @@
         "status": "unverified_lead",
         "summary": "Reported academic free inference; verify eligibility and data use."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://freeinference.org/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Free research API and usage description"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Research, education and open-source inference advertised without payment card. Quotas, applicable terms, privacy and commercial eligibility remain unresolved."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -1152,12 +1710,29 @@
         "status": "unverified_lead",
         "summary": "Germany; verify actual inference product."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://www.hetzner.com/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Inference API product announcement"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Open-weight inference API hosted in Europe and zero-retention marketing claim; endpoint-specific policy, rates and training terms not established."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -1421,12 +1996,29 @@
         "status": "unverified_lead",
         "summary": "Reported 1M welcome credits, Swiss processing."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://www.infomaniak.com/en/hosting/ai-services",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "AI services and hosting description"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "European-hosted OpenAI-compatible AI services, provider says queries are not stored. Exact route scope, caching and training terms need verification."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -1439,30 +2031,87 @@
         "status": "unverified_lead",
         "summary": "Germany; AI Model Hub ZDR lead."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://cloud.ionos.com/managed/ai-model-hub",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "AI Model Hub product and pricing model"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Managed inference API with token-based metering; model-specific rates, region and privacy remain unresolved."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
       "id": "kilo",
       "name": "Kilo",
       "website": "https://kilo.ai/",
-      "category": "harness",
+      "category": "gateway",
       "discovery": {
         "date": "2026-12-15",
         "status": "unverified_lead",
         "summary": "Provider-independent coding harness."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "gateway",
+          "url": "https://kilo.ai/docs/gateway/models-and-providers",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Model IDs; NVIDIA free trial use note; public model catalogue"
+        },
+        {
+          "id": "billing",
+          "url": "https://kilo.ai/docs/gateway/usage-and-billing",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Free and BYOK; balance management; limits; token counting"
+        }
+      ],
       "plans": [],
-      "routes": [],
+      "routes": [
+        {
+          "id": "nvidia-free-unspecified",
+          "source": "gateway",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "NVIDIA free trial models (exact ID unresolved)",
+          "retention": "retained",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "restricted",
+          "attestation": "unknown",
+          "details": "NVIDIA free endpoints trial only; provider documentation warns against personal/confidential inputs and describes session logging for security/product improvement.",
+          "effective_until": null
+        }
+      ],
       "offers": [],
-      "observations": [],
-      "decision_scope": "non_inference_catalogue"
+      "observations": [
+        {
+          "id": "metering",
+          "source": "billing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Managed usage at upstream rate without markup; no current processing fee on Kilo credit purchases. BYOK costs billed by provider, not free inference. Free-model per-IP cap 200 requests/hour; exact available models and trial rights need checking."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -1480,7 +2129,16 @@
       "routes": [],
       "offers": [],
       "observations": [],
-      "decision_scope": "unresolved"
+      "decision_scope": "unresolved",
+      "research_attempts": [
+        {
+          "url": "https://www.kimi.com/",
+          "attempted_at": "2026-12-15",
+          "status": "unavailable_or_insufficient",
+          "residual": "No readable product text; exact model platform and subscription terms unresolved.",
+          "revisit": "Official product, policy or rate documentation becomes accessible"
+        }
+      ]
     },
     {
       "schema_version": "1.0.0",
@@ -1559,12 +2217,29 @@
         "status": "unverified_lead",
         "summary": "Private inference lead."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://maple.ai/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Private AI products and proxy"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Private chat and API/proxy products described. Chat privacy claims not automatically transferable to API routes; exact terms and prices unresolved."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -1577,11 +2252,28 @@
         "status": "unverified_lead",
         "summary": "Reported hackathon API credits; not inference provider."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "event-terms",
+          "url": "https://www.merryshipmas.com/terms",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Event scope and dates"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
+      "observations": [
+        {
+          "id": "identity",
+          "source": "event-terms",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "AI hackathon on December 12–19, 2026; event/program rather than general-purpose inference product. Partner benefits require event/challenge eligibility."
+        }
+      ],
       "decision_scope": "non_inference_catalogue"
     },
     {
@@ -1600,7 +2292,16 @@
       "routes": [],
       "offers": [],
       "observations": [],
-      "decision_scope": "unresolved"
+      "decision_scope": "unresolved",
+      "research_attempts": [
+        {
+          "url": "https://mimo.mi.com/platform/token-plan",
+          "attempted_at": "2026-12-15",
+          "status": "unavailable_or_insufficient",
+          "residual": "No readable plan table; pricing and agent rights unresolved.",
+          "revisit": "Official product, policy or rate documentation becomes accessible"
+        }
+      ]
     },
     {
       "schema_version": "1.0.0",
@@ -1613,12 +2314,29 @@
         "status": "unverified_lead",
         "summary": "Reported $22."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://www.minimax.io/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Model and product catalogue"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "M4, M3.1 Flash and M3 model families and API/plan products advertised. Exact plan mapping and limits unresolved."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -1751,12 +2469,52 @@
         "status": "unverified_lead",
         "summary": "EU/US, configurable ZDR reported."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "service",
+          "url": "https://nebius.com/services/token-factory/inference-service",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Security FAQ and zero-retention mode; shared inference service"
+        },
+        {
+          "id": "model",
+          "url": "https://nebius.com/models/zai-org/GLM-5.3-Flash",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "GLM-5.3-Flash model offering"
+        }
+      ],
       "plans": [],
-      "routes": [],
+      "routes": [
+        {
+          "id": "glm-5-3-flash",
+          "source": "model",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "GLM 5.3 Flash",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Shared Token Factory model; exact current price and enabled zero-retention configuration unresolved.",
+          "effective_until": null
+        }
+      ],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "privacy-scope",
+          "source": "service",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Provider advertises zero-retention mode with no training and facilities in EU/US; actual mode, cache, routing, model-specific location and account terms unresolved."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -1769,12 +2527,29 @@
         "status": "unverified_lead",
         "summary": "Energy-priced inference, $20 subscription reported; cache and no-training need verification."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://neuralwatt.com/pricing",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Energy-based pricing"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "PAYG $10/kWh; model-level historical token averages are not contractual token prices. Actual energy metering and plan conditions need verification."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -1787,12 +2562,29 @@
         "status": "unverified_lead",
         "summary": "Reported EUR20/month and enforceable ZDR."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://www.nodion.com/en/ai-coding/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "AI coding product"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "EU inference gateway and coding plans offered; tool billing and exact endpoint terms require verification."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -1805,12 +2597,52 @@
         "status": "unverified_lead",
         "summary": "Route qualification needed."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "terms",
+          "url": "https://novita.ai/legal/terms-of-service",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Sections 6.4 and 10.2: hosted models only, exceptions and third-party API boundary"
+        },
+        {
+          "id": "model-announcement",
+          "url": "https://blogs.novita.ai/minimax-m3-1-flash-on-novita-ai/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Serverless model launch announcement"
+        }
+      ],
       "plans": [],
-      "routes": [],
+      "routes": [
+        {
+          "id": "minimax-m3-1-flash",
+          "source": "model-announcement",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "MiniMax M3.1 Flash",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Serverless listing established. Novita-hosted versus third-party classification and exact rate need verification; provider terms do not extend own ZDR promise to third-party APIs.",
+          "effective_until": null
+        }
+      ],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "privacy-scope",
+          "source": "terms",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Hosted-model content not used for training by default; retention exceptions include legal requirements, service delivery and technical support. Third-party APIs subject to different terms. Exact endpoint classification unresolved."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -3812,12 +4644,29 @@
         "status": "unverified_lead",
         "summary": "France; AI Endpoints ZDR lead."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "AI Endpoints product and privacy"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Serverless inference product advertises zero content retention apart from billing data. Route-specific policy, cache, training and rates need checking."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -3895,12 +4744,29 @@
         "status": "unverified_lead",
         "summary": "Reported temporary free inference until Dec 16."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://packet.ai/token-factory-free",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Token Factory free campaign"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Free campaign advertised until December 16; exact cutoff, account eligibility and endpoint policy unresolved."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -3913,12 +4779,82 @@
         "status": "unverified_lead",
         "summary": "Route qualification needed."
       },
-      "sources": [],
-      "plans": [],
-      "routes": [],
+      "sources": [
+        {
+          "id": "model",
+          "url": "https://www.parasail.io/models/minimax-m31-flash",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Dec 15 UTC token rate table and exact endpoint"
+        },
+        {
+          "id": "elastic",
+          "url": "https://www.parasail.io/blog/what-are-elastic-endpoints",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Elastic versus serverless price multiplier"
+        }
+      ],
+      "plans": [
+        {
+          "id": "minimax-m3-1-flash-serverless",
+          "source": "model",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Serverless base price as of Dec 15 UTC; excludes other tiers and taxes.",
+          "route_ids": [
+            "minimax-m3-1-flash"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.15,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.015,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.6,
+              "unit": "USD/Mtoken"
+            }
+          }
+        }
+      ],
+      "routes": [
+        {
+          "id": "minimax-m3-1-flash",
+          "source": "model",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "MiniMax M3.1 Flash",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Endpoint parasail-minimax-m31-flash, model-specific serverless listing; retention, training, fallback and residency unresolved.",
+          "effective_until": null
+        }
+      ],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "elastic-premium",
+          "source": "elastic",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Elastic Endpoints priced 25% above corresponding serverless input/output/cache rates; dedicated terms separate."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -3931,12 +4867,29 @@
         "status": "unverified_lead",
         "summary": "Confidential infrastructure lead."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://phala.com/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Confidential AI product"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Confidential AI and hardware-backed execution products advertised. No client attestation, exact price or retention verification performed."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -3981,18 +4934,35 @@
       "schema_version": "1.0.0",
       "id": "pi",
       "name": "Pi",
-      "website": null,
+      "website": "https://pi.dev/",
       "category": "harness",
       "discovery": {
         "date": "2026-12-15",
         "status": "unverified_lead",
         "summary": "Provider-independent harness lead; official locator unresolved."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "quickstart",
+          "url": "https://docs.pi.dev/latest/quickstart",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Pi coding-agent installation and quickstart"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
+      "observations": [
+        {
+          "id": "identity",
+          "source": "quickstart",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Coding-agent software, not evidence of a paid managed inference endpoint. Retained outside inference plan/route comparisons."
+        }
+      ],
       "decision_scope": "non_inference_catalogue"
     },
     {
@@ -4006,12 +4976,29 @@
         "status": "unverified_lead",
         "summary": "Attested aggregation lead."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://ppq.ai/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "PAYG inference API"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Pay-per-use inference and no subscription advertised. Browser model benefits not automatically API credits; route policy and prices need verification."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -4059,12 +5046,74 @@
         "status": "unverified_lead",
         "summary": "Standard/ZDR/enclave tier lead."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "privacy",
+          "url": "https://docs.privateinference.gg/privacy",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Standard, ZDR, private levels and auto routing"
+        },
+        {
+          "id": "models",
+          "url": "https://docs.privateinference.gg/models",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Dec 8 model and supplier inventory"
+        },
+        {
+          "id": "limits",
+          "url": "https://docs.privateinference.gg/privacy/limits",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Enclave software trust assumptions"
+        }
+      ],
       "plans": [],
-      "routes": [],
+      "routes": [
+        {
+          "id": "claude-sonnet-5-5-zdr",
+          "source": "models",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "Claude Sonnet 5.5",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Dec 8 catalogue names CheaperInference as ZDR supplier; current price, precise supplier policy, training and cache not established. Auto route must remain disabled.",
+          "effective_until": null
+        },
+        {
+          "id": "deepseek-v4-pro-zdr",
+          "source": "models",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "DeepSeek V4 Pro",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Dec 8 catalogue names CheaperInference as ZDR supplier; current price, precise supplier policy, training and cache not established.",
+          "effective_until": null
+        }
+      ],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "routing",
+          "source": "privacy",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Standard routes may retain per supplier terms. ZDR restricts supplier endpoints and disables web search; automatic model selection sends prompt excerpts to OpenRouter outside ZDR. Private execution is browser-encrypted to verified enclave key; metadata remains exposed. No live attestation verified."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -4244,12 +5293,29 @@
         "status": "unverified_lead",
         "summary": "Reported $8; Qwen family."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://www.alibabacloud.com/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Model Studio product navigation"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Model Studio and Qwen product offerings identifiable; exact QwenCloud subscription, region and privacy scope unresolved."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -4262,12 +5328,29 @@
         "status": "unverified_lead",
         "summary": "Confidential aggregation lead."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://redpill.ai/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Gateway and confidential infrastructure"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Provider advertises gateway, TEE and model hosting capabilities. Exact per-route policy, attestation and fees need verification."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -4280,12 +5363,29 @@
         "status": "unverified_lead",
         "summary": "Italy, declared ZDR reported."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://regolo.ai/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "EU AI API and privacy claims"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Provider advertises EU inference, no content retention/reuse and a trial; scope, cache, terms and account eligibility need confirmation."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -4298,11 +5398,28 @@
         "status": "unverified_lead",
         "summary": "Reported $1 credit; default ZDR on open models needs review."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://www.rightnowai.co/models",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Redirect to optimization product"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Current page redirects to GPU optimization documentation, not evidence of a managed inference catalogue. Prior inference lead unresolved."
+        }
+      ],
       "decision_scope": "unresolved"
     },
     {
@@ -4832,12 +5949,29 @@
         "status": "unverified_lead",
         "summary": "France; ZDR reported on supported routes."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://www.scaleway.com/en/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Model-as-a-Service product navigation"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Serverless generative APIs hosted in Europe and dedicated deployment are separate offerings. Exact route price and privacy unresolved."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -4850,12 +5984,29 @@
         "status": "unverified_lead",
         "summary": "Reported upcoming Xing4.1 preview promotion."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://www.siliconflow.com/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "AI Cloud product overview"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Managed inference platform supports coding, agent and multimodal workloads. Exact applicable prices and policies need verification."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -4903,12 +6054,29 @@
         "status": "unverified_lead",
         "summary": "Germany, endpoint-specific."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://stackit.com/de",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "AI Model Serving product navigation"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Managed AI Model Serving listed in cloud product catalogue. Endpoint-specific terms and price unresolved."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -5033,12 +6201,29 @@
         "status": "unverified_lead",
         "summary": "Reported $9.99, 1.6B weighted credits and no temporal windows."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://platform.stepfun.ai/step-plan",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Step Plan product and FAQ"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Monthly multi-model routing subscription for coding and agents; additional studio credits advertised. Exact subscription limits, pricing and privacy not visible in retrieved text."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -5051,12 +6236,29 @@
         "status": "unverified_lead",
         "summary": "Request micropayments; reported ZDR."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://synap402.com/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "API product and promotion banner"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "OpenAI-compatible managed API with PAYG access and selected-model bonus credit banner. Promotion end time, rates and policy need verification."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -5658,12 +6860,214 @@
         "status": "unverified_lead",
         "summary": "ZDR controls lead."
       },
-      "sources": [],
-      "plans": [],
-      "routes": [],
+      "sources": [
+        {
+          "id": "terms",
+          "url": "https://www.together.ai/terms-of-service",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "User content ZDR controls; competitive analysis and benchmarking restrictions"
+        },
+        {
+          "id": "pricing",
+          "url": "https://www.together.ai/pricing",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Token rates for standard serverless models"
+        }
+      ],
+      "plans": [
+        {
+          "id": "minimax-m3-1-flash-payg",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Standard serverless token rates, not geo-pinned tier; account terms and eligibility unresolved.",
+          "route_ids": [
+            "minimax-m3-1-flash"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.15,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.015,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.6,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "glm-5-3-flash-payg",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Standard serverless token rates, not geo-pinned tier; account terms and eligibility unresolved.",
+          "route_ids": [
+            "glm-5-3-flash"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.15,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.03,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.5,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "deepseek-v4-1-flash-1017-payg",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Standard serverless token rates, not geo-pinned tier; account terms and eligibility unresolved.",
+          "route_ids": [
+            "deepseek-v4-1-flash-1017"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.3,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.006,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 1.2,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "kimi-k3-1-pro-payg",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Standard serverless token rates, not geo-pinned tier; account terms and eligibility unresolved.",
+          "route_ids": [
+            "kimi-k3-1-pro"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 2,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.2,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 10,
+              "unit": "USD/Mtoken"
+            }
+          }
+        }
+      ],
+      "routes": [
+        {
+          "id": "minimax-m3-1-flash",
+          "source": "terms",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "MiniMax M3.1 Flash",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Standard serverless rates; provider describes prospective ZDR/no training if both account controls are disabled. Account setting, cache scope and precise endpoint agreement unverified; do not assume activated.",
+          "effective_until": null
+        },
+        {
+          "id": "glm-5-3-flash",
+          "source": "terms",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "GLM 5.3 Flash",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Standard serverless rates; provider describes prospective ZDR/no training if both account controls are disabled. Account setting, cache scope and precise endpoint agreement unverified; do not assume activated.",
+          "effective_until": null
+        },
+        {
+          "id": "deepseek-v4-1-flash-1017",
+          "source": "terms",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "DeepSeek V4.1 Flash 1017",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Standard serverless rates; provider describes prospective ZDR/no training if both account controls are disabled. Account setting, cache scope and precise endpoint agreement unverified; do not assume activated.",
+          "effective_until": null
+        },
+        {
+          "id": "kimi-k3-1-pro",
+          "source": "terms",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "Kimi K3.1 Pro",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Standard serverless rates; provider describes prospective ZDR/no training if both account controls are disabled. Account setting, cache scope and precise endpoint agreement unverified; do not assume activated.",
+          "effective_until": null
+        }
+      ],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "benchmark-rights",
+          "source": "terms",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Terms restrict competitive analysis or benchmarking absent applicable permission. Do not use this registry as permission to execute competitive benchmarks. ZDR is opt-in through account privacy settings and applies prospectively."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -5676,12 +7080,29 @@
         "status": "unverified_lead",
         "summary": "Model-specific encrypted routes lead."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://venice.ai/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Private/anonymized model product"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Provider distinguishes fully private models from anonymized third-party models. Endpoint-specific policy and pricing required; do not apply privacy claim universally."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -5752,12 +7173,29 @@
         "status": "unverified_lead",
         "summary": "Finland, confidential options; GLM-5.4 discount reported."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://verda.com/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Inference preview product"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Open-weight API preview and serverless containers advertised. Exact preview eligibility, model rates and privacy need verification."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     },
     {
       "schema_version": "1.0.0",
@@ -5891,7 +7329,16 @@
       "routes": [],
       "offers": [],
       "observations": [],
-      "decision_scope": "unresolved"
+      "decision_scope": "unresolved",
+      "research_attempts": [
+        {
+          "url": "https://z.ai/",
+          "attempted_at": "2026-12-15",
+          "status": "unavailable_or_insufficient",
+          "residual": "Redirect to chat iframe; no usable API pricing or policy in retrieval.",
+          "revisit": "Official product, policy or rate documentation becomes accessible"
+        }
+      ]
     },
     {
       "schema_version": "1.0.0",
@@ -5904,12 +7351,29 @@
         "status": "unverified_lead",
         "summary": "Reported $20."
       },
-      "sources": [],
+      "sources": [
+        {
+          "id": "dec15-product-review",
+          "url": "https://zenmux.ai/pricing",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Pricing page heading"
+        }
+      ],
       "plans": [],
       "routes": [],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved"
+      "observations": [
+        {
+          "id": "dec15-product-review",
+          "source": "dec15-product-review",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "PAYG, subscriptions and promotions advertised; specific tables not available in retrieved text."
+        }
+      ],
+      "decision_scope": "inference_candidate"
     }
   ]
 }

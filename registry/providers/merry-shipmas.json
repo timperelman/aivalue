@@ -9,10 +9,27 @@
     "status": "unverified_lead",
     "summary": "Reported hackathon API credits; not inference provider."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "event-terms",
+      "url": "https://www.merryshipmas.com/terms",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Event scope and dates"
+    }
+  ],
   "plans": [],
   "routes": [],
   "offers": [],
-  "observations": [],
+  "observations": [
+    {
+      "id": "identity",
+      "source": "event-terms",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "AI hackathon on December 12–19, 2026; event/program rather than general-purpose inference product. Partner benefits require event/challenge eligibility."
+    }
+  ],
   "decision_scope": "non_inference_catalogue"
 }

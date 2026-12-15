@@ -9,10 +9,27 @@
     "status": "unverified_lead",
     "summary": "Request micropayments; reported ZDR."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "dec15-product-review",
+      "url": "https://synap402.com/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "API product and promotion banner"
+    }
+  ],
   "plans": [],
   "routes": [],
   "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved"
+  "observations": [
+    {
+      "id": "dec15-product-review",
+      "source": "dec15-product-review",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "OpenAI-compatible managed API with PAYG access and selected-model bonus credit banner. Promotion end time, rates and policy need verification."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

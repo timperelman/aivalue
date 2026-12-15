@@ -5,3 +5,15 @@ Sources rechecked: Synthetic pricing/model billing, NanoGPT pricing/privacy, Ope
 ## Second evidence tranche
 
 Additional official pages retrieved for Synthetic, dl.new, Inference.net, Sail, Tinfoil, Privatemode, Standard Compute, Ozore, DevPass, Silk Compute, Command Code, Phoenix Grove, AIReiter, OpenRouter, Vercel, DeepInfra, Chutes, NEAR and Prem. See canonical records; exact unknowns remain. Charm Hyper full documentation inaccessible. dl.new pricing and terms disagree on promotion end/free recurrence; no confirmed active offer. OpenDesign gateway declaration alone no longer establishes upstream ZDR. No inference requests, purchase, account checks or attestation verification performed.
+
+## Third evidence tranche
+
+Reviewed official materials for Cline, Kilo, Pi, Merry Shipmas, Baseten, Fireworks, Together, Novita, Nebius, Parasail and Private Inference. Cline and Kilo now explicitly in the inference decision universe; Pi and the event remain excluded from inference-plan comparisons. Together terms restrict competitive benchmarking; no such execution was performed. Baseten audit announcement is a provider report, not AIValue independent assurance. Fireworks cache exception and Private Inference auto-routing exception preserved. No live inference or account settings were inspected.
+
+## Fourth evidence tranche
+
+All remaining catalogue leads were checked through official product/pricing pages or documented inaccessible/insufficient retrieval. The resulting evidence is intentionally product-level for most entries, not a complete route qualification. Asari's previously unresolved identity and exact serverless rates are recorded; CometAPI's future campaign cannot qualify before launch. No free credit claimed or inference called. Remaining source and exact endpoint gaps stay open.
+
+## Integrated connector execution and residuals
+
+Pinned source: [061eab15407eabae22286829c66427cd3b057e75](https://github.com/timperelman/aivalue/commit/061eab15407eabae22286829c66427cd3b057e75). [Release manifest](../releases/2026-12-15-061eab1.json) and [24-task execution receipt](2026-12-15-execution-status.json). Exact source/inputs and provider data matched Git blob hashes; 60 assertions and 19 CLI dispatch paths passed using connector V8 and a virtual filesystem. The native Node CLI, independent consumer validation, and matched provider inference were not run. Native clone/archive transfer failed; no unauthorized cloud compute, provider inference or CI was used. The original plan remains the acceptance contract. The receipt is evidence, not a new task queue.

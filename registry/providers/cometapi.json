@@ -9,10 +9,38 @@
     "status": "unverified_lead",
     "summary": "Christmas token boost reported; privacy unresolved."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "dec15-product-review",
+      "url": "https://www.cometapi.com/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Christmas campaign banner"
+    }
+  ],
   "plans": [],
   "routes": [],
-  "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved"
+  "offers": [
+    {
+      "id": "christmas-2026",
+      "source": "dec15-product-review",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-18",
+      "effective_from": "2026-12-18",
+      "effective_until": null,
+      "summary": "Advertised December 18–31 campaign; exact eligibility and end boundary unresolved. Recheck launch terms before ranking."
+    }
+  ],
+  "observations": [
+    {
+      "id": "dec15-product-review",
+      "source": "dec15-product-review",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Campaign advertised for December 18–31, 2026. Account/model eligibility and precise end boundary unresolved. Not an active promotion on December 15."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

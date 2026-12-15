@@ -2,17 +2,80 @@
   "schema_version": "1.0.0",
   "id": "asari",
   "name": "Asari AI",
-  "website": null,
+  "website": "https://asari.ai/",
   "category": "hosted",
   "discovery": {
     "date": "2026-12-15",
     "status": "unverified_lead",
     "summary": "Prior free credit reportedly exhausted; official identity URL unresolved."
   },
-  "sources": [],
-  "plans": [],
-  "routes": [],
+  "sources": [
+    {
+      "id": "dec15-product-review",
+      "url": "https://asari.ai/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Ultrafast serverless rate table and FAQ"
+    }
+  ],
+  "plans": [
+    {
+      "id": "ultrafast-payg",
+      "source": "dec15-product-review",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Shared serverless; excludes unspecified charges and account terms.",
+      "route_ids": [
+        "deepseek-v4-1-flash-ultrafast"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.35,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.007,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.4,
+          "unit": "USD/Mtoken"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "deepseek-v4-1-flash-ultrafast",
+      "source": "dec15-product-review",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "DeepSeek V4.1 Flash Ultrafast",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Serverless endpoint, provider-specific optimized stack; exact model revision and privacy unverified.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved"
+  "observations": [
+    {
+      "id": "dec15-product-review",
+      "source": "dec15-product-review",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "DeepSeek V4.1 Flash Ultrafast serverless rates published: USD 0.35 input, 0.007 cached input and 1.40 output per million tokens. Rate limits, cache retention and privacy unresolved; performance claim not independently tested."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

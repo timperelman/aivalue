@@ -9,10 +9,27 @@
     "status": "unverified_lead",
     "summary": "Reported EUR20/month and enforceable ZDR."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "dec15-product-review",
+      "url": "https://www.nodion.com/en/ai-coding/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "AI coding product"
+    }
+  ],
   "plans": [],
   "routes": [],
   "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved"
+  "observations": [
+    {
+      "id": "dec15-product-review",
+      "source": "dec15-product-review",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "EU inference gateway and coding plans offered; tool billing and exact endpoint terms require verification."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

@@ -25,3 +25,5 @@ Metric definitions and units are in registry/metrics.json; provider-specific usa
 
 ## Manual-first refresh
 Use `due` to obtain bounded batches from canonical sources; inspect official pages via authorized browser/web or connector. A failed retrieval never changes observation dates. `compareObservation` classifies actual digest receipts but does not fetch or approve content. Semantic source review remains required. `changes` compares an explicitly pinned prior aggregate against current canonical records. No active scheduled refresh or crawler.
+
+The compact `dist/index.json` is a generated discovery aid; a model listed there does not imply a qualified route, current price or permission. Retrieve its canonical record for scoped evidence.

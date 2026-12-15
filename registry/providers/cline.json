@@ -3,16 +3,71 @@
   "id": "cline",
   "name": "Cline",
   "website": "https://cline.bot/",
-  "category": "harness",
+  "category": "gateway",
   "discovery": {
     "date": "2026-12-15",
     "status": "unverified_lead",
     "summary": "Provider-independent coding harness."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://cline.bot/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Open-source client and managed usage billing"
+    },
+    {
+      "id": "privacy",
+      "url": "https://cline.bot/privacy",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "User Content; AI Model Providers"
+    },
+    {
+      "id": "tos",
+      "url": "https://cline.bot/tos",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "User Content and third-party model terms"
+    }
+  ],
   "plans": [],
-  "routes": [],
+  "routes": [
+    {
+      "id": "managed-unspecified",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "Managed Cline inference (model unspecified)",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Cline-managed credentials; upstream retention/training and exact model route unresolved.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": [],
-  "decision_scope": "non_inference_catalogue"
+  "observations": [
+    {
+      "id": "managed-versus-byok",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Cline receives requests and outputs for managed credits; direct BYOK does not go through that collection path. Upstream model terms can permit training unless opted out. Do not infer managed end-to-end ZDR from the client architecture."
+    },
+    {
+      "id": "usage-billing",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Free individual client; managed inference paid by usage, or BYOK. Model-specific rates and ClinePass conditions not established in this record."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

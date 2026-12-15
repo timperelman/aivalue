@@ -60,6 +60,7 @@ export function render(records,asOf){
  const privacy=sort.flatMap(p=>p.routes.filter(c=>fresh(c,asOf)).map(c=>[p.name,c.model,c.retention,c.training,c.cache,c.details,src(p,c)]));
  const catalogue=sort.map(p=>[`[${p.name}](../../registry/providers/${p.id}.json)`,p.category,p.sources.length?"documentary observations":"discovery only",p.discovery.summary]);
  const obj={};
+ obj["dist/index.json"]=JSON.stringify({schema_version:"1.0.0",as_of:asOf,providers:sort.map(p=>({id:p.id,name:p.name,category:p.category,decision_scope:p.decision_scope??"unresolved",path:`registry/providers/${p.id}.json`,documentary_sources:p.sources.length,models:[...new Set(p.routes.filter(c=>fresh(c,asOf)).map(c=>c.model))].sort(),linked_plans:p.plans.filter(c=>fresh(c,asOf)&&c.route_ids?.some(id=>p.routes.some(r=>r.id===id&&fresh(r,asOf)))).length}))},null,2)+"\n";
  obj["docs/comparisons/providers.md"]="# Provider catalogue\n\n"+banner+rows(["Provider","Category","Evidence","Discovery lead (not verified)"],catalogue);
  obj["docs/comparisons/subscriptions.md"]="# Subscription and reserved pricing\n\n"+banner+rows(["Provider","Plan","Price","Period","Mechanism","Constraints","Evidence"],prices);
  obj["docs/comparisons/privacy.md"]="# Route privacy\n\n"+banner+"No row is operationally approved. ZDR does not imply zero volatile cache or no training.\n\n"+rows(["Provider","Route/model","Retention","Training","Cache","Scope","Evidence"],privacy);

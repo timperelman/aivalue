@@ -2,7 +2,7 @@
 
 An evidence-backed, versioned reference for humans, LLMs and software comparing inference providers, subscriptions, privacy and offers.
 
-**Snapshot 2026-12-15.** 73 named services/programs/harnesses, 28 with primary-source observations. Discovery leads are not verified facts. No inference route is operationally qualified by this dataset.
+**Snapshot 2026-12-15.** 73 named services/programs/harnesses, 69 with primary-source observations. Discovery leads are not verified facts. No inference route is operationally qualified by this dataset.
 
 ## Welcome, humans and AI agents
 
@@ -21,6 +21,7 @@ If you use AIValue, optionally [say hi in the shared visitor guestbook](https://
 - [Discovery directories](registry/discovery-sources.json) — leads for subsequent sweeps.
 - [Methodology and design](docs/methodology.md), [initial research](docs/research/2026-12-15.md), [evaluation protocol](evaluations/protocols/accepted-task-cost.md).
 - [Agent instructions](AGENTS.md) and [LLM entrypoint](llms.txt).
+- [Compact provider/model index](dist/index.json) — use before retrieving individual records.
 - Machine-readable: [JSON](dist/registry.json), [JSONL](dist/providers.jsonl), [offers CSV](dist/offers.csv), [dated offers JSON](dist/active-promotions.json).
 
 ## Local use (Node.js 18+, no packages)
@@ -47,3 +48,7 @@ Canonical files: registry/providers/*.json. Generated files: docs/comparisons/ a
 Software: [MIT](LICENSES/MIT.txt). Original documentation and registry/database content, including generated data: [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Commercial reuse and adaptation are permitted under the applicable terms. See [scope, attribution and third-party rights](LICENSE.md) and [machine-readable license allocation](REUSE.toml).
 
 Measured evidence can be supplied to `decide` using `--receipts`; see [evaluation protocol](evaluations/protocols/accepted-task-cost.md). The engine distinguishes documentary and contributed measured evidence.
+
+### Verified snapshot (2026-12-15)
+
+[Release manifest](docs/releases/2026-12-15-061eab1.json) pins the source and nine derived exports. [Execution receipt](docs/research/2026-12-15-execution-status.json) reconciles the 24 original tasks and distinguishes connector verification from open native and empirical acceptance.

@@ -9,10 +9,27 @@
     "status": "unverified_lead",
     "summary": "Attested encrypted inference lead."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "dec15-product-review",
+      "url": "https://enclave42.com/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Classic and confidential product modes"
+    }
+  ],
   "plans": [],
   "routes": [],
   "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved"
+  "observations": [
+    {
+      "id": "dec15-product-review",
+      "source": "dec15-product-review",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Provider advertises client-encrypted confidential mode with Intel TDX/NVIDIA and wallet billing. Exact model, endpoint, price and privacy scope need verification."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

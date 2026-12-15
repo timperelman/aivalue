@@ -9,10 +9,72 @@
     "status": "unverified_lead",
     "summary": "Standard/ZDR/enclave tier lead."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "privacy",
+      "url": "https://docs.privateinference.gg/privacy",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Standard, ZDR, private levels and auto routing"
+    },
+    {
+      "id": "models",
+      "url": "https://docs.privateinference.gg/models",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Dec 8 model and supplier inventory"
+    },
+    {
+      "id": "limits",
+      "url": "https://docs.privateinference.gg/privacy/limits",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Enclave software trust assumptions"
+    }
+  ],
   "plans": [],
-  "routes": [],
+  "routes": [
+    {
+      "id": "claude-sonnet-5-5-zdr",
+      "source": "models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "Claude Sonnet 5.5",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Dec 8 catalogue names CheaperInference as ZDR supplier; current price, precise supplier policy, training and cache not established. Auto route must remain disabled.",
+      "effective_until": null
+    },
+    {
+      "id": "deepseek-v4-pro-zdr",
+      "source": "models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "DeepSeek V4 Pro",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Dec 8 catalogue names CheaperInference as ZDR supplier; current price, precise supplier policy, training and cache not established.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved"
+  "observations": [
+    {
+      "id": "routing",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Standard routes may retain per supplier terms. ZDR restricts supplier endpoints and disables web search; automatic model selection sends prompt excerpts to OpenRouter outside ZDR. Private execution is browser-encrypted to verified enclave key; metadata remains exposed. No live attestation verified."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }
