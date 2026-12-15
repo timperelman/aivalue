@@ -9,12 +9,175 @@
     "status": "unverified_lead",
     "summary": "Reported $19."
   },
-  "sources": [],
-  "plans": [],
-  "routes": [],
+  "sources": [
+    {
+      "id": "membership-china",
+      "url": "https://www.kimi.com/en/help/membership/membership-pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "China membership price table, October 19 screenshot, regional scope"
+    },
+    {
+      "id": "coding-membership",
+      "url": "https://www.kimi.com/code/docs/en/kimi-code/membership.html",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "New/legacy quota rules and model access"
+    },
+    {
+      "id": "coding-models",
+      "url": "https://www.kimi.com/code/docs/en/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Kimi Code overview model IDs and retirement notice"
+    }
+  ],
+  "plans": [
+    {
+      "id": "china-plus",
+      "source": "membership-china",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "99",
+      "currency": "CNY",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "China membership monthly billing in CNY; overseas price and purchase eligibility unresolved. New membership uses monthly and rolling five-hour quotas, no weekly cap; legacy plans retain old terms. Shared credits across membership features.",
+      "route_ids": [
+        "k3-1-pro",
+        "kimi-for-coding"
+      ]
+    },
+    {
+      "id": "china-pro",
+      "source": "membership-china",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "199",
+      "currency": "CNY",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "China membership monthly billing in CNY; overseas price and purchase eligibility unresolved. New membership uses monthly and rolling five-hour quotas, no weekly cap; legacy plans retain old terms. Shared credits across membership features.",
+      "route_ids": [
+        "k3-1-pro",
+        "kimi-for-coding",
+        "k3-1-pro-highspeed",
+        "kimi-for-coding-highspeed"
+      ]
+    },
+    {
+      "id": "china-max",
+      "source": "membership-china",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "699",
+      "currency": "CNY",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "China membership monthly billing in CNY; overseas price and purchase eligibility unresolved. New membership uses monthly and rolling five-hour quotas, no weekly cap; legacy plans retain old terms. Shared credits across membership features.",
+      "route_ids": [
+        "k3-1-pro",
+        "kimi-for-coding",
+        "k3-1-pro-highspeed",
+        "kimi-for-coding-highspeed"
+      ]
+    },
+    {
+      "id": "china-ultra",
+      "source": "membership-china",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "1399",
+      "currency": "CNY",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "China membership monthly billing in CNY; overseas price and purchase eligibility unresolved. New membership uses monthly and rolling five-hour quotas, no weekly cap; legacy plans retain old terms. Shared credits across membership features.",
+      "route_ids": [
+        "k3-1-pro",
+        "kimi-for-coding",
+        "k3-1-pro-highspeed",
+        "kimi-for-coding-highspeed"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "k3-1-pro",
+      "source": "coding-models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "Kimi K3.1 Pro",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "restricted",
+      "attestation": "unknown",
+      "details": "Kimi Code membership, coding-oriented; product integration uses separate PAYG platform. Privacy and actual account scope unverified.",
+      "effective_until": null
+    },
+    {
+      "id": "k3-1-pro-highspeed",
+      "source": "coding-models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "Kimi K3.1 Pro Highspeed",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "restricted",
+      "attestation": "unknown",
+      "details": "Kimi Code membership, coding-oriented; product integration uses separate PAYG platform. Privacy and actual account scope unverified.",
+      "effective_until": null
+    },
+    {
+      "id": "kimi-for-coding",
+      "source": "coding-models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "K2.8 Preview",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "restricted",
+      "attestation": "unknown",
+      "details": "Kimi Code membership, coding-oriented; product integration uses separate PAYG platform. Privacy and actual account scope unverified.",
+      "effective_until": null
+    },
+    {
+      "id": "kimi-for-coding-highspeed",
+      "source": "coding-models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "K2.7 Code HighSpeed",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "restricted",
+      "attestation": "unknown",
+      "details": "Kimi Code membership, coding-oriented; product integration uses separate PAYG platform. Privacy and actual account scope unverified.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved",
+  "observations": [
+    {
+      "id": "retirement",
+      "source": "coding-models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "K3 and K3 256K retire December 18, 2026 at 20:00 UTC+8. Do not choose them for ongoing use. K3.1 Pro requires thinking; HighSpeed uses approximately double quota."
+    }
+  ],
+  "decision_scope": "inference_candidate",
   "research_attempts": [
     {
       "url": "https://www.kimi.com/",

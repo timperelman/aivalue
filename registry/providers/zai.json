@@ -9,12 +9,119 @@
     "status": "unverified_lead",
     "summary": "Reported $18 entry; December promotion not verified."
   },
-  "sources": [],
-  "plans": [],
-  "routes": [],
+  "sources": [
+    {
+      "id": "zcode-prices",
+      "url": "https://zcode.z.ai/en",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "GLM Coding Plan regular and advertised discounted prices"
+    },
+    {
+      "id": "zcode-faq",
+      "url": "https://zcode.z.ai/en/docs/qa",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "All coding plan tiers include GLM-5.4"
+    }
+  ],
+  "plans": [
+    {
+      "id": "lite",
+      "source": "zcode-prices",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "18",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Regular advertised monthly price; promotional price displayed separately and checkout terms must be verified. Weekly credits derived from advertised Lite count and multiplier.",
+      "route_ids": [
+        "glm-5-4"
+      ],
+      "metrics": {
+        "weekly_credits": {
+          "value": 10000,
+          "unit": "credit/week",
+          "basis": "zai-coding-2026"
+        }
+      }
+    },
+    {
+      "id": "pro",
+      "source": "zcode-prices",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "80",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Regular advertised monthly price; promotional price displayed separately and checkout terms must be verified. Weekly credits derived from advertised Lite count and multiplier.",
+      "route_ids": [
+        "glm-5-4"
+      ],
+      "metrics": {
+        "weekly_credits": {
+          "value": 60000,
+          "unit": "credit/week",
+          "basis": "zai-coding-2026"
+        }
+      }
+    },
+    {
+      "id": "max",
+      "source": "zcode-prices",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "168",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Regular advertised monthly price; promotional price displayed separately and checkout terms must be verified. Weekly credits derived from advertised Lite count and multiplier.",
+      "route_ids": [
+        "glm-5-4"
+      ],
+      "metrics": {
+        "weekly_credits": {
+          "value": 140000,
+          "unit": "credit/week",
+          "basis": "zai-coding-2026"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "glm-5-4",
+      "source": "zcode-faq",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "GLM 5.4",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Coding Plan route; exact privacy, noncoding automation rights and account rate restrictions not established.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved",
+  "observations": [
+    {
+      "id": "discount",
+      "source": "zcode-prices",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Advertised reduced monthly prices $12.60/$56/$117.60; duration, eligibility, actual renewal and end date not established, so do not substitute for regular price."
+    }
+  ],
+  "decision_scope": "inference_candidate",
   "research_attempts": [
     {
       "url": "https://z.ai/",

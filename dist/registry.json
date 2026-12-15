@@ -486,12 +486,378 @@
         "status": "unverified_lead",
         "summary": "Reported $10, ZDR available."
       },
-      "sources": [],
-      "plans": [],
-      "routes": [],
+      "sources": [
+        {
+          "id": "current-docs",
+          "url": "https://hyper.charm.sh/docs/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Why Hyper: distinct personal versus business and PAYG privacy; direct API examples"
+        },
+        {
+          "id": "plan-table",
+          "url": "https://hyper.charm.sh/docs/plans-billing.html",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Indexed plan table, personal/business and prepaid; live checkout can differ"
+        }
+      ],
+      "plans": [
+        {
+          "id": "personal-diet",
+          "source": "plan-table",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "10",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Indexed published table; live checkout price and exact endpoint conditions require confirmation. Personal prompts/responses may be used for training.",
+          "route_ids": [
+            "prism-personal"
+          ],
+          "metrics": {
+            "weekly_credits": {
+              "value": 180,
+              "unit": "credit/week",
+              "basis": "charm-hypercredit"
+            },
+            "short_credits": {
+              "value": 100,
+              "unit": "credit/5h",
+              "basis": "charm-hypercredit"
+            },
+            "concurrency": {
+              "value": 2,
+              "unit": "request"
+            }
+          }
+        },
+        {
+          "id": "business-casual",
+          "source": "plan-table",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "30",
+          "currency": "USD",
+          "period": "member_month",
+          "mechanism": "subscription",
+          "details": "Indexed published team plan; per member, checkout confirmation required. ZDR declared for team/prepaid only.",
+          "route_ids": [
+            "prism-business"
+          ],
+          "metrics": {
+            "weekly_credits": {
+              "value": 180,
+              "unit": "credit/week",
+              "basis": "charm-hypercredit"
+            },
+            "short_credits": {
+              "value": 100,
+              "unit": "credit/5h",
+              "basis": "charm-hypercredit"
+            },
+            "concurrency": {
+              "value": 2,
+              "unit": "request"
+            }
+          }
+        },
+        {
+          "id": "personal-classic",
+          "source": "plan-table",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "20",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Indexed published table; live checkout price and exact endpoint conditions require confirmation. Personal prompts/responses may be used for training.",
+          "route_ids": [
+            "prism-personal"
+          ],
+          "metrics": {
+            "weekly_credits": {
+              "value": 250,
+              "unit": "credit/week",
+              "basis": "charm-hypercredit"
+            },
+            "short_credits": {
+              "value": 150,
+              "unit": "credit/5h",
+              "basis": "charm-hypercredit"
+            },
+            "concurrency": {
+              "value": 3,
+              "unit": "request"
+            }
+          }
+        },
+        {
+          "id": "business-class",
+          "source": "plan-table",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "40",
+          "currency": "USD",
+          "period": "member_month",
+          "mechanism": "subscription",
+          "details": "Indexed published team plan; per member, checkout confirmation required. ZDR declared for team/prepaid only.",
+          "route_ids": [
+            "prism-business"
+          ],
+          "metrics": {
+            "weekly_credits": {
+              "value": 250,
+              "unit": "credit/week",
+              "basis": "charm-hypercredit"
+            },
+            "short_credits": {
+              "value": 150,
+              "unit": "credit/5h",
+              "basis": "charm-hypercredit"
+            },
+            "concurrency": {
+              "value": 3,
+              "unit": "request"
+            }
+          }
+        },
+        {
+          "id": "personal-energy",
+          "source": "plan-table",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "50",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Indexed published table; live checkout price and exact endpoint conditions require confirmation. Personal prompts/responses may be used for training.",
+          "route_ids": [
+            "prism-personal"
+          ],
+          "metrics": {
+            "weekly_credits": {
+              "value": 400,
+              "unit": "credit/week",
+              "basis": "charm-hypercredit"
+            },
+            "short_credits": {
+              "value": 250,
+              "unit": "credit/5h",
+              "basis": "charm-hypercredit"
+            },
+            "concurrency": {
+              "value": 4,
+              "unit": "request"
+            }
+          }
+        },
+        {
+          "id": "business-platinum",
+          "source": "plan-table",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "70",
+          "currency": "USD",
+          "period": "member_month",
+          "mechanism": "subscription",
+          "details": "Indexed published team plan; per member, checkout confirmation required. ZDR declared for team/prepaid only.",
+          "route_ids": [
+            "prism-business"
+          ],
+          "metrics": {
+            "weekly_credits": {
+              "value": 400,
+              "unit": "credit/week",
+              "basis": "charm-hypercredit"
+            },
+            "short_credits": {
+              "value": 250,
+              "unit": "credit/5h",
+              "basis": "charm-hypercredit"
+            },
+            "concurrency": {
+              "value": 4,
+              "unit": "request"
+            }
+          }
+        },
+        {
+          "id": "personal-nitro",
+          "source": "plan-table",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "100",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Indexed published table; live checkout price and exact endpoint conditions require confirmation. Personal prompts/responses may be used for training.",
+          "route_ids": [
+            "prism-personal"
+          ],
+          "metrics": {
+            "weekly_credits": {
+              "value": 690,
+              "unit": "credit/week",
+              "basis": "charm-hypercredit"
+            },
+            "short_credits": {
+              "value": 400,
+              "unit": "credit/5h",
+              "basis": "charm-hypercredit"
+            },
+            "concurrency": {
+              "value": 8,
+              "unit": "request"
+            }
+          }
+        },
+        {
+          "id": "business-diamond",
+          "source": "plan-table",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "120",
+          "currency": "USD",
+          "period": "member_month",
+          "mechanism": "subscription",
+          "details": "Indexed published team plan; per member, checkout confirmation required. ZDR declared for team/prepaid only.",
+          "route_ids": [
+            "prism-business"
+          ],
+          "metrics": {
+            "weekly_credits": {
+              "value": 690,
+              "unit": "credit/week",
+              "basis": "charm-hypercredit"
+            },
+            "short_credits": {
+              "value": 400,
+              "unit": "credit/5h",
+              "basis": "charm-hypercredit"
+            },
+            "concurrency": {
+              "value": 8,
+              "unit": "request"
+            }
+          }
+        },
+        {
+          "id": "personal-animal",
+          "source": "plan-table",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "200",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Indexed published table; live checkout price and exact endpoint conditions require confirmation. Personal prompts/responses may be used for training.",
+          "route_ids": [
+            "prism-personal"
+          ],
+          "metrics": {
+            "weekly_credits": {
+              "value": 1200,
+              "unit": "credit/week",
+              "basis": "charm-hypercredit"
+            },
+            "short_credits": {
+              "value": 700,
+              "unit": "credit/5h",
+              "basis": "charm-hypercredit"
+            },
+            "concurrency": {
+              "value": 12,
+              "unit": "request"
+            }
+          }
+        },
+        {
+          "id": "business-champagne",
+          "source": "plan-table",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "220",
+          "currency": "USD",
+          "period": "member_month",
+          "mechanism": "subscription",
+          "details": "Indexed published team plan; per member, checkout confirmation required. ZDR declared for team/prepaid only.",
+          "route_ids": [
+            "prism-business"
+          ],
+          "metrics": {
+            "weekly_credits": {
+              "value": 1200,
+              "unit": "credit/week",
+              "basis": "charm-hypercredit"
+            },
+            "short_credits": {
+              "value": 700,
+              "unit": "credit/5h",
+              "basis": "charm-hypercredit"
+            },
+            "concurrency": {
+              "value": 12,
+              "unit": "request"
+            }
+          }
+        }
+      ],
+      "routes": [
+        {
+          "id": "prism-personal",
+          "source": "current-docs",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "Prism automatic coding route",
+          "retention": "retained",
+          "training": "permitted",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Provider documents Prism automatic routing; underlying model version and cache policy unresolved. Privacy category applies only to stated billing mode.",
+          "effective_until": null
+        },
+        {
+          "id": "prism-business",
+          "source": "current-docs",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "Prism automatic coding route",
+          "retention": "declared_zero",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Provider documents Prism automatic routing; underlying model version and cache policy unresolved. Privacy category applies only to stated billing mode.",
+          "effective_until": null
+        }
+      ],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved",
+      "observations": [
+        {
+          "id": "prepaid",
+          "source": "plan-table",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Prepaid Hypercredits from $5, provider declares no expiry and ZDR; not interchangeable with subscription credits. No token-specific meter published in retrieved table."
+        }
+      ],
+      "decision_scope": "inference_candidate",
       "research_attempts": [
         {
           "url": "https://hyper.charm.sh/docs/plans-billing.html",
@@ -2143,12 +2509,175 @@
         "status": "unverified_lead",
         "summary": "Reported $19."
       },
-      "sources": [],
-      "plans": [],
-      "routes": [],
+      "sources": [
+        {
+          "id": "membership-china",
+          "url": "https://www.kimi.com/en/help/membership/membership-pricing",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "China membership price table, October 19 screenshot, regional scope"
+        },
+        {
+          "id": "coding-membership",
+          "url": "https://www.kimi.com/code/docs/en/kimi-code/membership.html",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "New/legacy quota rules and model access"
+        },
+        {
+          "id": "coding-models",
+          "url": "https://www.kimi.com/code/docs/en/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Kimi Code overview model IDs and retirement notice"
+        }
+      ],
+      "plans": [
+        {
+          "id": "china-plus",
+          "source": "membership-china",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "99",
+          "currency": "CNY",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "China membership monthly billing in CNY; overseas price and purchase eligibility unresolved. New membership uses monthly and rolling five-hour quotas, no weekly cap; legacy plans retain old terms. Shared credits across membership features.",
+          "route_ids": [
+            "k3-1-pro",
+            "kimi-for-coding"
+          ]
+        },
+        {
+          "id": "china-pro",
+          "source": "membership-china",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "199",
+          "currency": "CNY",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "China membership monthly billing in CNY; overseas price and purchase eligibility unresolved. New membership uses monthly and rolling five-hour quotas, no weekly cap; legacy plans retain old terms. Shared credits across membership features.",
+          "route_ids": [
+            "k3-1-pro",
+            "kimi-for-coding",
+            "k3-1-pro-highspeed",
+            "kimi-for-coding-highspeed"
+          ]
+        },
+        {
+          "id": "china-max",
+          "source": "membership-china",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "699",
+          "currency": "CNY",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "China membership monthly billing in CNY; overseas price and purchase eligibility unresolved. New membership uses monthly and rolling five-hour quotas, no weekly cap; legacy plans retain old terms. Shared credits across membership features.",
+          "route_ids": [
+            "k3-1-pro",
+            "kimi-for-coding",
+            "k3-1-pro-highspeed",
+            "kimi-for-coding-highspeed"
+          ]
+        },
+        {
+          "id": "china-ultra",
+          "source": "membership-china",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "1399",
+          "currency": "CNY",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "China membership monthly billing in CNY; overseas price and purchase eligibility unresolved. New membership uses monthly and rolling five-hour quotas, no weekly cap; legacy plans retain old terms. Shared credits across membership features.",
+          "route_ids": [
+            "k3-1-pro",
+            "kimi-for-coding",
+            "k3-1-pro-highspeed",
+            "kimi-for-coding-highspeed"
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "id": "k3-1-pro",
+          "source": "coding-models",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "Kimi K3.1 Pro",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "restricted",
+          "attestation": "unknown",
+          "details": "Kimi Code membership, coding-oriented; product integration uses separate PAYG platform. Privacy and actual account scope unverified.",
+          "effective_until": null
+        },
+        {
+          "id": "k3-1-pro-highspeed",
+          "source": "coding-models",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "Kimi K3.1 Pro Highspeed",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "restricted",
+          "attestation": "unknown",
+          "details": "Kimi Code membership, coding-oriented; product integration uses separate PAYG platform. Privacy and actual account scope unverified.",
+          "effective_until": null
+        },
+        {
+          "id": "kimi-for-coding",
+          "source": "coding-models",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "K2.8 Preview",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "restricted",
+          "attestation": "unknown",
+          "details": "Kimi Code membership, coding-oriented; product integration uses separate PAYG platform. Privacy and actual account scope unverified.",
+          "effective_until": null
+        },
+        {
+          "id": "kimi-for-coding-highspeed",
+          "source": "coding-models",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "K2.7 Code HighSpeed",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "restricted",
+          "attestation": "unknown",
+          "details": "Kimi Code membership, coding-oriented; product integration uses separate PAYG platform. Privacy and actual account scope unverified.",
+          "effective_until": null
+        }
+      ],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved",
+      "observations": [
+        {
+          "id": "retirement",
+          "source": "coding-models",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "K3 and K3 256K retire December 18, 2026 at 20:00 UTC+8. Do not choose them for ongoing use. K3.1 Pro requires thinking; HighSpeed uses approximately double quota."
+        }
+      ],
+      "decision_scope": "inference_candidate",
       "research_attempts": [
         {
           "url": "https://www.kimi.com/",
@@ -2306,12 +2835,457 @@
         "status": "unverified_lead",
         "summary": "Reported $6 coding token plan; autonomous noncoding restrictions."
       },
-      "sources": [],
-      "plans": [],
-      "routes": [],
+      "sources": [
+        {
+          "id": "subscription-docs",
+          "url": "https://mimo.mi.com/platform/docs/en-US/tokenplan/subscription",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Individual Subscription: monthly plan and model inclusion"
+        },
+        {
+          "id": "credit-rates",
+          "url": "https://mimo.mi.com/docs/en-US/price/token-plan",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Quota Consumption Rules: cache hit/miss/output conversion and night discount"
+        },
+        {
+          "id": "usage-rights",
+          "url": "https://mimo.mi.com/docs/tokenplan/subscription",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Package Usage: coding tools only, explicit noncoding exclusions"
+        },
+        {
+          "id": "token-plan",
+          "url": "https://mimo.mi.com/platform/token-plan",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "No short/weekly caps, annual pricing display and limited-time benefits"
+        }
+      ],
+      "plans": [
+        {
+          "id": "lite",
+          "source": "subscription-docs",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "6",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Regular monthly individual Token Plan, separate from annual package and standard PAYG API. Provider advertises no weekly/5h caps. Night discount not included in estimates. Exact account/model eligibility must be confirmed.",
+          "route_ids": [
+            "mimo-v2-6-pro",
+            "mimo-v2-6-flash"
+          ],
+          "metrics": {
+            "monthly_credits": {
+              "value": 4100000000,
+              "unit": "credit/month",
+              "basis": "mimo-tokenplan-dec2026"
+            }
+          },
+          "route_metrics": [
+            {
+              "id": "credit-mimo-v2-6-pro",
+              "source": "credit-rates",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "route_id": "mimo-v2-6-pro",
+              "metrics": {
+                "credit_input_per_token": {
+                  "value": 300,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_cached_input_per_token": {
+                  "value": 2.5,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_output_per_token": {
+                  "value": 600,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                }
+              }
+            },
+            {
+              "id": "credit-mimo-v2-6-flash",
+              "source": "credit-rates",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "route_id": "mimo-v2-6-flash",
+              "metrics": {
+                "credit_input_per_token": {
+                  "value": 100,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_cached_input_per_token": {
+                  "value": 2,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_output_per_token": {
+                  "value": 200,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "standard",
+          "source": "subscription-docs",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "16",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Regular monthly individual Token Plan, separate from annual package and standard PAYG API. Provider advertises no weekly/5h caps. Night discount not included in estimates. Exact account/model eligibility must be confirmed.",
+          "route_ids": [
+            "mimo-v2-6-pro",
+            "mimo-v2-6-flash"
+          ],
+          "metrics": {
+            "monthly_credits": {
+              "value": 11000000000,
+              "unit": "credit/month",
+              "basis": "mimo-tokenplan-dec2026"
+            }
+          },
+          "route_metrics": [
+            {
+              "id": "credit-mimo-v2-6-pro",
+              "source": "credit-rates",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "route_id": "mimo-v2-6-pro",
+              "metrics": {
+                "credit_input_per_token": {
+                  "value": 300,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_cached_input_per_token": {
+                  "value": 2.5,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_output_per_token": {
+                  "value": 600,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                }
+              }
+            },
+            {
+              "id": "credit-mimo-v2-6-flash",
+              "source": "credit-rates",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "route_id": "mimo-v2-6-flash",
+              "metrics": {
+                "credit_input_per_token": {
+                  "value": 100,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_cached_input_per_token": {
+                  "value": 2,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_output_per_token": {
+                  "value": 200,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "pro",
+          "source": "subscription-docs",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "50",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Regular monthly individual Token Plan, separate from annual package and standard PAYG API. Provider advertises no weekly/5h caps. Night discount not included in estimates. Exact account/model eligibility must be confirmed.",
+          "route_ids": [
+            "mimo-v2-6-pro",
+            "mimo-v2-6-flash",
+            "mimo-v2-6-pro-ultraspeed"
+          ],
+          "metrics": {
+            "monthly_credits": {
+              "value": 38000000000,
+              "unit": "credit/month",
+              "basis": "mimo-tokenplan-dec2026"
+            }
+          },
+          "route_metrics": [
+            {
+              "id": "credit-mimo-v2-6-pro",
+              "source": "credit-rates",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "route_id": "mimo-v2-6-pro",
+              "metrics": {
+                "credit_input_per_token": {
+                  "value": 300,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_cached_input_per_token": {
+                  "value": 2.5,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_output_per_token": {
+                  "value": 600,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                }
+              }
+            },
+            {
+              "id": "credit-mimo-v2-6-flash",
+              "source": "credit-rates",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "route_id": "mimo-v2-6-flash",
+              "metrics": {
+                "credit_input_per_token": {
+                  "value": 100,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_cached_input_per_token": {
+                  "value": 2,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_output_per_token": {
+                  "value": 200,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                }
+              }
+            },
+            {
+              "id": "credit-mimo-v2-6-pro-ultraspeed",
+              "source": "credit-rates",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "route_id": "mimo-v2-6-pro-ultraspeed",
+              "metrics": {
+                "credit_input_per_token": {
+                  "value": 3000,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_cached_input_per_token": {
+                  "value": 25,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_output_per_token": {
+                  "value": 6000,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "id": "max",
+          "source": "subscription-docs",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "100",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Regular monthly individual Token Plan, separate from annual package and standard PAYG API. Provider advertises no weekly/5h caps. Night discount not included in estimates. Exact account/model eligibility must be confirmed.",
+          "route_ids": [
+            "mimo-v2-6-pro",
+            "mimo-v2-6-flash",
+            "mimo-v2-6-pro-ultraspeed"
+          ],
+          "metrics": {
+            "monthly_credits": {
+              "value": 82000000000,
+              "unit": "credit/month",
+              "basis": "mimo-tokenplan-dec2026"
+            }
+          },
+          "route_metrics": [
+            {
+              "id": "credit-mimo-v2-6-pro",
+              "source": "credit-rates",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "route_id": "mimo-v2-6-pro",
+              "metrics": {
+                "credit_input_per_token": {
+                  "value": 300,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_cached_input_per_token": {
+                  "value": 2.5,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_output_per_token": {
+                  "value": 600,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                }
+              }
+            },
+            {
+              "id": "credit-mimo-v2-6-flash",
+              "source": "credit-rates",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "route_id": "mimo-v2-6-flash",
+              "metrics": {
+                "credit_input_per_token": {
+                  "value": 100,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_cached_input_per_token": {
+                  "value": 2,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_output_per_token": {
+                  "value": 200,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                }
+              }
+            },
+            {
+              "id": "credit-mimo-v2-6-pro-ultraspeed",
+              "source": "credit-rates",
+              "evidence": "provider_declaration",
+              "observed_at": "2026-12-15",
+              "review_after": "2026-12-22",
+              "route_id": "mimo-v2-6-pro-ultraspeed",
+              "metrics": {
+                "credit_input_per_token": {
+                  "value": 3000,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_cached_input_per_token": {
+                  "value": 25,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                },
+                "credit_output_per_token": {
+                  "value": 6000,
+                  "unit": "credit/token",
+                  "basis": "mimo-tokenplan-dec2026"
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "routes": [
+        {
+          "id": "mimo-v2-6-pro",
+          "source": "usage-rights",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "MiMo V2.6 Pro",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "restricted",
+          "attestation": "unknown",
+          "details": "Token Plan coding-only route; custom backends and obvious noncoding automated scripts prohibited. Privacy not established. UltraSpeed access on Pro/Max may be limited-time.",
+          "effective_until": null
+        },
+        {
+          "id": "mimo-v2-6-flash",
+          "source": "usage-rights",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "MiMo V2.6 Flash",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "restricted",
+          "attestation": "unknown",
+          "details": "Token Plan coding-only route; custom backends and obvious noncoding automated scripts prohibited. Privacy not established. UltraSpeed access on Pro/Max may be limited-time.",
+          "effective_until": null
+        },
+        {
+          "id": "mimo-v2-6-pro-ultraspeed",
+          "source": "usage-rights",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "MiMo V2.6 Pro UltraSpeed",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "restricted",
+          "attestation": "unknown",
+          "details": "Token Plan coding-only route; custom backends and obvious noncoding automated scripts prohibited. Privacy not established. UltraSpeed access on Pro/Max may be limited-time.",
+          "effective_until": null
+        }
+      ],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved",
+      "observations": [
+        {
+          "id": "night-discount",
+          "source": "credit-rates",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Published 0.8x consumption between UTC 16:00 and 24:00. Use regular rate for conservative workload estimates; no benefit assumed without exact timing."
+        },
+        {
+          "id": "annual-pricing",
+          "source": "token-plan",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Annual billing displayed as monthly equivalents, actual annual packages $63.36/$168.96/$528/$1056. First purchase discount separate and account-specific."
+        }
+      ],
+      "decision_scope": "inference_candidate",
       "research_attempts": [
         {
           "url": "https://mimo.mi.com/platform/token-plan",
@@ -7897,12 +8871,119 @@
         "status": "unverified_lead",
         "summary": "Reported $18 entry; December promotion not verified."
       },
-      "sources": [],
-      "plans": [],
-      "routes": [],
+      "sources": [
+        {
+          "id": "zcode-prices",
+          "url": "https://zcode.z.ai/en",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "GLM Coding Plan regular and advertised discounted prices"
+        },
+        {
+          "id": "zcode-faq",
+          "url": "https://zcode.z.ai/en/docs/qa",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "All coding plan tiers include GLM-5.4"
+        }
+      ],
+      "plans": [
+        {
+          "id": "lite",
+          "source": "zcode-prices",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "18",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Regular advertised monthly price; promotional price displayed separately and checkout terms must be verified. Weekly credits derived from advertised Lite count and multiplier.",
+          "route_ids": [
+            "glm-5-4"
+          ],
+          "metrics": {
+            "weekly_credits": {
+              "value": 10000,
+              "unit": "credit/week",
+              "basis": "zai-coding-2026"
+            }
+          }
+        },
+        {
+          "id": "pro",
+          "source": "zcode-prices",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "80",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Regular advertised monthly price; promotional price displayed separately and checkout terms must be verified. Weekly credits derived from advertised Lite count and multiplier.",
+          "route_ids": [
+            "glm-5-4"
+          ],
+          "metrics": {
+            "weekly_credits": {
+              "value": 60000,
+              "unit": "credit/week",
+              "basis": "zai-coding-2026"
+            }
+          }
+        },
+        {
+          "id": "max",
+          "source": "zcode-prices",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": "168",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Regular advertised monthly price; promotional price displayed separately and checkout terms must be verified. Weekly credits derived from advertised Lite count and multiplier.",
+          "route_ids": [
+            "glm-5-4"
+          ],
+          "metrics": {
+            "weekly_credits": {
+              "value": 140000,
+              "unit": "credit/week",
+              "basis": "zai-coding-2026"
+            }
+          }
+        }
+      ],
+      "routes": [
+        {
+          "id": "glm-5-4",
+          "source": "zcode-faq",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "GLM 5.4",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Coding Plan route; exact privacy, noncoding automation rights and account rate restrictions not established.",
+          "effective_until": null
+        }
+      ],
       "offers": [],
-      "observations": [],
-      "decision_scope": "unresolved",
+      "observations": [
+        {
+          "id": "discount",
+          "source": "zcode-prices",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Advertised reduced monthly prices $12.60/$56/$117.60; duration, eligibility, actual renewal and end date not established, so do not substitute for regular price."
+        }
+      ],
+      "decision_scope": "inference_candidate",
       "research_attempts": [
         {
           "url": "https://z.ai/",

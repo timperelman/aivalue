@@ -9,12 +9,457 @@
     "status": "unverified_lead",
     "summary": "Reported $6 coding token plan; autonomous noncoding restrictions."
   },
-  "sources": [],
-  "plans": [],
-  "routes": [],
+  "sources": [
+    {
+      "id": "subscription-docs",
+      "url": "https://mimo.mi.com/platform/docs/en-US/tokenplan/subscription",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Individual Subscription: monthly plan and model inclusion"
+    },
+    {
+      "id": "credit-rates",
+      "url": "https://mimo.mi.com/docs/en-US/price/token-plan",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Quota Consumption Rules: cache hit/miss/output conversion and night discount"
+    },
+    {
+      "id": "usage-rights",
+      "url": "https://mimo.mi.com/docs/tokenplan/subscription",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Package Usage: coding tools only, explicit noncoding exclusions"
+    },
+    {
+      "id": "token-plan",
+      "url": "https://mimo.mi.com/platform/token-plan",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "No short/weekly caps, annual pricing display and limited-time benefits"
+    }
+  ],
+  "plans": [
+    {
+      "id": "lite",
+      "source": "subscription-docs",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "6",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Regular monthly individual Token Plan, separate from annual package and standard PAYG API. Provider advertises no weekly/5h caps. Night discount not included in estimates. Exact account/model eligibility must be confirmed.",
+      "route_ids": [
+        "mimo-v2-6-pro",
+        "mimo-v2-6-flash"
+      ],
+      "metrics": {
+        "monthly_credits": {
+          "value": 4100000000,
+          "unit": "credit/month",
+          "basis": "mimo-tokenplan-dec2026"
+        }
+      },
+      "route_metrics": [
+        {
+          "id": "credit-mimo-v2-6-pro",
+          "source": "credit-rates",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "route_id": "mimo-v2-6-pro",
+          "metrics": {
+            "credit_input_per_token": {
+              "value": 300,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_cached_input_per_token": {
+              "value": 2.5,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_output_per_token": {
+              "value": 600,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            }
+          }
+        },
+        {
+          "id": "credit-mimo-v2-6-flash",
+          "source": "credit-rates",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "route_id": "mimo-v2-6-flash",
+          "metrics": {
+            "credit_input_per_token": {
+              "value": 100,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_cached_input_per_token": {
+              "value": 2,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_output_per_token": {
+              "value": 200,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "standard",
+      "source": "subscription-docs",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "16",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Regular monthly individual Token Plan, separate from annual package and standard PAYG API. Provider advertises no weekly/5h caps. Night discount not included in estimates. Exact account/model eligibility must be confirmed.",
+      "route_ids": [
+        "mimo-v2-6-pro",
+        "mimo-v2-6-flash"
+      ],
+      "metrics": {
+        "monthly_credits": {
+          "value": 11000000000,
+          "unit": "credit/month",
+          "basis": "mimo-tokenplan-dec2026"
+        }
+      },
+      "route_metrics": [
+        {
+          "id": "credit-mimo-v2-6-pro",
+          "source": "credit-rates",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "route_id": "mimo-v2-6-pro",
+          "metrics": {
+            "credit_input_per_token": {
+              "value": 300,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_cached_input_per_token": {
+              "value": 2.5,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_output_per_token": {
+              "value": 600,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            }
+          }
+        },
+        {
+          "id": "credit-mimo-v2-6-flash",
+          "source": "credit-rates",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "route_id": "mimo-v2-6-flash",
+          "metrics": {
+            "credit_input_per_token": {
+              "value": 100,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_cached_input_per_token": {
+              "value": 2,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_output_per_token": {
+              "value": 200,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pro",
+      "source": "subscription-docs",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "50",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Regular monthly individual Token Plan, separate from annual package and standard PAYG API. Provider advertises no weekly/5h caps. Night discount not included in estimates. Exact account/model eligibility must be confirmed.",
+      "route_ids": [
+        "mimo-v2-6-pro",
+        "mimo-v2-6-flash",
+        "mimo-v2-6-pro-ultraspeed"
+      ],
+      "metrics": {
+        "monthly_credits": {
+          "value": 38000000000,
+          "unit": "credit/month",
+          "basis": "mimo-tokenplan-dec2026"
+        }
+      },
+      "route_metrics": [
+        {
+          "id": "credit-mimo-v2-6-pro",
+          "source": "credit-rates",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "route_id": "mimo-v2-6-pro",
+          "metrics": {
+            "credit_input_per_token": {
+              "value": 300,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_cached_input_per_token": {
+              "value": 2.5,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_output_per_token": {
+              "value": 600,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            }
+          }
+        },
+        {
+          "id": "credit-mimo-v2-6-flash",
+          "source": "credit-rates",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "route_id": "mimo-v2-6-flash",
+          "metrics": {
+            "credit_input_per_token": {
+              "value": 100,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_cached_input_per_token": {
+              "value": 2,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_output_per_token": {
+              "value": 200,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            }
+          }
+        },
+        {
+          "id": "credit-mimo-v2-6-pro-ultraspeed",
+          "source": "credit-rates",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "route_id": "mimo-v2-6-pro-ultraspeed",
+          "metrics": {
+            "credit_input_per_token": {
+              "value": 3000,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_cached_input_per_token": {
+              "value": 25,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_output_per_token": {
+              "value": 6000,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "max",
+      "source": "subscription-docs",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "100",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Regular monthly individual Token Plan, separate from annual package and standard PAYG API. Provider advertises no weekly/5h caps. Night discount not included in estimates. Exact account/model eligibility must be confirmed.",
+      "route_ids": [
+        "mimo-v2-6-pro",
+        "mimo-v2-6-flash",
+        "mimo-v2-6-pro-ultraspeed"
+      ],
+      "metrics": {
+        "monthly_credits": {
+          "value": 82000000000,
+          "unit": "credit/month",
+          "basis": "mimo-tokenplan-dec2026"
+        }
+      },
+      "route_metrics": [
+        {
+          "id": "credit-mimo-v2-6-pro",
+          "source": "credit-rates",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "route_id": "mimo-v2-6-pro",
+          "metrics": {
+            "credit_input_per_token": {
+              "value": 300,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_cached_input_per_token": {
+              "value": 2.5,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_output_per_token": {
+              "value": 600,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            }
+          }
+        },
+        {
+          "id": "credit-mimo-v2-6-flash",
+          "source": "credit-rates",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "route_id": "mimo-v2-6-flash",
+          "metrics": {
+            "credit_input_per_token": {
+              "value": 100,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_cached_input_per_token": {
+              "value": 2,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_output_per_token": {
+              "value": 200,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            }
+          }
+        },
+        {
+          "id": "credit-mimo-v2-6-pro-ultraspeed",
+          "source": "credit-rates",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "route_id": "mimo-v2-6-pro-ultraspeed",
+          "metrics": {
+            "credit_input_per_token": {
+              "value": 3000,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_cached_input_per_token": {
+              "value": 25,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            },
+            "credit_output_per_token": {
+              "value": 6000,
+              "unit": "credit/token",
+              "basis": "mimo-tokenplan-dec2026"
+            }
+          }
+        }
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "mimo-v2-6-pro",
+      "source": "usage-rights",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "MiMo V2.6 Pro",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "restricted",
+      "attestation": "unknown",
+      "details": "Token Plan coding-only route; custom backends and obvious noncoding automated scripts prohibited. Privacy not established. UltraSpeed access on Pro/Max may be limited-time.",
+      "effective_until": null
+    },
+    {
+      "id": "mimo-v2-6-flash",
+      "source": "usage-rights",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "MiMo V2.6 Flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "restricted",
+      "attestation": "unknown",
+      "details": "Token Plan coding-only route; custom backends and obvious noncoding automated scripts prohibited. Privacy not established. UltraSpeed access on Pro/Max may be limited-time.",
+      "effective_until": null
+    },
+    {
+      "id": "mimo-v2-6-pro-ultraspeed",
+      "source": "usage-rights",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "MiMo V2.6 Pro UltraSpeed",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "restricted",
+      "attestation": "unknown",
+      "details": "Token Plan coding-only route; custom backends and obvious noncoding automated scripts prohibited. Privacy not established. UltraSpeed access on Pro/Max may be limited-time.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved",
+  "observations": [
+    {
+      "id": "night-discount",
+      "source": "credit-rates",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Published 0.8x consumption between UTC 16:00 and 24:00. Use regular rate for conservative workload estimates; no benefit assumed without exact timing."
+    },
+    {
+      "id": "annual-pricing",
+      "source": "token-plan",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Annual billing displayed as monthly equivalents, actual annual packages $63.36/$168.96/$528/$1056. First purchase discount separate and account-specific."
+    }
+  ],
+  "decision_scope": "inference_candidate",
   "research_attempts": [
     {
       "url": "https://mimo.mi.com/platform/token-plan",

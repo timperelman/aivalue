@@ -11,7 +11,7 @@ Snapshot: 2026-12-15. Provider declarations, not independent assurance. Stale cl
 | [Asari AI](../../registry/providers/asari.json) | hosted | documentary observations | Prior free credit reportedly exhausted; official identity URL unresolved. |
 | [Baseten](../../registry/providers/baseten.json) | hosted | documentary observations | Synchronous ZDR lead. |
 | [BytePlus](../../registry/providers/byteplus.json) | model-lab | documentary observations | Reported $10 entry and Christmas savings plan. |
-| [Charm Hyper](../../registry/providers/charm-hyper.json) | subscription | discovery only | Reported $10, ZDR available. |
+| [Charm Hyper](../../registry/providers/charm-hyper.json) | subscription | documentary observations | Reported $10, ZDR available. |
 | [CheapestInference](../../registry/providers/cheapestinference.json) | reserved | documentary observations | 8-hour windows, Core $22, Frontier $71, Flagship $199. Declared ZDR reported but unverified here. |
 | [Chutes](../../registry/providers/chutes.json) | distributed | documentary observations | Confidential route availability reported; qualify exact endpoint. |
 | [Cline](../../registry/providers/cline.json) | gateway | documentary observations | Provider-independent coding harness. |
@@ -31,11 +31,11 @@ Snapshot: 2026-12-15. Provider declarations, not independent assurance. Stale cl
 | [Infomaniak](../../registry/providers/infomaniak.json) | regional | documentary observations | Reported 1M welcome credits, Swiss processing. |
 | [IONOS](../../registry/providers/ionos.json) | regional | documentary observations | Germany; AI Model Hub ZDR lead. |
 | [Kilo](../../registry/providers/kilo.json) | gateway | documentary observations | Provider-independent coding harness. |
-| [Kimi](../../registry/providers/kimi.json) | model-lab | discovery only | Reported $19. |
+| [Kimi](../../registry/providers/kimi.json) | model-lab | documentary observations | Reported $19. |
 | [Malibu](../../registry/providers/malibu.json) | distributed | documentary observations | Reported $9/$19/$49/$149 deposits; Flash estimated 354M/823M/2.12B/6.45B tokens at 90:10 input:output; TEE rates unverified. Starter $0.016/$0.110 and Builder $0.014/$0.105 per M input/output reported. |
 | [Maple](../../registry/providers/maple.json) | confidential | documentary observations | Private inference lead. |
 | [Merry Shipmas](../../registry/providers/merry-shipmas.json) | grant | documentary observations | Reported hackathon API credits; not inference provider. |
-| [Xiaomi MiMo](../../registry/providers/mimo.json) | model-lab | discovery only | Reported $6 coding token plan; autonomous noncoding restrictions. |
+| [Xiaomi MiMo](../../registry/providers/mimo.json) | model-lab | documentary observations | Reported $6 coding token plan; autonomous noncoding restrictions. |
 | [MiniMax](../../registry/providers/minimax.json) | model-lab | documentary observations | Reported $22. |
 | [NanoGPT](../../registry/providers/nanogpt.json) | gateway | documentary observations | Reported $12/month, selectable ZDR/TEE. |
 | [NEAR AI](../../registry/providers/near.json) | confidential | documentary observations | TEE/incognito routing lead. |
@@ -77,5 +77,5 @@ Snapshot: 2026-12-15. Provider declarations, not independent assurance. Stale cl
 | [Vercel AI Gateway](../../registry/providers/vercel.json) | gateway | documentary observations | PAYG, configurable privacy; promotional models. |
 | [Verda](../../registry/providers/verda.json) | regional | documentary observations | Finland, confidential options; GLM-5.4 discount reported. |
 | [Vora Compute](../../registry/providers/vora.json) | subscription | documentary observations | EUR9.90 first-year launch, reported EUR99 yearly; Qwen4 35B-A3B, 4 concurrent, 1M context reported. |
-| [Z.ai](../../registry/providers/zai.json) | model-lab | discovery only | Reported $18 entry; December promotion not verified. |
+| [Z.ai](../../registry/providers/zai.json) | model-lab | documentary observations | Reported $18 entry; December promotion not verified. |
 | [ZenMux](../../registry/providers/zenmux.json) | gateway | documentary observations | Reported $20. |

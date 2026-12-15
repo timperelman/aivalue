@@ -64,11 +64,13 @@
       "id": "charm-hyper",
       "name": "Charm Hyper",
       "category": "subscription",
-      "decision_scope": "unresolved",
+      "decision_scope": "inference_candidate",
       "path": "registry/providers/charm-hyper.json",
-      "documentary_sources": 0,
-      "models": [],
-      "linked_plans": 0
+      "documentary_sources": 2,
+      "models": [
+        "Prism automatic coding route"
+      ],
+      "linked_plans": 10
     },
     {
       "id": "cheapestinference",
@@ -297,11 +299,16 @@
       "id": "kimi",
       "name": "Kimi",
       "category": "model-lab",
-      "decision_scope": "unresolved",
+      "decision_scope": "inference_candidate",
       "path": "registry/providers/kimi.json",
-      "documentary_sources": 0,
-      "models": [],
-      "linked_plans": 0
+      "documentary_sources": 3,
+      "models": [
+        "K2.7 Code HighSpeed",
+        "K2.8 Preview",
+        "Kimi K3.1 Pro",
+        "Kimi K3.1 Pro Highspeed"
+      ],
+      "linked_plans": 4
     },
     {
       "id": "malibu",
@@ -340,11 +347,15 @@
       "id": "mimo",
       "name": "Xiaomi MiMo",
       "category": "model-lab",
-      "decision_scope": "unresolved",
+      "decision_scope": "inference_candidate",
       "path": "registry/providers/mimo.json",
-      "documentary_sources": 0,
-      "models": [],
-      "linked_plans": 0
+      "documentary_sources": 4,
+      "models": [
+        "MiMo V2.6 Flash",
+        "MiMo V2.6 Pro",
+        "MiMo V2.6 Pro UltraSpeed"
+      ],
+      "linked_plans": 4
     },
     {
       "id": "minimax",
@@ -859,11 +870,13 @@
       "id": "zai",
       "name": "Z.ai",
       "category": "model-lab",
-      "decision_scope": "unresolved",
+      "decision_scope": "inference_candidate",
       "path": "registry/providers/zai.json",
-      "documentary_sources": 0,
-      "models": [],
-      "linked_plans": 0
+      "documentary_sources": 2,
+      "models": [
+        "GLM 5.4"
+      ],
+      "linked_plans": 3
     },
     {
       "id": "zenmux",
