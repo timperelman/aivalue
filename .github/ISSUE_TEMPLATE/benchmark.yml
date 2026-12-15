@@ -6,6 +6,6 @@ body:
     id: evidence
     attributes:
       label: Criterion or benchmark and why it matters
-      description: Specify exact model/route, workload, units, source or reproducible evidence, and observed date if available. Public/synthetic inputs only.
+      description: Specify exact model/route, workload, units, source or reproducible evidence, and observed date if available. Public/synthetic inputs only; include any applicable third-party rights notices. See LICENSE.md.
     validations:
       required: true

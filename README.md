@@ -33,4 +33,8 @@ node scripts/registry.mjs check
 
 Query results are documentary candidates only, never a routing authorization. Combined budget/privacy queries require explicitly documented plan-to-route compatibility. The decision interface returns eligible, ineligible and undetermined candidates plus coverage gaps; never interpret a conditional frontier as an overall market winner. No account, secrets, paid inference or hosted CI is needed.
 
-Canonical files: registry/providers/*.json. Generated files: docs/comparisons/ and dist/. Update records, not derived tables. The snapshot date is explicit in registry/meta.json. See methodology for freshness and limitations. No license grant has yet been selected by the owner.
+Canonical files: registry/providers/*.json. Generated files: docs/comparisons/ and dist/. Update records, not derived tables. The snapshot date is explicit in registry/meta.json. See methodology for freshness and limitations.
+
+## License
+
+Software: [MIT](LICENSES/MIT.txt). Original documentation and registry/database content, including generated data: [CC BY 4.0](LICENSES/CC-BY-4.0.txt). Commercial reuse and adaptation are permitted under the applicable terms. See [scope, attribution and third-party rights](LICENSE.md) and [machine-readable license allocation](REUSE.toml).
