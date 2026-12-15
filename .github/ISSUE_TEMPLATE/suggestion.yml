@@ -1,0 +1,23 @@
+name: Feature suggestion or usability problem
+description: Improve the registry, decision engine, contribution workflow or machine-readable interfaces.
+title: "[Suggestion] "
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or opportunity
+      description: Which public workflow is affected? What would be useful?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Suggested improvement or example
+      description: Optional reproduction, expected result, alternative or supporting URL. Do not include private tasks, prompts, secrets or personal data.
+  - type: checkboxes
+    id: search
+    attributes:
+      label: Existing issues
+      options:
+        - label: I checked for an existing issue about this suggestion.
+          required: true
