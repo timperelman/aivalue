@@ -19,6 +19,6 @@ body:
     id: claim
     attributes:
       label: What should be added or corrected?
-      description: Include units, scope, observed date, expiry and uncertainty when known. Do not include secrets or private data.
+      description: Include units, scope, observed date, expiry and uncertainty when known. Do not include secrets, private data or copied third-party text; link sources. See LICENSE.md.
     validations:
       required: true

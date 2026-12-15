@@ -21,3 +21,6 @@
 
 - [Criteria schema](schemas/criteria.schema.json): typed constraints and objectives
 - [Same-model allowance example](examples/criteria/minimax-allowance.json): documented price/allowance comparison
+
+- [Licensing](LICENSE.md): MIT software; CC BY 4.0 original documentation/data; third-party rights excluded
+- [Data export notice](dist/NOTICE.md): attribution for redistributed data
