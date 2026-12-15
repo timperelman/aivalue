@@ -3,8 +3,16 @@
 set -euo pipefail
 repo=$(git rev-parse --show-toplevel)
 commit=$(git -C "$repo" rev-parse --verify "${1:-HEAD}^{commit}")
-tmp=$(mktemp -d)
+# Require an explicitly selected, task-admitted scratch root. Never fall back to /tmp.
+scratch=${AIVALUE_SCRATCH_ROOT:?Set AIVALUE_SCRATCH_ROOT to an approved scratch directory}
+scratch=$(realpath -e -- "$scratch")
+case "$scratch" in /tmp|/tmp/*) echo 'Refusing /tmp scratch' >&2; exit 2;; esac
+test -d "$scratch" && test -w "$scratch"
+tmp=$(mktemp -d -- "$scratch/aivalue-native.XXXXXXXX")
 trap 'rm -rf -- "$tmp"' EXIT
+trap 'exit 130' INT
+trap 'exit 143' TERM
+export TMPDIR="$tmp" TMP="$tmp" TEMP="$tmp"
 git -C "$repo" archive --format=tar "$commit" | tar -xf - -C "$tmp"
 cd "$tmp"
 printf 'source_commit=%s\nnode_version=%s\n' "$commit" "$(node --version)"
