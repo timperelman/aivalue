@@ -9,10 +9,27 @@
     "status": "unverified_lead",
     "summary": "France; AI Endpoints ZDR lead."
   },
-  "sources": [],
+  "sources": [
+    {
+      "id": "dec15-product-review",
+      "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "AI Endpoints product and privacy"
+    }
+  ],
   "plans": [],
   "routes": [],
   "offers": [],
-  "observations": [],
-  "decision_scope": "unresolved"
+  "observations": [
+    {
+      "id": "dec15-product-review",
+      "source": "dec15-product-review",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Serverless inference product advertises zero content retention apart from billing data. Route-specific policy, cache, training and rates need checking."
+    }
+  ],
+  "decision_scope": "inference_candidate"
 }

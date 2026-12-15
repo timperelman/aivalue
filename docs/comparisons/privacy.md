@@ -8,6 +8,7 @@ No row is operationally approved. ZDR does not imply zero volatile cache or no t
 
 | Provider | Route/model | Retention | Training | Cache | Scope | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
+| Asari AI | DeepSeek V4.1 Flash Ultrafast | unknown | unknown | unknown | Serverless endpoint, provider-specific optimized stack; exact model revision and privacy unverified. | [source](https://asari.ai/pricing) |
 | Baseten | GLM 5.3 Flash | declared_zero | prohibited | unknown | Synchronous Baseten Model APIs, default ZDR; customer changes, async and transient system behavior excluded. Cache implementation and actual account settings unresolved. | [source](https://www.baseten.co/products/model-apis/) |
 | Baseten | GLM 5.3 | declared_zero | prohibited | unknown | Synchronous Baseten Model APIs, default ZDR; customer changes, async and transient system behavior excluded. Cache implementation and actual account settings unresolved. | [source](https://www.baseten.co/products/model-apis/) |
 | Baseten | DeepSeek V4.1 Flash 1214 | declared_zero | prohibited | unknown | Synchronous Baseten Model APIs, default ZDR; customer changes, async and transient system behavior excluded. Cache implementation and actual account settings unresolved. | [source](https://www.baseten.co/products/model-apis/) |

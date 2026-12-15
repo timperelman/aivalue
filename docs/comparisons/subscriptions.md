@@ -6,6 +6,7 @@ Snapshot: 2026-12-15. Provider declarations, not independent assurance. Stale cl
 
 | Provider | Plan | Price | Period | Mechanism | Constraints | Evidence |
 | --- | --- | --- | --- | --- | --- | --- |
+| Asari AI | ultrafast-payg | Metered | usage | payg | Shared serverless; excludes unspecified charges and account terms. | [source](https://asari.ai/pricing) |
 | Baseten | glm-5-3-flash-payg | Metered | usage | payg | Published synchronous model API rate; taxes/actual account terms not verified. | [source](https://www.baseten.co/pricing/) |
 | Baseten | glm-5-3-payg | Metered | usage | payg | Published synchronous model API rate; taxes/actual account terms not verified. | [source](https://www.baseten.co/pricing/) |
 | Baseten | deepseek-v4-1-flash-1214-payg | Metered | usage | payg | Published synchronous model API rate; taxes/actual account terms not verified. | [source](https://www.baseten.co/pricing/) |

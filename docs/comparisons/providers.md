@@ -7,75 +7,75 @@ Snapshot: 2026-12-15. Provider declarations, not independent assurance. Stale cl
 | Provider | Category | Evidence | Discovery lead (not verified) |
 | --- | --- | --- | --- |
 | [AIReiter](../../registry/providers/aireiter.json) | gateway | documentary observations | Reported ~$10 introductory multimodal access, gateway no-training. |
-| [Articul8 Bivia](../../registry/providers/articul8.json) | hosted | discovery only | Reported 1B launch tokens for first 10,000; specialized model. |
-| [Asari AI](../../registry/providers/asari.json) | hosted | discovery only | Prior free credit reportedly exhausted; official identity URL unresolved. |
+| [Articul8 Bivia](../../registry/providers/articul8.json) | hosted | documentary observations | Reported 1B launch tokens for first 10,000; specialized model. |
+| [Asari AI](../../registry/providers/asari.json) | hosted | documentary observations | Prior free credit reportedly exhausted; official identity URL unresolved. |
 | [Baseten](../../registry/providers/baseten.json) | hosted | documentary observations | Synchronous ZDR lead. |
-| [BytePlus](../../registry/providers/byteplus.json) | model-lab | discovery only | Reported $10 entry and Christmas savings plan. |
+| [BytePlus](../../registry/providers/byteplus.json) | model-lab | documentary observations | Reported $10 entry and Christmas savings plan. |
 | [Charm Hyper](../../registry/providers/charm-hyper.json) | subscription | discovery only | Reported $10, ZDR available. |
 | [CheapestInference](../../registry/providers/cheapestinference.json) | reserved | documentary observations | 8-hour windows, Core $22, Frontier $71, Flagship $199. Declared ZDR reported but unverified here. |
 | [Chutes](../../registry/providers/chutes.json) | distributed | documentary observations | Confidential route availability reported; qualify exact endpoint. |
 | [Cline](../../registry/providers/cline.json) | gateway | documentary observations | Provider-independent coding harness. |
-| [CometAPI](../../registry/providers/cometapi.json) | gateway | discovery only | Christmas token boost reported; privacy unresolved. |
+| [CometAPI](../../registry/providers/cometapi.json) | gateway | documentary observations | Christmas token boost reported; privacy unresolved. |
 | [Command Code](../../registry/providers/command-code.json) | subscription | documentary observations | Reported $1 entry; privacy route-dependent. |
-| [Confidential AI](../../registry/providers/confidential-ai.json) | confidential | discovery only | Intel TDX/NVIDIA confidential GPU lead. |
+| [Confidential AI](../../registry/providers/confidential-ai.json) | confidential | documentary observations | Intel TDX/NVIDIA confidential GPU lead. |
 | [Canada Quant Labs](../../registry/providers/cql.json) | hosted | documentary observations | CAD welcome credit, Canadian inference, Digby and DeepSeek. |
 | [Dahl Inference / GONKA](../../registry/providers/dahl.json) | distributed | documentary observations | Reported sampling/replay of requests in prior privacy review; not qualified for sensitive data. |
 | [DeepInfra](../../registry/providers/deepinfra.json) | hosted | documentary observations | Open-model hosting; ZDR lead. |
 | [DevPass](../../registry/providers/devpass.json) | subscription | documentary observations | Reported $29, 2x credits; route review needed. |
 | [dl.new](../../registry/providers/dl-new.json) | subscription | documentary observations | Prior free 10M DeepSeek tokens/week; Starter $7 and 62M/week reported; pricing changes possible, upstream route-specific. |
-| [Enclave42](../../registry/providers/enclave42.json) | confidential | discovery only | Attested encrypted inference lead. |
+| [Enclave42](../../registry/providers/enclave42.json) | confidential | documentary observations | Attested encrypted inference lead. |
 | [Fireworks](../../registry/providers/fireworks.json) | hosted | documentary observations | ZDR supported endpoint lead. |
-| [FreeInference](../../registry/providers/freeinference.json) | research | discovery only | Reported academic free inference; verify eligibility and data use. |
-| [Hetzner](../../registry/providers/hetzner.json) | infrastructure | discovery only | Germany; verify actual inference product. |
+| [FreeInference](../../registry/providers/freeinference.json) | research | documentary observations | Reported academic free inference; verify eligibility and data use. |
+| [Hetzner](../../registry/providers/hetzner.json) | infrastructure | documentary observations | Germany; verify actual inference product. |
 | [Inference.net](../../registry/providers/inference-net.json) | subscription | documentary observations | Reported queued inference after quota, hosted ZDR. |
-| [Infomaniak](../../registry/providers/infomaniak.json) | regional | discovery only | Reported 1M welcome credits, Swiss processing. |
-| [IONOS](../../registry/providers/ionos.json) | regional | discovery only | Germany; AI Model Hub ZDR lead. |
+| [Infomaniak](../../registry/providers/infomaniak.json) | regional | documentary observations | Reported 1M welcome credits, Swiss processing. |
+| [IONOS](../../registry/providers/ionos.json) | regional | documentary observations | Germany; AI Model Hub ZDR lead. |
 | [Kilo](../../registry/providers/kilo.json) | gateway | documentary observations | Provider-independent coding harness. |
 | [Kimi](../../registry/providers/kimi.json) | model-lab | discovery only | Reported $19. |
 | [Malibu](../../registry/providers/malibu.json) | distributed | documentary observations | Reported $9/$19/$49/$149 deposits; Flash estimated 354M/823M/2.12B/6.45B tokens at 90:10 input:output; TEE rates unverified. Starter $0.016/$0.110 and Builder $0.014/$0.105 per M input/output reported. |
-| [Maple](../../registry/providers/maple.json) | confidential | discovery only | Private inference lead. |
+| [Maple](../../registry/providers/maple.json) | confidential | documentary observations | Private inference lead. |
 | [Merry Shipmas](../../registry/providers/merry-shipmas.json) | grant | documentary observations | Reported hackathon API credits; not inference provider. |
 | [Xiaomi MiMo](../../registry/providers/mimo.json) | model-lab | discovery only | Reported $6 coding token plan; autonomous noncoding restrictions. |
-| [MiniMax](../../registry/providers/minimax.json) | model-lab | discovery only | Reported $22. |
+| [MiniMax](../../registry/providers/minimax.json) | model-lab | documentary observations | Reported $22. |
 | [NanoGPT](../../registry/providers/nanogpt.json) | gateway | documentary observations | Reported $12/month, selectable ZDR/TEE. |
 | [NEAR AI](../../registry/providers/near.json) | confidential | documentary observations | TEE/incognito routing lead. |
 | [Nebius Token Factory](../../registry/providers/nebius.json) | hosted | documentary observations | EU/US, configurable ZDR reported. |
-| [Neuralwatt](../../registry/providers/neuralwatt.json) | hosted | discovery only | Energy-priced inference, $20 subscription reported; cache and no-training need verification. |
-| [Nodion](../../registry/providers/nodion.json) | subscription | discovery only | Reported EUR20/month and enforceable ZDR. |
+| [Neuralwatt](../../registry/providers/neuralwatt.json) | hosted | documentary observations | Energy-priced inference, $20 subscription reported; cache and no-training need verification. |
+| [Nodion](../../registry/providers/nodion.json) | subscription | documentary observations | Reported EUR20/month and enforceable ZDR. |
 | [Novita](../../registry/providers/novita.json) | hosted | documentary observations | Route qualification needed. |
 | [OpenDesign Go](../../registry/providers/open-design.json) | subscription | documentary observations | Reported $8 introductory month, $10 regular; Flash Eco $220, Flash $120, V4 Pro $60, M4 $60, GLM Flash $60, GPT Luna $15 allowances; route privacy unresolved. |
 | [OpenCode](../../registry/providers/opencode.json) | subscription | documentary observations | Go $10, Plus $40; annual discount up to 10%; shared model allowances; privacy model-dependent. |
 | [OpenKodo](../../registry/providers/openkodo.json) | subscription | documentary observations | Lite $4.99, Go $9.90, Pro $19.90; prior sweep reported 16.7% annual discount and 16.6%/25% short/weekly quota; verify current billing. |
 | [OpenRouter](../../registry/providers/openrouter.json) | gateway | documentary observations | Configurable ZDR; investigate safety retention exceptions, November removal of 125 endpoints and fallback controls. |
-| [OVHcloud](../../registry/providers/ovhcloud.json) | regional | discovery only | France; AI Endpoints ZDR lead. |
+| [OVHcloud](../../registry/providers/ovhcloud.json) | regional | documentary observations | France; AI Endpoints ZDR lead. |
 | [Ozore](../../registry/providers/ozore.json) | subscription | documentary observations | Reported $10; Privacy Pack for ZDR. |
-| [Packet.ai](../../registry/providers/packet.json) | hosted | discovery only | Reported temporary free inference until Dec 16. |
+| [Packet.ai](../../registry/providers/packet.json) | hosted | documentary observations | Reported temporary free inference until Dec 16. |
 | [Parasail](../../registry/providers/parasail.json) | distributed | documentary observations | Route qualification needed. |
-| [Phala](../../registry/providers/phala.json) | confidential | discovery only | Confidential infrastructure lead. |
+| [Phala](../../registry/providers/phala.json) | confidential | documentary observations | Confidential infrastructure lead. |
 | [Phoenix Grove](../../registry/providers/phoenix-grove.json) | subscription | documentary observations | Reported $4, bankable allowance; retention exceptions. |
 | [Pi](../../registry/providers/pi.json) | harness | documentary observations | Provider-independent harness lead; official locator unresolved. |
-| [PPQ.AI](../../registry/providers/ppq.json) | gateway | discovery only | Attested aggregation lead. |
+| [PPQ.AI](../../registry/providers/ppq.json) | gateway | documentary observations | Attested aggregation lead. |
 | [Prem AI](../../registry/providers/prem.json) | confidential | documentary observations | Confidential GPU lead. |
 | [Private Inference](../../registry/providers/private-inference.json) | confidential | documentary observations | Standard/ZDR/enclave tier lead. |
 | [Privatemode](../../registry/providers/privatemode.json) | confidential | documentary observations | European confidential inference lead. |
-| [QwenCloud / Alibaba Cloud](../../registry/providers/qwencloud.json) | model-lab | discovery only | Reported $8; Qwen family. |
-| [Redpill](../../registry/providers/redpill.json) | confidential | discovery only | Confidential aggregation lead. |
-| [Regolo](../../registry/providers/regolo.json) | regional | discovery only | Italy, declared ZDR reported. |
-| [RightNow AI](../../registry/providers/rightnow.json) | hosted | discovery only | Reported $1 credit; default ZDR on open models needs review. |
+| [QwenCloud / Alibaba Cloud](../../registry/providers/qwencloud.json) | model-lab | documentary observations | Reported $8; Qwen family. |
+| [Redpill](../../registry/providers/redpill.json) | confidential | documentary observations | Confidential aggregation lead. |
+| [Regolo](../../registry/providers/regolo.json) | regional | documentary observations | Italy, declared ZDR reported. |
+| [RightNow AI](../../registry/providers/rightnow.json) | hosted | documentary observations | Reported $1 credit; default ZDR on open models needs review. |
 | [Sail Research](../../registry/providers/sail.json) | hosted | documentary observations | Reported $5 monthly free credit; agent workloads, API ZDR/no training to verify. |
-| [Scaleway](../../registry/providers/scaleway.json) | regional | discovery only | France; ZDR reported on supported routes. |
-| [SiliconFlow](../../registry/providers/siliconflow.json) | hosted | discovery only | Reported upcoming Xing4.1 preview promotion. |
+| [Scaleway](../../registry/providers/scaleway.json) | regional | documentary observations | France; ZDR reported on supported routes. |
+| [SiliconFlow](../../registry/providers/siliconflow.json) | hosted | documentary observations | Reported upcoming Xing4.1 preview promotion. |
 | [Silk Compute](../../registry/providers/silk-compute.json) | subscription | documentary observations | Reported $10 and declared ZDR/no training. |
-| [STACKIT](../../registry/providers/stackit.json) | regional | discovery only | Germany, endpoint-specific. |
+| [STACKIT](../../registry/providers/stackit.json) | regional | documentary observations | Germany, endpoint-specific. |
 | [Standard Compute](../../registry/providers/standard-compute.json) | subscription | documentary observations | Reported $19; no short or weekly caps; configurable ZDR. |
-| [StepFun](../../registry/providers/stepfun.json) | model-lab | discovery only | Reported $9.99, 1.6B weighted credits and no temporal windows. |
-| [Synap402](../../registry/providers/synap402.json) | gateway | discovery only | Request micropayments; reported ZDR. |
+| [StepFun](../../registry/providers/stepfun.json) | model-lab | documentary observations | Reported $9.99, 1.6B weighted credits and no temporal windows. |
+| [Synap402](../../registry/providers/synap402.json) | gateway | documentary observations | Request micropayments; reported ZDR. |
 | [Synthetic](../../registry/providers/synthetic.json) | subscription | documentary observations | Reported $9/$30/$90/$300; weekly allowance; Infinite Mode on higher tiers; verify detailed terms. |
 | [Tinfoil](../../registry/providers/tinfoil.json) | confidential | documentary observations | Attested CPU/GPU enclave lead. |
 | [Together AI](../../registry/providers/together.json) | hosted | documentary observations | ZDR controls lead. |
-| [Venice](../../registry/providers/venice.json) | gateway | discovery only | Model-specific encrypted routes lead. |
+| [Venice](../../registry/providers/venice.json) | gateway | documentary observations | Model-specific encrypted routes lead. |
 | [Vercel AI Gateway](../../registry/providers/vercel.json) | gateway | documentary observations | PAYG, configurable privacy; promotional models. |
-| [Verda](../../registry/providers/verda.json) | regional | discovery only | Finland, confidential options; GLM-5.4 discount reported. |
+| [Verda](../../registry/providers/verda.json) | regional | documentary observations | Finland, confidential options; GLM-5.4 discount reported. |
 | [Vora Compute](../../registry/providers/vora.json) | subscription | documentary observations | EUR9.90 first-year launch, reported EUR99 yearly; Qwen4 35B-A3B, 4 concurrent, 1M context reported. |
 | [Z.ai](../../registry/providers/zai.json) | model-lab | discovery only | Reported $18 entry; December promotion not verified. |
-| [ZenMux](../../registry/providers/zenmux.json) | gateway | discovery only | Reported $20. |
+| [ZenMux](../../registry/providers/zenmux.json) | gateway | documentary observations | Reported $20. |
