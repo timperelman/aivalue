@@ -55,6 +55,18 @@ export function decide(records,spec,measurements=[]){
     const cost=meteredCost(a.metrics,w,a.currency);
     if(cost){const cached=(w.cached_input_tokens??0)+(w.cache_write_tokens??0)>0;const key=cached?"workload.metered_text_cost":"workload.uncached_text_cost";put(key,cost.value,a.currency,{formula:"sum(disjoint token volumes * documented component rates)/1e6",exact_decimal:cost.exact,source:source(a,"plan"),workload:w,excludes:"tax, deposit, tool fees, retries, verification"});}
    }
+   if(w&&a&&r){
+ const cap=m["plan.metric.monthly_credits"];
+ if(cap?.unit==="credit/month"&&cap.basis&&Number.isSafeInteger(cap.value)&&cap.value>=0){
+  const demand=creditDemand(m,w,cap.basis);
+  if(demand!==null){
+   const fit=demand<=BigInt(cap.value)*2n;
+   const origin={kind:"documentary_credit_estimate",formula:"sum(disjoint token volumes * published regular credits/token)",exact_half_credits:demand.toString(),inputs:["credit_input_per_token","credit_cached_input_per_token","credit_output_per_token"].map(k=>m["link.metric."+k]?.origin??null),capacity:cap.origin,excludes:"other usage, discounts, tools, entitlement and account balance"};
+   if(demand<=BigInt(Number.MAX_SAFE_INTEGER))put("workload.subscription_credits",Number(demand)/2,"credit",origin,cap.basis);
+   put("workload.included_credit_fit",fit,"boolean",origin,cap.basis);
+  }
+ }
+}
    if(a&&r){const groups=measurements.filter(g=>g.provider_id===p.id&&g.plan_id===a.id&&g.route_id===r.id&&g.model===r.model);const requested=[...require,...objectives].filter(x=>x.key.startsWith("measurement."));const bases=[...new Set(requested.map(x=>x.basis).filter(Boolean))];const matches=groups.filter(g=>bases.length===0||bases.length===1&&g.basis===bases[0]);if(matches.length===1){const g=matches[0],origin={kind:"contributed_measurements",basis:g.basis,receipts:g.receipts,attempts:g.attempts,accepted:g.accepted,acceptance_wilson_95:g.acceptance_wilson_95};put("measurement.cost_per_accepted",g.cost_per_accepted,g.currency+"/accepted_task",origin,g.basis);put("measurement.acceptance_fraction",g.acceptance_fraction,"fraction",origin,g.basis);put("measurement.effective_output_tokens_per_second",g.effective_output_tokens_per_second,"token/s",origin,g.basis);put("measurement.human_ms",g.human_ms,"ms",origin,g.basis);}}
    const unknown=[],failed=[];
    if(o&&o.effective_until==null)unknown.push({key:"offer.effective_until",reason:"expiry_unconfirmed; recheck offer availability"});
@@ -103,4 +115,15 @@ export function meteredCost(metrics,w,currency){
  let total=0n;
  for(const [key,rate] of components){const n=w[key]??0;if(n===0)continue;const r=metrics[rate];if(!r||r.unit!==currency+"/Mtoken"||typeof r.value!=="number"||!Number.isFinite(r.value)||r.value<0)return null;const s=String(r.value);if(!/^\d+(\.\d{1,12})?$/.test(s))return null;const [a,b=""]=s.split(".");total+=BigInt(n)*(BigInt(a)*1000000000000n+BigInt(b.padEnd(12,"0")))}
  const scale=1000000000000000000n;const str=(total/scale).toString()+"."+(total%scale).toString().padStart(18,"0");const numeric=Number(str);return Number.isFinite(numeric)?{exact:str.replace(/0+$/,"").replace(/\.$/,""),value:numeric}:null;
+}
+
+export function creditDemand(metrics,w,basis){
+ if(!w||!basis||(w.cache_write_tokens??0)!==0)return null;
+ let total=0n;
+ for(const [tokens,key] of [["input_tokens","credit_input_per_token"],["cached_input_tokens","credit_cached_input_per_token"],["output_tokens","credit_output_per_token"]]){
+  const n=w[tokens]??0;if(!Number.isSafeInteger(n)||n<0)return null;if(n===0)continue;
+  const m=metrics["link.metric."+key];if(!m||m.basis!==basis||m.unit!=="credit/token"||typeof m.value!=="number"||!Number.isSafeInteger(m.value*2)||m.value<0)return null;
+  total+=BigInt(n)*BigInt(m.value*2);
+ }
+ return total;
 }

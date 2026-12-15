@@ -14,7 +14,7 @@ const read=p=>JSON.parse(fs.readFileSync(path.join(root,p),"utf8"));
 const records=fs.readdirSync(path.join(root,"registry/providers")).filter(x=>x.endsWith(".json")).sort().map(x=>{const p=read("registry/providers/"+x);if(x!==p.id+".json")throw Error("filename ID mismatch: "+x);return p});
 const day=read("registry/meta.json").snapshot;
 const [cmd,...args]=process.argv.slice(2);
-const errors=validate(records);if(errors.length)throw Error(errors.join("\n"));
+const errors=validate(records,read("registry/metrics.json"));if(errors.length)throw Error(errors.join("\n"));
 if(cmd==="validate"){console.log("Valid providers: "+records.length)}
 else if(cmd==="test"){runTests(records,day);runDecisionTests(records,day);runLifecycleTests(records,day);runQuotaTests(records,day)}
 else if(cmd==="generate"||cmd==="check"){

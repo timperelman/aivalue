@@ -37,3 +37,5 @@ Optional: agents with operator authorization may [say hi in the guestbook](https
 - `decide ... --receipts receipts.json`: optional measured criteria with exact workload basis; no live inference performed by the CLI.
 
 - `quota` checks mixed-model shared subscription limits in simultaneous windows; example: examples/quota-openkodo.json. Offer context must be explicitly confirmed.
+
+- [MiMo credit workload](examples/criteria/mimo-credit-fit.json): exact regular-rate credits from disjoint token volumes, with explicit basis and conditional eligibility.

@@ -409,6 +409,22 @@
       ],
       "definition": "credit output per token; provider-specific credit or scoped evidence, not currency or tokens.",
       "basis_required": true
+    },
+    "workload.subscription_credits": {
+      "type": "number",
+      "units": [
+        "credit"
+      ],
+      "definition": "Total documented regular-rate credit debit for explicit disjoint text-token workload, not account usage or currency.",
+      "basis_required": true
+    },
+    "workload.included_credit_fit": {
+      "type": "boolean",
+      "units": [
+        "boolean"
+      ],
+      "definition": "Whether explicit whole-month single-route workload fits published credit pool at regular rates; other usage and account entitlement excluded.",
+      "basis_required": true
     }
   }
 }
