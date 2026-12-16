@@ -1,0 +1,75 @@
+{
+  "source_commit": "9c8faf6762439e2fad48fac171919ae9b11500e8",
+  "source_tree": "5a884b93431cb88e174dcb15696182320a8eab3a",
+  "as_of": "2026-12-15",
+  "status": "PARTIAL_NOT_TERMINALLY_ACCEPTED",
+  "coverage": {
+    "catalogue": 73,
+    "documentary": 73,
+    "linked_providers": 25,
+    "plans": 96,
+    "routes": 136,
+    "offers": 10
+  },
+  "native": {
+    "node": "v22.16.0",
+    "exit": 0,
+    "suite_assertions": 92,
+    "duplicate_guard": "PASS",
+    "verifier_commands": 19,
+    "local_replay_commit": "2418fa84d9ce74b9d9189372a7491f015852bfc8",
+    "local_replay_tree": "a62805dfc5d63ef6e176b39cf792e61e8089faf1",
+    "log_sha256": "9b6cecfb1fe7435795b8f4618f1f26952c30b23847dc9ff10e1b00debb9bb25b",
+    "changed_functional_blobs_matched": 20,
+    "scope": "Native replay on prior authenticated source plus exact changed functional blobs; historical documentation differs, not identical full tree."
+  },
+  "semantic_changes": {
+    "added": 32,
+    "corrected": 6,
+    "total": 38
+  },
+  "observed_consumers": {
+    "malibu": {
+      "workload": {
+        "period": "30d",
+        "input_tokens": 100000000,
+        "cached_input_tokens": 1000000000,
+        "output_tokens": 100000000
+      },
+      "documentary_payg_USD": 27.7,
+      "documentary_flat_fee_USD": 25,
+      "weighted_units": 137500000
+    },
+    "nanogpt": {
+      "period": "week",
+      "model": "MiniMax M4",
+      "input_tokens": 20000000,
+      "cached_input_tokens": 10000000,
+      "output_tokens": 100000000,
+      "weighted_units": 60000000,
+      "fit": true
+    },
+    "cql": {
+      "cache_rate_conflict": true,
+      "uncached_workload_1M_each_CAD": 0.84,
+      "cache_cost": "undetermined"
+    }
+  },
+  "limitations": [
+    "Four provider reviews are public source observations, not billing or API measurements.",
+    "No raw HTTP byte digests obtained; source refresh is manual and semantic.",
+    "No proof of current account/seat availability, prior balance, deposit tier cache discount or complete overflow cost.",
+    "Other catalogue links, operational privacy and rights, full market and independent consumer acceptance remain open."
+  ],
+  "task_deltas": {
+    "AV-03": "PARTIAL: provenance of overlapping tariff claims retained",
+    "AV-04": "PARTIAL: three further providers linked; 35 new plan/model links",
+    "AV-05": "PARTIAL: exact Malibu TEE and standard rates separated",
+    "AV-08": "PARTIAL: explicit-period exact weighted budget fit and charge comparison implemented",
+    "AV-09": "PARTIAL: conflict evidence directs source review",
+    "AV-10": "PARTIAL: native documented charge comparison between PAYG and period fee",
+    "AV-11": "PARTIAL: actual four-provider public source review, conflict-specific priorities; no raw byte digest",
+    "AV-12": "IMPLEMENTED_NATIVE_VERIFIED: 38 semantic events on actual revision delta",
+    "AV-20": "PARTIAL: combined native acceptance passes; factual and independent consumer gates remain"
+  }
+}
