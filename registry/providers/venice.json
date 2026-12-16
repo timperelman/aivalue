@@ -16,10 +16,168 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Private/anonymized model product"
+    },
+    {
+      "id": "privacy-policy",
+      "url": "https://venice.ai/legal/privacy-policy",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Prompts and outputs; model providers: Private versus Anonymized; legal disclosure exceptions"
+    },
+    {
+      "id": "glm-5-3-flash-model",
+      "url": "https://venice.ai/models/z-ai-glm-5-3-flash",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Model API, pricing and privacy classification"
+    },
+    {
+      "id": "qwen4-35b-a3b-model",
+      "url": "https://venice.ai/models/qwen-4-35b-a3b",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Model API, pricing and privacy classification"
+    },
+    {
+      "id": "minimax-m4-model",
+      "url": "https://venice.ai/models/minimax-m4",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Model API, pricing and privacy classification"
     }
   ],
-  "plans": [],
-  "routes": [],
+  "plans": [
+    {
+      "id": "glm-5-3-flash-payg",
+      "source": "glm-5-3-flash-model",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Private classification, corroborated by privacy-policy source: provider declaration for prompts/outputs, not attestation; metadata/legal exceptions and cache/automated-use rights unresolved. GLM September promotion not applied.",
+      "route_ids": [
+        "glm-5-3-flash"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.03,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.5,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "qwen4-35b-a3b-payg",
+      "source": "qwen4-35b-a3b-model",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Private classification, corroborated by privacy-policy source: provider declaration for prompts/outputs, not attestation; metadata/legal exceptions and cache/automated-use rights unresolved. GLM September promotion not applied.",
+      "route_ids": [
+        "qwen4-35b-a3b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.1,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "minimax-m4-payg",
+      "source": "minimax-m4-model",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Anonymized classification only: downstream provider may retain or use content under its policies; no end-to-end ZDR established.",
+      "route_ids": [
+        "minimax-m4"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 1,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.06,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 3.88,
+          "unit": "USD/Mtoken"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "glm-5-3-flash",
+      "source": "glm-5-3-flash-model",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "GLM 5.3 Flash",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Private classification, corroborated by privacy-policy source: provider declaration for prompts/outputs, not attestation; metadata/legal exceptions and cache/automated-use rights unresolved. GLM September promotion not applied.",
+      "effective_until": null
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "source": "qwen4-35b-a3b-model",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "Qwen 4 35B A3B",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Private classification, corroborated by privacy-policy source: provider declaration for prompts/outputs, not attestation; metadata/legal exceptions and cache/automated-use rights unresolved. GLM September promotion not applied.",
+      "effective_until": null
+    },
+    {
+      "id": "minimax-m4",
+      "source": "minimax-m4-model",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "MiniMax M4",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Anonymized classification only: downstream provider may retain or use content under its policies; no end-to-end ZDR established.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
   "observations": [
     {

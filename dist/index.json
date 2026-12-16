@@ -175,11 +175,20 @@
       "category": "hosted",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/deepinfra.json",
-      "documentary_sources": 1,
+      "documentary_sources": 2,
       "models": [
-        "Provider-hosted API models (specific model unresolved)"
+        "DeepSeek V4 Flash 0731",
+        "DeepSeek V4 Pro 0813",
+        "DeepSeek V4.1 Flash",
+        "DeepSeek V4.1 Flash 1017",
+        "DeepSeek V4.1 Flash 1214",
+        "GLM 5.3",
+        "GLM 5.3 Flash",
+        "Kimi K3.1 Pro",
+        "Provider-hosted API models (specific model unresolved)",
+        "Qwen 4 35B A3B"
       ],
-      "linked_plans": 0
+      "linked_plans": 9
     },
     {
       "id": "devpass",
@@ -435,11 +444,11 @@
       "category": "hosted",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/novita.json",
-      "documentary_sources": 2,
+      "documentary_sources": 3,
       "models": [
-        "MiniMax M3.1 Flash"
+        "GLM 5.3 Flash"
       ],
-      "linked_plans": 0
+      "linked_plans": 1
     },
     {
       "id": "open-design",
@@ -842,9 +851,13 @@
       "category": "gateway",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/venice.json",
-      "documentary_sources": 1,
-      "models": [],
-      "linked_plans": 0
+      "documentary_sources": 5,
+      "models": [
+        "GLM 5.3 Flash",
+        "MiniMax M4",
+        "Qwen 4 35B A3B"
+      ],
+      "linked_plans": 3
     },
     {
       "id": "vercel",
