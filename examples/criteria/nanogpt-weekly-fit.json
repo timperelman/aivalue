@@ -1,0 +1,34 @@
+{
+  "as_of": "2026-12-15",
+  "scope": "linked",
+  "provider_ids": [
+    "nanogpt"
+  ],
+  "workload": {
+    "period": "week",
+    "input_tokens": 20000000,
+    "cached_input_tokens": 10000000,
+    "output_tokens": 100000000
+  },
+  "require": [
+    {
+      "key": "route.model",
+      "op": "eq",
+      "value": "MiniMax M4",
+      "unit": "category"
+    },
+    {
+      "key": "workload.included_budget_fit",
+      "op": "eq",
+      "value": true,
+      "unit": "boolean"
+    }
+  ],
+  "objectives": [
+    {
+      "key": "plan.price",
+      "direction": "min",
+      "unit": "USD/month"
+    }
+  ]
+}

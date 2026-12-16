@@ -1,0 +1,28 @@
+{
+  "as_of": "2026-12-15",
+  "scope": "linked",
+  "provider_ids": [
+    "malibu"
+  ],
+  "workload": {
+    "period": "30d",
+    "input_tokens": 100000000,
+    "cached_input_tokens": 1000000000,
+    "output_tokens": 100000000
+  },
+  "require": [
+    {
+      "key": "route.model",
+      "op": "eq",
+      "value": "DeepSeek V4.1 Flash",
+      "unit": "category"
+    }
+  ],
+  "objectives": [
+    {
+      "key": "workload.text_charge",
+      "direction": "min",
+      "unit": "USD"
+    }
+  ]
+}

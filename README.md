@@ -58,3 +58,5 @@ Measured evidence can be supplied to `decide` using `--receipts`; see [evaluatio
 Updated verified snapshot: [quota and credit-feasibility release](docs/releases/2026-12-15-9427f49.json) (73 documentary catalogue entries, conditional decisions; native CLI acceptance still pending).
 
 Native CLI verification: [observed receipt](docs/releases/2026-12-15-973f500-native.json). Exact source passed in Node 22 and Node 24; the earlier native-execution blocker is superseded. Remaining evidence and consumer acceptance are tracked in issue #5.
+
+Latest [weighted-workload and source-conflict receipt](docs/releases/2026-12-15-9c8faf6-weighted.json): 25 linked providers, 96 plans and 136 routes. `node scripts/registry.mjs decide examples/criteria/malibu-period-cost.json` compares a matching-period fee to metered text usage; no implied account eligibility.

@@ -2,10 +2,10 @@ import {validDate,decide,freshForDecision} from "./decision.mjs";
 export function dueSources(records,asOf,spec){
  if(!validDate(asOf))throw Error("Invalid as-of");
  const gaps=spec?decide(records,{...spec,as_of:asOf}).gaps:[];
- const priority=new Map();for(const g of gaps){const n=g.priority==="eligibility"?0:g.priority==="objective"?1:2;priority.set(g.provider_id,Math.min(priority.get(g.provider_id)??3,n))}
+ const priority=new Map(),exact=new Map();for(const g of gaps){const n=g.frontier_relevance==="dominated_if_eligible"?3:g.priority==="eligibility"?0:g.priority==="objective"?1:2;priority.set(g.provider_id,Math.min(priority.get(g.provider_id)??3,n));for(const c of g.conflicting_claims??[]){if(c.origin?.url){const k=g.provider_id+"\0"+c.origin.url;exact.set(k,Math.min(exact.get(k)??3,n));}}}
  const results=[];
  for(const p of records){if(spec?.provider_ids&&!spec.provider_ids.includes(p.id))continue;if(p.decision_scope==="non_inference_catalogue"&&spec?.scope!=="offer")continue;
-  for(const s of p.sources){const cs=[...p.plans,...p.routes,...p.offers,...p.observations,...p.plans.flatMap(a=>a.route_metrics||[])].filter(c=>c.source===s.id);const due=cs.filter(c=>c.observed_at<=asOf&&c.review_after<=asOf);if(due.length||priority.has(p.id))results.push({provider_id:p.id,source_id:s.id,url:s.url,locator:s.locator,priority:priority.get(p.id)??3,reason:due.length?"review_due":"decision_gap",claims:due.map(c=>c.id),observed_at:s.observed_at})}
+  for(const s of p.sources){const cs=[...p.plans,...p.routes,...p.offers,...p.observations,...p.plans.flatMap(a=>a.route_metrics||[])].filter(c=>c.source===s.id);const due=cs.filter(c=>c.observed_at<=asOf&&c.review_after<=asOf);if(due.length||priority.has(p.id))results.push({provider_id:p.id,source_id:s.id,url:s.url,locator:s.locator,priority:exact.get(p.id+"\0"+s.url)??Math.min(3,(priority.get(p.id)??3)+1),reason:exact.has(p.id+"\0"+s.url)?"conflicting_claim":due.length?"review_due":"decision_gap",claims:due.map(c=>c.id),observed_at:s.observed_at})}
   if(!p.sources.length&&p.website)results.push({provider_id:p.id,source_id:null,url:p.website,locator:null,priority:priority.get(p.id)??3,reason:"unverified_discovery",claims:[],observed_at:null});
  }
  return results.sort((a,b)=>a.priority-b.priority||a.provider_id.localeCompare(b.provider_id)||String(a.source_id).localeCompare(String(b.source_id)));

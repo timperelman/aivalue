@@ -35,3 +35,15 @@ export function creditDemand(metrics,w,basis){
  }
  return total;
 }
+
+export function weightedBudget(metrics,w){
+ const cap=metrics['plan.metric.included_units'];
+ if(!cap||cap.unit!=='quota_unit/'+w.period||!cap.basis||!Number.isSafeInteger(cap.value)||cap.value<0)return null;
+ const scale=1000000000000n;let debit=0n;const inputs=[];
+ for(const [field,key] of [['input_tokens','input'],['cached_input_tokens','cached_input'],['output_tokens','output'],['cache_write_tokens','cache_write']]){
+  const n=w[field]??0;if(!Number.isSafeInteger(n)||n<0)return null;if(!n)continue;
+  const m=metrics['link.metric.quota_'+key+'_per_token'];if(!m||m.basis!==cap.basis||m.unit!=='quota_unit/token'||typeof m.value!=='number'||!Number.isFinite(m.value)||m.value<0)return null;
+  const s=String(m.value);if(!/^\d+(\.\d{1,12})?$/.test(s))return null;const [a,b='']=s.split('.');debit+=BigInt(n)*(BigInt(a)*scale+BigInt(b.padEnd(12,'0')));inputs.push(m.origin);
+ }
+ const exact=(debit/scale).toString()+'.'+(debit%scale).toString().padStart(12,'0');return {fit:debit<=BigInt(cap.value)*scale,origin:{kind:'documentary_weighted_budget',period:w.period,basis:cap.basis,exact_units:exact.replace(/0+$/,'').replace(/\.$/,''),capacity:cap.origin,inputs,excludes:'prior usage, other modalities, rate limits and account eligibility'}};
+}

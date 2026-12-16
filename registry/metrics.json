@@ -425,6 +425,70 @@
       ],
       "definition": "Whether explicit whole-month single-route workload fits published credit pool at regular rates; other usage and account entitlement excluded.",
       "basis_required": true
+    },
+    "plan.metric.included_units": {
+      "type": "number",
+      "units": [
+        "quota_unit/week",
+        "quota_unit/30d"
+      ],
+      "definition": "Included weighted budget for explicitly stated complete window.",
+      "basis_required": true
+    },
+    "link.metric.quota_input_per_token": {
+      "type": "number",
+      "units": [
+        "quota_unit/token"
+      ],
+      "definition": "Documented debit factor per disjoint token class.",
+      "basis_required": true
+    },
+    "link.metric.quota_cached_input_per_token": {
+      "type": "number",
+      "units": [
+        "quota_unit/token"
+      ],
+      "definition": "Documented debit factor per disjoint token class.",
+      "basis_required": true
+    },
+    "link.metric.quota_output_per_token": {
+      "type": "number",
+      "units": [
+        "quota_unit/token"
+      ],
+      "definition": "Documented debit factor per disjoint token class.",
+      "basis_required": true
+    },
+    "link.metric.cached_input_rate": {
+      "type": "number",
+      "units": [
+        "CAD/Mtoken"
+      ],
+      "definition": "Scoped cache-read rate, including unresolved overlapping claims.",
+      "basis_required": false
+    },
+    "link.metric.cache_write_rate": {
+      "type": "number",
+      "units": [
+        "CAD/Mtoken"
+      ],
+      "definition": "Scoped cache-write rate, including unresolved overlapping claims.",
+      "basis_required": false
+    },
+    "workload.included_budget_fit": {
+      "type": "boolean",
+      "units": [
+        "boolean"
+      ],
+      "definition": "Explicit whole-window single-model workload fits included documented budget, excluding prior usage and operational entitlement.",
+      "basis_required": false
+    },
+    "workload.text_charge": {
+      "type": "number",
+      "units": [
+        "currency"
+      ],
+      "definition": "Documented token charge or full matching-period subscription fee if workload fits; excludes account eligibility, ancillary fees and overflow."
     }
   }
 }
