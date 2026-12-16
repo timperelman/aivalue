@@ -60,3 +60,7 @@ Updated verified snapshot: [quota and credit-feasibility release](docs/releases/
 Native CLI verification: [observed receipt](docs/releases/2026-12-15-973f500-native.json). Exact source passed in Node 22 and Node 24; the earlier native-execution blocker is superseded. Remaining evidence and consumer acceptance are tracked in issue #5.
 
 Latest [weighted-workload and source-conflict receipt](docs/releases/2026-12-15-9c8faf6-weighted.json): 25 linked providers, 96 plans and 136 routes. `node scripts/registry.mjs decide examples/criteria/malibu-period-cost.json` compares a matching-period fee to metered text usage; no implied account eligibility.
+
+### Bounded source refresh (manual evidence path)
+
+Run `node scripts/registry.mjs due 2026-12-16 examples/venice-cache-heavy.json` to identify evidence gaps, then retrieve explicitly approved public sources by a permitted method. Record results using `examples/refresh-2026-12-16.json` as the manifest format. Run `node scripts/refresh.mjs examples/refresh-2026-12-16.json` to classify retrieval receipts. Raw bytes are optional; absent bytes mean `retrieved_uncompared`, not unchanged. An unchanged digest permits reuse only of already reviewed evidence. No automatic claim promotion, network request or registry write occurs. Review scoped claims, edit canonical records, regenerate, and run the native suite. Consume with `node scripts/registry.mjs decide examples/venice-cache-heavy.json`. This is documentary comparison, not operational admission.

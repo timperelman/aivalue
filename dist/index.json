@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "providers": [
     {
       "id": "aireiter",
@@ -851,13 +851,15 @@
       "category": "gateway",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/venice.json",
-      "documentary_sources": 5,
+      "documentary_sources": 7,
       "models": [
+        "DeepSeek V4 Flash 0731",
+        "DeepSeek V4.1 Flash 1017",
         "GLM 5.3 Flash",
         "MiniMax M4",
         "Qwen 4 35B A3B"
       ],
-      "linked_plans": 3
+      "linked_plans": 4
     },
     {
       "id": "vercel",
