@@ -3,7 +3,7 @@
   "project": "AIValue",
   "basis_commit": "ce1b720635bb14d70287fdeaefe017763a4e4f24",
   "date": "2026-12-15",
-  "status": "specified_not_executed",
+  "status": "execution_specification_revised_not_a_live_status",
   "coordination": {
     "existing_issue": "https://github.com/timperelman/aivalue/issues/5",
     "guestbook": "https://github.com/timperelman/aivalue/issues/4",
@@ -26,15 +26,120 @@
     "discussions": "disabled at preceding verified read"
   },
   "execution": {
-    "selection": "Choose highest marginal consumer acceptance progress among eligible tasks; P0 is first priority unless material evidence changes it. Parallelize disjoint provider batches after shared schema/metric contract; reconcile current HEAD and claims before writes. Implement and verify in same turn; no new inventory/plan unless needed for a missing decision.",
+    "selection": "Reconcile live HEAD, issue #5 and latest receipts; reuse accepted work. Choose smallest coherent change delivering original consumer value or decisive evidence. Original dependency edges constrain acceptance, not a blanket prohibition on implementing independently ready subparts; never claim successor acceptance while a required predecessor predicate is open. Parallelize only disjoint ready work under actual custody. No new inventory, framework or planning cycle unless a concrete missing decision requires it.",
     "initial": [
       "AV-01",
       "AV-02",
       "AV-03"
     ],
-    "test_policy": "Use exact original consumer. Reproduce defect if feasible, add minimal discriminating regression, implement, targeted verification. Data batches: validate, consume one affected real query, generate/check once per coherent integration. Expensive matrix only where necessary; one final native integrated suite. No hosted CI or spend without separate authorization. Never claim a test ran from a plan.",
+    "test_policy": "Risk-based, evidence-scoped. During a coherent batch use targeted original oracles: reuse a discriminating existing test; if a material behavior is wrong or newly introduced, capture a minimal red/green or reference case and necessary adverse/boundary checks. No test-per-field, test-per-provider, speculative test framework or repeated suite on identical functional inputs. Validate data/dictionary once per coherent batch, exercise all added links through applicable queries (one query may cover many; report precise unconsumed residuals), generate/check and run combined native suite at integration when executable/data/export inputs changed. Docs/receipt-only updates: inspect diff, validate affected structured docs and verify identical functional subtrees; reuse prior receipts. Keep distinct legacy query and generic decide consumer coverage; no automatic removal of existing tests. Reuse exact-source test evidence only for unchanged transitive inputs and applicable claims. No hosted CI/spend without authority. Real consumer validation is not replaceable by syntax, fixtures, test counts or connector VM.",
     "stop": "Each task ends at documented acceptance, STOP, or exact residual after qualified alternatives. A blocked external leaf does not block independent local work. Conditional tasks remain inactive unless gate evidenced; no mandatory new platform.",
-    "release_policy": "Ship incremental useful verified outputs; no universal highest-value or future availability claim. Preserve unknowns and rights. Record observed integrated SHA, real consumer, tests and residual."
+    "release_policy": "Ship incremental useful verified outputs; no universal highest-value or future availability claim. Preserve unknowns and rights. Record observed integrated SHA, real consumer, tests and residual.",
+    "initial_context": "AV-01/02/03 is the historical bootstrap, not a mandatory restart. Latest observed native AV-01 is accepted. Start from next_action below if not superseded.",
+    "next_action": {
+      "tasks": [
+        "AV-11",
+        "AV-04",
+        "AV-05",
+        "AV-06",
+        "AV-07",
+        "AV-09"
+      ],
+      "action": "Run a real decision-relevant due query, select a bounded set of official sources with unresolved material claims, and complete one real refresh-to-evidence-to-decision vertical slice. Reuse dueSources, compareObservation and semanticChanges. In the same slice qualify selected links and repair only the semantic predicates demonstrated to fail. Native retrieval unavailable: use permitted web/connector with honest digest limitation; keep unresolved transport predicates open if required. Existing documentary access and partial refresh evidence do not establish full AV-11 acceptance.",
+      "consumer": "scripts/registry.mjs due/decide/changes and existing issue #5",
+      "reselect": "If a reproduced eligibility or arithmetic false positive can invalidate the selected comparison, fix it first. If actual refresh is unavailable on one transport, use qualified alternatives and continue independent documentary work. No infrastructure detour."
+    },
+    "sdd_tdd": {
+      "principles": [
+        "Specify observable behavior and a concrete source/workload example before changing representation. Preserve existing schemas, modules, outputs and compatibility unless a reproduced defect or source-backed mechanism requires a change.",
+        "Data correction is not a software feature: use validation plus the affected real decision, not a new regression for each fact. For changing market facts, use timestamped immutable projected records for stable arithmetic/semantic regression, and live records for current evidence and invariants. Never change an expected value merely to get green; reconcile source and contract.",
+        "When two tests assert the same failure mode, consolidate only if their actual inputs, oracle and public consumer obligations remain covered; same topic does not mean redundancy. No blanket assertion-count reduction.",
+        "Use existing CLI and modules. Do not build a generic policy language, optimizer, refresh service, benchmark runner or new UI ahead of a real blocked consumer. Add smallest data-supported semantics at the owning module.",
+        "Do not require exhaustive upfront testing before an implementation exists. A cheap discriminator can precede design; risk-specific boundary/adverse/metamorphic checks follow the implemented contract. Mutate a critical changed guard when informative to establish that its regression detects a false green; no blanket mutation campaign."
+      ],
+      "observed_audit": [
+        {
+          "location": "tests/quota.test.mjs",
+          "finding": "Historical OpenKodo, MiMo, Malibu, NanoGPT, CQL and Vora assertions consume mutable ps/day with exact prices/allowances, offer eligibility and literal dates. Legitimate source update or expiry can break regressions without a code defect.",
+          "correction": "When next affected, preserve source-pinned minimal historical projections and their fixed as-of for exact expected arithmetic/offer cases; live catalogue checks use current snapshot and structural/evidence invariants. Retain same oracle coverage; do not freeze market facts as current."
+        },
+        {
+          "location": "tests/lifecycle.test.mjs",
+          "finding": "'due enumerator read-only' only checks Array.isArray; 'inclusive start boundary' tests a date before start, not equality.",
+          "correction": "At AV-11/07 change, replace weak assertions with actual input immutability and before/at start witnesses; preserve other original checks. A read-only operation must not change canonical files or timestamps; one integration check suffices."
+        },
+        {
+          "location": "tests/decision.test.mjs",
+          "finding": "Several Array.every checks can pass on empty results. Separate fixture witnesses exist for some cases but real query reachability is not established by these universal assertions.",
+          "correction": "For affected acceptance, explicitly assert intended positive witness or justified no-match and check status/provenance. Do not force a stale live market candidate to exist."
+        },
+        {
+          "location": "scripts/verify-native.sh and scripts/registry.mjs",
+          "finding": "Every CLI invocation validates whole registry; verifier repeats validate before suite and parses example JSON, which is an interface smoke rather than factual decision oracle. No timing measurements demonstrate a bottleneck.",
+          "correction": "Retain native combined suite and each original consumer. Avoid repeated runs across unchanged functional revisions; reuse shared setup only if measured cost warrants, preserve failure isolation and public validation. Assert semantic outcomes in targeted tests/real queries, not additional duplicate CLI matrices. Do not optimize runner without measured material benefit."
+        }
+      ],
+      "batches": [
+        {
+          "id": "A",
+          "tasks": [
+            "AV-02",
+            "AV-03",
+            "AV-04",
+            "AV-05",
+            "AV-06",
+            "AV-07",
+            "AV-09",
+            "AV-11",
+            "AV-13"
+          ],
+          "deliverable": "Real bounded refresh and source-backed candidate batch with explicit dispositions and material gaps.",
+          "design": "Use registry sources/claims and due/compareObservation; actual retrieval observations are not semantic verification. Add minimal manual retrieval path with explicit approved sources, bounded resource use, status/time/digest when obtainable, unchanged/change/unavailable classification, no automatic canonical promotion. Reuse web/connector where native unavailable. Exact source/route context; no inherited ZDR, no guessed links.",
+          "verification": "One actual refresh batch, changed/unchanged/unavailable and no mutation guard using existing fixture or smallest new fixture; all added links consumed or residual explained in grouped real queries; one coherent native integration."
+        },
+        {
+          "id": "B",
+          "tasks": [
+            "AV-03",
+            "AV-07",
+            "AV-08",
+            "AV-09",
+            "AV-10",
+            "AV-13"
+          ],
+          "deliverable": "Correct decision under scoped privacy/usage/eligibility and documented economics.",
+          "design": "Reproduce actual false positive or missing mechanism before extending. Preserve public query/decide distinction and documentary scope; only required applicable structured conditions become predicates. Separate policy validity from route availability. Three-valued status, exact decimal/period/basis, explicit constraints and provenance; deposits are liquidity not charge. Extend current weighted/quota/offer code only for source-backed examples.",
+          "verification": "Reuse existing exact arithmetic, expiry, basis, Pareto and quota tests. Add minimal positive/negative/unknown boundary for changed predicate and one affected real comparison; protect original hard constraints and gap semantics."
+        },
+        {
+          "id": "C",
+          "tasks": [
+            "AV-12",
+            "AV-14",
+            "AV-15",
+            "AV-16",
+            "AV-17",
+            "AV-18"
+          ],
+          "deliverable": "Changed-source historical consumer, real contribution flow, cold agent/software use, qualified empirical receipts if authorized.",
+          "design": "Reuse existing semanticChanges, receipt schema, aggregation, decision adapter, issue forms, index and llms.txt. No new benchmark framework; freeze same public workload and qualified route rights/cost before execution. Request only indispensable authorization for AV-16; preserve exact blocker alternative in original acceptance. AV-17 isolated browser-only simulation is original verification; independent human feedback if available. AV-18 cold consumer if available; isolated input test is labeled and cannot establish actual cold acceptance.",
+          "verification": "One actual old/new revision delta if changed; reuse receipt fixtures until real qualified inputs; actual contributor correction and cold consumer where available, typed client and freshness check; no pretend independent reviewer."
+        },
+        {
+          "id": "D",
+          "tasks": [
+            "AV-19",
+            "AV-20",
+            "AV-24"
+          ],
+          "deliverable": "Reproducible published snapshot and original integrated acceptance with exact residuals.",
+          "design": "Keep existing release manifest, canonical data and issue; no new status store. Verify exact adopted functional inputs and distinguish historical evidence; close only original predicates, routine discovery continues.",
+          "verification": "One combined native verifier for coherent release, plus missing original consumer paths not covered (receipt decisions, changes, stdin or correction flow as applicable). Reuse exact prior runs when inputs unchanged. Generated-byte check, manifest/hash, adoption and consumer evidence. No redundant full suite after documentation-only receipt."
+        }
+      ],
+      "conditional": "AV-21..23 unchanged, inactive until original gates are evidenced; no speculative web/MCP/CI/scheduler tests.",
+      "stop": "Original acceptance, actual STOP or evidenced exhaustion of valuable authorized work. An external leaf blocks only that leaf; preserve the exact original alternative blocker disposition where specified, never convert blocked empirical measurement into measured success."
+    }
   },
   "tasks": [
     {
@@ -49,7 +154,7 @@
         "actual native execution receipt linked to commit"
       ],
       "accept": "validate, test, check, fields, decide examples and new-provider in a temporary copy complete with observed exits; scaffold rejects overwrite; no changed generated data unless canonical data changed.",
-      "verify": "Run existing suite once on exact source; CLI examples plus one temporary scaffold/overwrite boundary; if acquisition fails name exact missing files/runtime and continue independent tasks.",
+      "verify": "Reuse accepted native evidence if functional inputs unchanged; rerun integrated verifier for coherent changed candidate, not standalone bootstrap. Preserve original CLI/scaffold/overwrite/derived-byte oracles.",
       "mode": "local_or_connector"
     },
     {
@@ -65,7 +170,7 @@
         "scripts/decision.mjs"
       ],
       "accept": "Every baseline record remains discoverable with explicit identity/scope or unresolved identity; scoped coverage counts exclude only documented out-of-scope entries; aliases do not double-count offers.",
-      "verify": "One real coverage query and focused fixtures for alias, non-provider, unknown identity; check no record silently disappears.",
+      "verify": "One coverage query with explicit identities/dispositions; existing alias/non-provider/unknown fixture where sufficient. Add only a discriminant for an uncovered identity defect. Group records; no per-provider synthetic test.",
       "mode": "local_or_connector"
     },
     {
@@ -81,7 +186,7 @@
         "docs/decision.md"
       ],
       "accept": "All currently used decision fields have explicit meanings; new user metrics can be introduced by data; same-name scores with different benchmark versions or vendor-credit bases are not treated as interchangeable; every consequential reported metric resolves to source and pinpoint.",
-      "verify": "Existing data validation plus minimal wrong unit/type, incompatible benchmark basis, temporal boundary and provenance fixture. No new ontology service.",
+      "verify": "Reuse existing dictionary/validation, wrong unit/type, basis, freshness and provenance regressions; extend only changed semantics. Check actual metric origin in affected query; no new ontology.",
       "mode": "local_or_connector"
     },
     {
@@ -99,7 +204,7 @@
         "issue #5 evidence links"
       ],
       "accept": "Each named service has either documented scoped routes/plans and current relevant metrics, or precise unresolved/unsupported predicates with official source attempts; no guessed mapping. At least one applicable criteria query consumes each added link or reports why not.",
-      "verify": "Per-batch targeted schema/semantic validation and one affected real comparison; full generation/check at coherent integration checkpoint, not after every provider.",
+      "verify": "Per coherent batch validate, consume every added link in grouped applicable criteria or state precise unconsumed predicate; generate/check at integration. No fixture for each price.",
       "mode": "local_or_connector"
     },
     {
@@ -117,7 +222,7 @@
         "issue #5 evidence links"
       ],
       "accept": "Each named service has a usable scoped comparison or exact unresolved predicates; CQL Digby rate, Malibu TEE/community and reserved products do not inherit unrelated claims. Confidential claims remain provider declarations unless independently verified.",
-      "verify": "Per-batch validate and exercise affected PAYG/route criteria; one adverse cross-route privacy fixture if changing semantics.",
+      "verify": "Same grouped data validation and real PAYG/route comparisons; existing cross-route privacy refusal or minimal new case only when affected semantics change.",
       "mode": "local_or_connector"
     },
     {
@@ -135,7 +240,7 @@
         "issue #5"
       ],
       "accept": "Every in-scope baseline entry has a current disposition: qualified for a stated documentary scope, unsupported, retired/unavailable, or exact unresolved claim with source attempt and revisit condition; fresh discovery is reproducible, not falsely exhaustive.",
-      "verify": "Validate changed batches and inspect scope coverage; no invented completeness or blanket benchmark requirement.",
+      "verify": "Review exact baseline dispositions and discovery delta via one coverage consumer per coherent batch; no blanket benchmarks or tests of unimplemented discovery.",
       "mode": "local_or_connector"
     },
     {
@@ -153,7 +258,7 @@
         "docs/decision.md"
       ],
       "accept": "Future, stale and expired records cannot qualify; historical decisions identify exact revision/as-of; unknown end remains uncertain; start/end boundary is explicit; conflicts cannot improve ranking.",
-      "verify": "Targeted before/at/after and conflicting claim tests, one old revision example if available.",
+      "verify": "Reuse existing temporal tests; replace misleading inclusive-start oracle with before/at/after as needed; isolate source-pinned history from live snapshot. Check conflicting/expired evidence and one historical revision.",
       "mode": "local_or_connector"
     },
     {
@@ -172,7 +277,7 @@
         "examples/criteria/"
       ],
       "accept": "PAYG cost matches worked source examples; subscriptions distinguish fee from workload feasibility; combined quotas evaluated jointly when evidenced; no double-counted free credits, inferred throughput, or incompatible currency/credit comparison.",
-      "verify": "Exact arithmetic reference cases; zero, boundary, high-volume, missing price, mixed units and rollover constraints; use real CQL/Go examples without billing calls.",
+      "verify": "Reuse exact arithmetic and shared quota reference cases. Add only new mechanism's reference and necessary zero/boundary/high-volume/missing/mixed-unit/rollover adverse cases; fixed historical fixtures for exact values, live data queries for current estimates. No billing calls.",
       "mode": "local_or_connector"
     },
     {
@@ -191,7 +296,7 @@
         "examples/criteria/"
       ],
       "accept": "An agent can identify what to verify next from output without reading the whole registry. Known-ineligible candidates do not generate irrelevant objective research. Unresolved candidates capable of changing the result cannot be omitted or called losers.",
-      "verify": "Fixtures: known hard failure, unknown potentially dominating candidate, conflicting source, stale observation, tie; compare real MiniMax M4 query.",
+      "verify": "Reuse known failure, unknown contender, conflict, stale, tie and dominance cases. Confirm exact decision-critical next discriminant through real query; require positive witness or justified abstention, not vacuous every().",
       "mode": "local_or_connector"
     },
     {
@@ -210,7 +315,7 @@
         "docs/decision.md"
       ],
       "accept": "Real queries for budget, same-model allowance, privacy, automation, PAYG cost and multiple objectives return explainable conditional results; tie preserved; an explicit preference can select among nondominated candidates without silently overriding hard constraints.",
-      "verify": "Existing Pareto tests plus tradeoff/tie, lexicographic reversal, incompatible normalization and privacy hard-constraint adversarial examples; test only implemented strategies.",
+      "verify": "Reuse Pareto/tie/lexicographic/basis/privacy-hard-constraint checks; one affected real consumer per distinct changed behavior, not matrix of unsupported strategies.",
       "mode": "local_or_connector"
     },
     {
@@ -228,7 +333,7 @@
         "docs/methodology.md"
       ],
       "accept": "One refresh run over a bounded public provider batch reports unchanged/changed/unavailable, actionable gaps and source locators; no automatic promotion, no paid CI. Repeat unchanged observations avoid redundant semantic review.",
-      "verify": "Local fixture of changed/unchanged/unavailable; actual authorized public retrieval where possible, explicit NOT_RUN otherwise; no unnecessary crawler or scheduler.",
+      "verify": "Reuse due and compareObservation; correct weak read-only oracle; one changed/unchanged/unavailable fixture including no mutation/failed timestamp and relevant resource boundary, then actual authorized public source batch. Report raw bytes/digest availability honestly. No scheduler/crawler test.",
       "mode": "local_or_connector"
     },
     {
@@ -246,7 +351,7 @@
         "dist/ change feed only if demonstrably useful"
       ],
       "accept": "Consumer requests changes since known revision and obtains deterministic relevant deltas; no-op identical input empty; expired offer is not a deletion; historical comparison can be reproduced from pinned revision.",
-      "verify": "Fixture covering price change, policy change, expiry, unchanged reordering; one actual Git revision diff.",
+      "verify": "Native actual diff already observed; reuse if inputs unchanged. For changed semantics run no-op/reorder/price/policy/expiry checks and one actual revision diff, not repeated identical replay.",
       "mode": "local_or_connector"
     },
     {
@@ -266,7 +371,7 @@
         "docs/comparisons/promotions.md"
       ],
       "accept": "Active promotions, recurring offers, unknown availability and expired offers separated; no offer with unknown eligibility is ranked as usable for a particular user; discounts compared to correct base.",
-      "verify": "Offer boundary, first-month vs renewal, free-with-deposit, ambiguous expiry and invalid eligibility cases; actual high-value offer source.",
+      "verify": "Reuse offer date/unknown eligibility cases; add only source-backed renewal/deposit/timezone boundary when changed. Freeze historical offer fixtures; live queries may legitimately abstain.",
       "mode": "local_or_connector"
     },
     {
@@ -285,7 +390,7 @@
         "CONTRIBUTING.md"
       ],
       "accept": "A contributor can submit a reproducible receipt; cost per acceptance undefined when no successes, measured throughput and uncertainty scoped to matched workloads; no private prompts, fake benchmark results, or cross-model equivalence.",
-      "verify": "One small synthetic receipt fixture plus zero success, missing charge, mismatched workload/version cases; existing valid evidence reused.",
+      "verify": "Reuse current receipt fixture and zero-success/missing-charge/mismatched workload checks, repair any uncovered defect. Do not create new receipt framework.",
       "mode": "local_or_connector"
     },
     {
@@ -304,7 +409,7 @@
         "examples/criteria/"
       ],
       "accept": "Decision query consumes actual contributed measured evidence when available; fixtures remain excluded from published rankings; incompatible cohorts never pooled, missing or zero acceptance not treated as zero cost.",
-      "verify": "Hand-calculated matched cohort, mismatched cohort, no-success, small sample and provenance cases.",
+      "verify": "Reuse current matched/mismatched/no-success/sample/provenance and fixture exclusion checks; exercise decision on real qualified receipts when available. No synthetic result published as measured.",
       "mode": "local_or_connector"
     },
     {
@@ -321,7 +426,7 @@
         "evaluation decision example"
       ],
       "accept": "At least two admissible matched providers measured on the same bounded task battery, or exact separately authorized resource/eligibility blocker; no claims of empirical superiority without actual measurements.",
-      "verify": "Execute original matched workload once per authorized design; sample sizing justified by decision value; no blanket matrix.",
+      "verify": "Run matched workload once per authorized design; justify sample size by decision value. Preserve exact external blocker alternative; no unauthorized runs or blanket matrix.",
       "mode": "external_authorized",
       "gate": "API access, usage rights, bounded cost and credential permission must already be established; no paid run without owner approval."
     },
@@ -341,7 +446,7 @@
         "issue #5"
       ],
       "accept": "First-time browser-only contributor can submit one new provider or correction with source, scope and uncertainty; maintainer can merge canonical change and regenerate; provider disagreement recorded as evidence not endorsement.",
-      "verify": "Simulate one browser-only contribution in isolated fixture, follow real issue links; independent human usability feedback if available, not invented.",
+      "verify": "Exercise original isolated browser-only contribution flow through canonical correction and affected decision; real issue links; independent human feedback if available, not a mandatory new gate or invented review.",
       "mode": "local_or_connector"
     },
     {
@@ -361,7 +466,7 @@
         "docs/decision.md"
       ],
       "accept": "Fresh agent can answer one concrete market question using selected canonical records, cite sources, expose uncertainty and suggest next evidence without prior chat; software client parses typed output and checks freshness. No private-data transmission or autonomous provider calls.",
-      "verify": "Actual cold consumer using published revision if available; otherwise isolated input consumer test labeled as such; determinism/compatibility for changed exports.",
+      "verify": "Actual cold agent if available and typed software consumer freshness/provenance; otherwise isolated input test labeled, without claiming cold acceptance. Reuse deterministic compatibility checks for changed exports.",
       "mode": "local_or_connector"
     },
     {
@@ -380,7 +485,7 @@
         "README.md"
       ],
       "accept": "Consumer can obtain exactly matching canonical snapshot and generated exports, verify hashes and reproduce comparison from a pinned revision. No claim of release tag if tooling cannot create it.",
-      "verify": "Hash and regenerate exact exported bytes, load in consumer; no repeated full suite solely for release metadata.",
+      "verify": "Hash, regenerate and consume exact exports; reuse functional suite if no changed inputs; no full rerun solely for release metadata.",
       "mode": "local_or_connector"
     },
     {
@@ -406,7 +511,7 @@
         "issue #5 closure or residual evidence"
       ],
       "accept": "All executable consumer paths pass at adopted HEAD; no false global ranking; unresolved facts identified with next discriminant. Issue #5 remains open only for actual outstanding scoped evidence; routine source maintenance is continuous, not an excuse to avoid releasing useful software.",
-      "verify": "One combined native regression and E2E run after integration; record exact SHA, exits and untested paths. Independent cold agent/human acceptance only when actually observed.",
+      "verify": "One combined native run for coherent candidate and originally required contribution/decision paths, including targeted uncovered adverse outcomes. JSON parse is smoke, not semantic oracle. Adopted SHA/functional identity and explicit untested paths; no duplicate independent-review gate.",
       "mode": "local_or_connector"
     },
     {
@@ -423,7 +528,7 @@
         "docs/ static UI or existing generated views"
       ],
       "accept": "Actual human consumer can compare/filter and inspect uncertainty without JS CLI; results equal canonical engine for matched criteria; accessible navigation and no tracking.",
-      "verify": "One browser consumer and representative parity/keyboard checks; no framework or screenshot testing if no UI is needed.",
+      "verify": "Unchanged conditional gate. If activated, one real browser and representative parity/accessibility; no UI tests before feature needed.",
       "mode": "conditional",
       "gate": "Implement only upon evidence that static Markdown/CSV/JSON does not adequately serve real users."
     },
@@ -440,7 +545,7 @@
         "optional adapter and minimal consumer documentation"
       ],
       "accept": "A real compatible agent consumes identical decision output through the adapter; no invented protocol compliance; bounded inputs and read-only permission.",
-      "verify": "One real client round trip and parity with CLI, malformed input rejection.",
+      "verify": "Unchanged conditional gate. If activated, actual client round trip, CLI parity and malformed rejection; no mock-only protocol acceptance.",
       "mode": "conditional",
       "gate": "Requires real downstream consumer and demonstrated advantage over JSON/CLI; verify current protocol/version before implementing."
     },
@@ -457,7 +562,7 @@
         "existing refresh entrypoint; docs links; actual approved settings if changed"
       ],
       "accept": "Observed real scheduled/manual consumer result, no duplicate posts, no unreviewed privacy promotion or paid hosted workflow. Discussion migration does not orphan guestbook; no settings claim without readback.",
-      "verify": "Verify existing settings and one observed refresh; no hosted CI unless independently authorized.",
+      "verify": "Unchanged conditional gate. If activated, actual approved setting/readback or observed scheduled/manual result; no scheduling test in advance.",
       "mode": "conditional",
       "gate": "Repository settings require available authorized admin route; recurring execution requires owner approval and applicable budget/CI policy."
     },
@@ -478,7 +583,7 @@
         "README.md coverage generated from data"
       ],
       "accept": "Baseline catalogue accounted for with explicit evidence status and real decision consumers; no untracked residual that could alter decision. Continuous maintenance has an executable path and meaningful revisit triggers. Complete software delivery is distinct from an unknowable globally exhaustive live market.",
-      "verify": "Check scoped coverage and residual links at adopted HEAD; one fresh decision after updating evidence; verify actual integrated outputs.",
+      "verify": "One final scoped coverage/residual reconciliation and fresh decision after real evidence update, adopted export identity. Reuse AV-19/20 evidence rather than rerun same suite under another task ID.",
       "mode": "local_or_connector"
     }
   ],
@@ -507,5 +612,11 @@
     "AV-22",
     "AV-23",
     "AV-24"
-  ]
+  ],
+  "revision": {
+    "date": "2026-12-16",
+    "reviewed_source": "7876bdd2c42e498003d07abe03b2feec75f8bb4e",
+    "previous_plan_blob": "a160f155e98d6e86e62fa156ce5f6a20d43b87ce",
+    "scope": "Execution ordering, SDD/TDD and verification economy. Original objective, task IDs, acceptance predicates, priorities, dependencies, outputs, work and external/conditional gates unchanged. Baseline is historical; live status is issue #5 and receipts."
+  }
 }
