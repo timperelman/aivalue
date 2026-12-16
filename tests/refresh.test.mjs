@@ -15,6 +15,7 @@ export function runRefreshTests(){
  const missing=run({observations:[]});assert.equal(missing.status,'unavailable');assert.equal(missing.retrieval_status,'not_attempted');assert.equal(missing.observed_at,null);
  assert.throws(()=>run({observations:[{...o,url:'https://other.example.org/'}]}),/Unapproved/);
  assert.throws(()=>run({observations:[o,o]}),/duplicate/);
+ assert.throws(()=>run({approved:[approved,{...approved,url:'https://provider.example.org/alternate'}]}),/Duplicate approved source identity/);
  assert.throws(()=>run({approved:[{...approved,url:'https://127.0.0.1/'}]}),/public HTTPS/);
  assert.throws(()=>run({observations:[{...o,body_base64:'@@=='}]}),/raw bytes/);
  assert.throws(()=>run({observations:[{...o,body_base64:Buffer.alloc(1024*1024+1).toString('base64')}]}),/oversized/);

@@ -24,7 +24,13 @@
       "frontier": "venice/deepseek-v4-1-flash-1017-payg/deepseek-v4-1-flash-1017",
       "cost_usd": 2.5
     },
-    "decision_status": "conditional_frontier_incomplete"
+    "decision_status": "conditional_frontier_incomplete",
+    "additional_adverse": [
+      "duplicate approval identity with alternate URL rejected",
+      "real Venice due read-only",
+      "exclusive predecessor retirement cutoff",
+      "strict no-cache and unknown automation rights abstain"
+    ]
   },
   "export_recovery": {
     "provider_records": 73,
@@ -32,10 +38,31 @@
     "method": "original render function text matched; canonical input tree blobs checked"
   },
   "remaining": [
-    "combined native validate/test/generate/check on full candidate",
+    "native combined verify-native.sh on complete candidate; connector-fed semantic tests are not a substitute",
     "confirm actual predecessor removal and conflicting price",
     "Qwen cached rate, account eligibility, actual quality, cache behavior, automation rights and attestation",
     "AV-16 authorized real measurement"
   ],
-  "terminal_acceptance": false
+  "terminal_acceptance": false,
+  "connector_full_registry": {
+    "runtime": "connector-fed ECMAScript execution; original module functions with import/export adapter, no Node filesystem CLI or shell verifier",
+    "provider_count": 73,
+    "metric_dictionary_validation": "PASS",
+    "original_assertions": 96,
+    "status": "PASS",
+    "corrected_oracles": [
+      "inclusive start equality",
+      "due immutability",
+      "real linked eligible witness set",
+      "training witness set"
+    ],
+    "actual_full_registry_consumer": {
+      "frontier": [
+        "venice/deepseek-v4-1-flash-1017-payg/deepseek-v4-1-flash-1017"
+      ],
+      "cost_usd": 2.5,
+      "status": "conditional_frontier_incomplete",
+      "due_sources": 7
+    }
+  }
 }

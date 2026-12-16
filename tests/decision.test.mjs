@@ -1,13 +1,17 @@
-import {decide,newProvider,fieldIndex} from "../scripts/decision.mjs";
+import {decide,newProvider,fieldIndex,freshForDecision} from "../scripts/decision.mjs";
 import {validate,query} from "../scripts/core.mjs";
 export function runDecisionTests(ps,day){
  const check=(name,ok)=>{if(!ok)throw Error("FAIL "+name);console.log("PASS "+name)};
  const spec={as_of:day,scope:"linked",require:[{key:"route.retention",op:"eq",value:"declared_zero",unit:"category"},{key:"plan.price",op:"lte",value:10,unit:"USD/month"}],objectives:[{key:"plan.price",direction:"min",unit:"USD/month"}]};
  const d=decide(ps,spec);
- check("real linked budget and retention candidates",d.candidates.every(x=>x.status!=="eligible"||(x.metrics["plan.price"].value<=10&&x.metrics["route.retention"].value==="declared_zero")));
+ // Current market evidence may legitimately disappear; compute the witness set from scoped claims, not from decision output.
+ const expected=ps.filter(p=>p.decision_scope!=="non_inference_catalogue").flatMap(p=>p.plans.filter(a=>freshForDecision(a,day)&&a.period==="month"&&a.currency==="USD"&&a.amount!==null&&Number(a.amount)<=10).flatMap(a=>p.routes.filter(r=>a.route_ids?.includes(r.id)&&freshForDecision(r,day)&&r.retention==="declared_zero").map(r=>({id:p.id+"/"+a.id+"/"+r.id,training:r.training}))));
+ const actual=d.candidates.filter(x=>x.status==="eligible").map(x=>x.id).sort();
+ check("real linked budget and retention candidates",JSON.stringify(actual)===JSON.stringify(expected.map(x=>x.id).sort()));
  check("all providers remain explicit",d.coverage.length===ps.length);
  check("currency mismatch undetermined",decide(ps,{as_of:day,scope:"plan",require:[{key:"plan.price",op:"lte",value:10,unit:"USD/month"}]}).candidates.every(x=>x.metrics["plan.price"]?.unit==="USD/month"||x.status==="undetermined"));
- check("unknown training not approved",decide(ps,{...spec,require:[...spec.require,{key:"route.training",op:"eq",value:"prohibited",unit:"category"}]}).candidates.every(x=>x.status!=="eligible"||x.metrics["route.training"].value==="prohibited"));
+ const training=decide(ps,{...spec,require:[...spec.require,{key:"route.training",op:"eq",value:"prohibited",unit:"category"}]});
+ check("unknown training not approved",JSON.stringify(training.candidates.filter(x=>x.status==="eligible").map(x=>x.id).sort())===JSON.stringify(expected.filter(x=>x.training==="prohibited").map(x=>x.id).sort()));
  check("expired or stale excluded",decide(ps,{...spec,as_of:"0001-01-01"}).candidates.length===0);
  const fixture=newProvider("fixture-payg","Fixture","https://example.com/",day);const claim={source:"s",evidence:"provider_declaration",observed_at:day,review_after:"2099-01-01"};fixture.sources=[{id:"s",url:"https://example.com/",kind:"provider_document",observed_at:day,locator:"fixture"}];fixture.routes=[{...claim,id:"r",model:"fixture",retention:"declared_zero",training:"prohibited",cache:"none",automated_use:"unknown",attestation:"unknown",details:"fixture"}];fixture.plans=[{...claim,id:"p",mechanism:"payg",amount:null,currency:"CAD",period:"usage",details:"fixture",route_ids:["r"],metrics:{input_rate:{value:0.14,unit:"CAD/Mtoken"},output_rate:{value:0.7,unit:"CAD/Mtoken"}}}];check("PAYG workload estimate",decide([fixture],{as_of:day,scope:"linked",workload:{input_tokens:10000000,output_tokens:1000000},objectives:[{key:"workload.uncached_text_cost",direction:"min",unit:"CAD"}]}).candidates[0].metrics["workload.uncached_text_cost"].value===2.1);
  check("zero-budget legacy query",query(ps,{asOf:day,budget:"0"}).every(x=>x.plans.every(a=>a.amount==="0"&&a.currency==="USD"&&a.period==="month")));

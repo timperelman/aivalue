@@ -20,10 +20,10 @@ function source(s){
 }
 export function refreshReceipts(manifest){
  if(!keys(manifest,['schema_version','approved','observations'])||manifest.schema_version!=='1.0.0'||!Array.isArray(manifest.approved)||!manifest.approved.length||manifest.approved.length>LIMIT.sources||!Array.isArray(manifest.observations)||manifest.observations.length>LIMIT.sources)throw Error('Invalid or oversized refresh batch');
- const approvals=new Map(),observations=new Map();let total=0;
+ const approvals=new Map(),observations=new Map(),identities=new Set();let total=0;
  for(const a of manifest.approved){
   if(!keys(a,['provider_id','source_id','url','locator','previous_sha256'])||!str(a.locator)||a.previous_sha256!==undefined&&!digest(a.previous_sha256))throw Error('Invalid approval');
-  const s=source(a),k=key(s);if(approvals.has(k))throw Error('Duplicate approved source');approvals.set(k,a);
+  const s=source(a),k=key(s),id=JSON.stringify([s.provider_id,s.source_id]);if(identities.has(id))throw Error('Duplicate approved source identity');identities.add(id);approvals.set(k,a);
  }
  for(const o of manifest.observations){
   if(!keys(o,['provider_id','source_id','url','observed_at','method','status','detail','body_base64'])||!stamp(o.observed_at)||!['manual_web','connector','native_http'].includes(o.method)||!['retrieved','unavailable'].includes(o.status)||!str(o.detail,2048))throw Error('Invalid retrieval observation');
