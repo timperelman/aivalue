@@ -63,6 +63,21 @@
       "cost_usd": 2.5,
       "status": "conditional_frontier_incomplete",
       "due_sources": 7
-    }
+    },
+    "combined_hetzner": "PASS: full original four semantic suites, complete candidate registry"
+  },
+  "hetzner": {
+    "review_recorded_at": "2026-12-16T04:36:37.067Z",
+    "retrieved_uncompared": 4,
+    "raw_bytes_available": 0,
+    "semantic_delta_additions": 9,
+    "native_scoped": "PASS: original decision/lifecycle modules, 0 to 3 documentary text routes, no linked price-qualified route, strict no-cache abstention",
+    "consumer": "examples/hetzner-eu-zdr.json",
+    "price_status": "unresolved numerical token rates and account currency; no economic ranking",
+    "remaining": [
+      "actual account admission/attestation",
+      "Kolibri versus Bienenelfe identity",
+      "exact pricing and billing currency"
+    ]
   }
 }

@@ -253,8 +253,12 @@
       "category": "infrastructure",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/hetzner.json",
-      "documentary_sources": 1,
-      "models": [],
+      "documentary_sources": 5,
+      "models": [
+        "GLM 5.3",
+        "GLM 5.3 Flash",
+        "Qwen 4 35B A3B"
+      ],
       "linked_plans": 0
     },
     {
