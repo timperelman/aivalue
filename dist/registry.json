@@ -1628,9 +1628,278 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "Customer data retention and temporary prefix/KV cache; third-party model exclusion"
+        },
+        {
+          "id": "pricing-dec15",
+          "url": "https://deepinfra.com/pricing",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Text model price tables: current and crossed-out regular rates"
         }
       ],
-      "plans": [],
+      "plans": [
+        {
+          "id": "deepseek-v4-1-flash-1017-payg",
+          "source": "pricing-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-18",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Observed discount; ordinary input/cache-read/output USD/Mtoken: 0.2/0.006/0.6. Expiry unspecified; recheck before use. Listed model; exact hosted/third-party policy mapping, cache implementation, account and automated-use rights unresolved.",
+          "route_ids": [
+            "deepseek-v4-1-flash-1017"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.098,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.0029,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.294,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "deepseek-v4-1-flash-1214-payg",
+          "source": "pricing-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-18",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Observed discount; ordinary input/cache-read/output USD/Mtoken: 0.2/0.006/0.6. Expiry unspecified; recheck before use. Listed model; exact hosted/third-party policy mapping, cache implementation, account and automated-use rights unresolved.",
+          "route_ids": [
+            "deepseek-v4-1-flash-1214"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.098,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.0029,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.294,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "deepseek-v4-1-flash-payg",
+          "source": "pricing-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-18",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Observed discount; ordinary input/cache-read/output USD/Mtoken: 0.2/0.006/0.6. Expiry unspecified; recheck before use. Listed model; exact hosted/third-party policy mapping, cache implementation, account and automated-use rights unresolved.",
+          "route_ids": [
+            "deepseek-v4-1-flash"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.14,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.0042,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.42,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "kimi-k3-1-pro-payg",
+          "source": "pricing-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-18",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Observed discount; ordinary input/cache-read/output USD/Mtoken: 2/0.2/10. Expiry unspecified; recheck before use. Listed model; exact hosted/third-party policy mapping, cache implementation, account and automated-use rights unresolved.",
+          "route_ids": [
+            "kimi-k3-1-pro"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 1.9,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.19,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 9.5,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "glm-5-3-payg",
+          "source": "pricing-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-18",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Observed discount; ordinary input/cache-read/output USD/Mtoken: 0.9/0.2/4. Expiry unspecified; recheck before use. Listed model; exact hosted/third-party policy mapping, cache implementation, account and automated-use rights unresolved.",
+          "route_ids": [
+            "glm-5-3"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.5625,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.125,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 2.5,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "glm-5-3-flash-payg",
+          "source": "pricing-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Listed model; exact hosted/third-party policy mapping, cache implementation, account and automated-use rights unresolved.",
+          "route_ids": [
+            "glm-5-3-flash"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.15,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.03,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.5,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "qwen4-35b-a3b-payg",
+          "source": "pricing-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Listed model; exact hosted/third-party policy mapping, cache implementation, account and automated-use rights unresolved.",
+          "route_ids": [
+            "qwen4-35b-a3b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.06,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.003,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.36,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "deepseek-v4-flash-0731-payg",
+          "source": "pricing-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Listed model; exact hosted/third-party policy mapping, cache implementation, account and automated-use rights unresolved.",
+          "route_ids": [
+            "deepseek-v4-flash-0731"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.06,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.015,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.18,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "deepseek-v4-pro-0813-payg",
+          "source": "pricing-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Listed model; exact hosted/third-party policy mapping, cache implementation, account and automated-use rights unresolved.",
+          "route_ids": [
+            "deepseek-v4-pro-0813"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 1.3,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.1,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 2.6,
+              "unit": "USD/Mtoken"
+            }
+          }
+        }
+      ],
       "routes": [
         {
           "id": "hosted-api",
@@ -1645,6 +1914,141 @@
           "automated_use": "unknown",
           "attestation": "unknown",
           "details": "Terms cover provider-hosted models with temporary memory cache; third-party models excluded. Training terms and exact hosted model mapping need review.",
+          "effective_until": null
+        },
+        {
+          "id": "deepseek-v4-1-flash-1017",
+          "source": "pricing-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-18",
+          "model": "DeepSeek V4.1 Flash 1017",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Observed discount; ordinary input/cache-read/output USD/Mtoken: 0.2/0.006/0.6. Expiry unspecified; recheck before use. Listed model; exact hosted/third-party policy mapping, cache implementation, account and automated-use rights unresolved.",
+          "effective_until": null
+        },
+        {
+          "id": "deepseek-v4-1-flash-1214",
+          "source": "pricing-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-18",
+          "model": "DeepSeek V4.1 Flash 1214",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Observed discount; ordinary input/cache-read/output USD/Mtoken: 0.2/0.006/0.6. Expiry unspecified; recheck before use. Listed model; exact hosted/third-party policy mapping, cache implementation, account and automated-use rights unresolved.",
+          "effective_until": null
+        },
+        {
+          "id": "deepseek-v4-1-flash",
+          "source": "pricing-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-18",
+          "model": "DeepSeek V4.1 Flash",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Observed discount; ordinary input/cache-read/output USD/Mtoken: 0.2/0.006/0.6. Expiry unspecified; recheck before use. Listed model; exact hosted/third-party policy mapping, cache implementation, account and automated-use rights unresolved.",
+          "effective_until": null
+        },
+        {
+          "id": "kimi-k3-1-pro",
+          "source": "pricing-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-18",
+          "model": "Kimi K3.1 Pro",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Observed discount; ordinary input/cache-read/output USD/Mtoken: 2/0.2/10. Expiry unspecified; recheck before use. Listed model; exact hosted/third-party policy mapping, cache implementation, account and automated-use rights unresolved.",
+          "effective_until": null
+        },
+        {
+          "id": "glm-5-3",
+          "source": "pricing-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-18",
+          "model": "GLM 5.3",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Observed discount; ordinary input/cache-read/output USD/Mtoken: 0.9/0.2/4. Expiry unspecified; recheck before use. Listed model; exact hosted/third-party policy mapping, cache implementation, account and automated-use rights unresolved.",
+          "effective_until": null
+        },
+        {
+          "id": "glm-5-3-flash",
+          "source": "pricing-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "GLM 5.3 Flash",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Listed model; exact hosted/third-party policy mapping, cache implementation, account and automated-use rights unresolved.",
+          "effective_until": null
+        },
+        {
+          "id": "qwen4-35b-a3b",
+          "source": "pricing-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "Qwen 4 35B A3B",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Listed model; exact hosted/third-party policy mapping, cache implementation, account and automated-use rights unresolved.",
+          "effective_until": null
+        },
+        {
+          "id": "deepseek-v4-flash-0731",
+          "source": "pricing-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "DeepSeek V4 Flash 0731",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Listed model; exact hosted/third-party policy mapping, cache implementation, account and automated-use rights unresolved.",
+          "effective_until": null
+        },
+        {
+          "id": "deepseek-v4-pro-0813",
+          "source": "pricing-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "DeepSeek V4 Pro 0813",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Listed model; exact hosted/third-party policy mapping, cache implementation, account and automated-use rights unresolved.",
           "effective_until": null
         }
       ],
@@ -4008,16 +4412,53 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "Serverless model launch announcement"
+        },
+        {
+          "id": "comparison-dec15",
+          "url": "https://novita.ai/compare/minimax-m3-1-flash-vs-glm-5-3-flash",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "API specifications: seller, model ID and three token rates; current listing discussion"
         }
       ],
-      "plans": [],
+      "plans": [
+        {
+          "id": "glm-5-3-flash-payg",
+          "source": "comparison-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Novita listed as API seller; own-hosted versus third-party policy classification and automated-use rights unresolved.",
+          "route_ids": [
+            "glm-5-3-flash"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.15,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.03,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.5,
+              "unit": "USD/Mtoken"
+            }
+          }
+        }
+      ],
       "routes": [
         {
           "id": "minimax-m3-1-flash",
           "source": "model-announcement",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-15",
-          "review_after": "2026-12-22",
+          "review_after": "2026-12-15",
           "model": "MiniMax M3.1 Flash",
           "retention": "unknown",
           "training": "unknown",
@@ -4025,6 +4466,21 @@
           "automated_use": "unknown",
           "attestation": "unknown",
           "details": "Serverless listing established. Novita-hosted versus third-party classification and exact rate need verification; provider terms do not extend own ZDR promise to third-party APIs.",
+          "effective_until": null
+        },
+        {
+          "id": "glm-5-3-flash",
+          "source": "comparison-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "GLM 5.3 Flash",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Novita listed as API seller; own-hosted versus third-party policy classification and automated-use rights unresolved.",
           "effective_until": null
         }
       ],
@@ -4037,6 +4493,14 @@
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22",
           "summary": "Hosted-model content not used for training by default; retention exceptions include legal requirements, service delivery and technical support. Third-party APIs subject to different terms. Exact endpoint classification unresolved."
+        },
+        {
+          "id": "minimax-listing-conflict",
+          "source": "comparison-dec15",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "summary": "Current provider comparison names MiniMax as seller, not Novita, despite earlier Novita launch announcement. Current Novita model listing and price unresolved; prior route requires review and is excluded from fresh comparisons."
         }
       ],
       "decision_scope": "inference_candidate"
@@ -9191,10 +9655,168 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "Private/anonymized model product"
+        },
+        {
+          "id": "privacy-policy",
+          "url": "https://venice.ai/legal/privacy-policy",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Prompts and outputs; model providers: Private versus Anonymized; legal disclosure exceptions"
+        },
+        {
+          "id": "glm-5-3-flash-model",
+          "url": "https://venice.ai/models/z-ai-glm-5-3-flash",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Model API, pricing and privacy classification"
+        },
+        {
+          "id": "qwen4-35b-a3b-model",
+          "url": "https://venice.ai/models/qwen-4-35b-a3b",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Model API, pricing and privacy classification"
+        },
+        {
+          "id": "minimax-m4-model",
+          "url": "https://venice.ai/models/minimax-m4",
+          "kind": "provider_document",
+          "observed_at": "2026-12-15",
+          "locator": "Model API, pricing and privacy classification"
         }
       ],
-      "plans": [],
-      "routes": [],
+      "plans": [
+        {
+          "id": "glm-5-3-flash-payg",
+          "source": "glm-5-3-flash-model",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Private classification, corroborated by privacy-policy source: provider declaration for prompts/outputs, not attestation; metadata/legal exceptions and cache/automated-use rights unresolved. GLM September promotion not applied.",
+          "route_ids": [
+            "glm-5-3-flash"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.15,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.03,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.5,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "qwen4-35b-a3b-payg",
+          "source": "qwen4-35b-a3b-model",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Private classification, corroborated by privacy-policy source: provider declaration for prompts/outputs, not attestation; metadata/legal exceptions and cache/automated-use rights unresolved. GLM September promotion not applied.",
+          "route_ids": [
+            "qwen4-35b-a3b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.1,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 1,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "minimax-m4-payg",
+          "source": "minimax-m4-model",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Anonymized classification only: downstream provider may retain or use content under its policies; no end-to-end ZDR established.",
+          "route_ids": [
+            "minimax-m4"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 1,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.06,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 3.88,
+              "unit": "USD/Mtoken"
+            }
+          }
+        }
+      ],
+      "routes": [
+        {
+          "id": "glm-5-3-flash",
+          "source": "glm-5-3-flash-model",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "GLM 5.3 Flash",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Private classification, corroborated by privacy-policy source: provider declaration for prompts/outputs, not attestation; metadata/legal exceptions and cache/automated-use rights unresolved. GLM September promotion not applied.",
+          "effective_until": null
+        },
+        {
+          "id": "qwen4-35b-a3b",
+          "source": "qwen4-35b-a3b-model",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "Qwen 4 35B A3B",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Private classification, corroborated by privacy-policy source: provider declaration for prompts/outputs, not attestation; metadata/legal exceptions and cache/automated-use rights unresolved. GLM September promotion not applied.",
+          "effective_until": null
+        },
+        {
+          "id": "minimax-m4",
+          "source": "minimax-m4-model",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "model": "MiniMax M4",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Anonymized classification only: downstream provider may retain or use content under its policies; no end-to-end ZDR established.",
+          "effective_until": null
+        }
+      ],
       "offers": [],
       "observations": [
         {

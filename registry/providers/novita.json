@@ -23,16 +23,53 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Serverless model launch announcement"
+    },
+    {
+      "id": "comparison-dec15",
+      "url": "https://novita.ai/compare/minimax-m3-1-flash-vs-glm-5-3-flash",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "API specifications: seller, model ID and three token rates; current listing discussion"
     }
   ],
-  "plans": [],
+  "plans": [
+    {
+      "id": "glm-5-3-flash-payg",
+      "source": "comparison-dec15",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Novita listed as API seller; own-hosted versus third-party policy classification and automated-use rights unresolved.",
+      "route_ids": [
+        "glm-5-3-flash"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.03,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.5,
+          "unit": "USD/Mtoken"
+        }
+      }
+    }
+  ],
   "routes": [
     {
       "id": "minimax-m3-1-flash",
       "source": "model-announcement",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
-      "review_after": "2026-12-22",
+      "review_after": "2026-12-15",
       "model": "MiniMax M3.1 Flash",
       "retention": "unknown",
       "training": "unknown",
@@ -40,6 +77,21 @@
       "automated_use": "unknown",
       "attestation": "unknown",
       "details": "Serverless listing established. Novita-hosted versus third-party classification and exact rate need verification; provider terms do not extend own ZDR promise to third-party APIs.",
+      "effective_until": null
+    },
+    {
+      "id": "glm-5-3-flash",
+      "source": "comparison-dec15",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "GLM 5.3 Flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Novita listed as API seller; own-hosted versus third-party policy classification and automated-use rights unresolved.",
       "effective_until": null
     }
   ],
@@ -52,6 +104,14 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "summary": "Hosted-model content not used for training by default; retention exceptions include legal requirements, service delivery and technical support. Third-party APIs subject to different terms. Exact endpoint classification unresolved."
+    },
+    {
+      "id": "minimax-listing-conflict",
+      "source": "comparison-dec15",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Current provider comparison names MiniMax as seller, not Novita, despite earlier Novita launch announcement. Current Novita model listing and price unresolved; prior route requires review and is excluded from fresh comparisons."
     }
   ],
   "decision_scope": "inference_candidate"

@@ -38,3 +38,7 @@ Native combined verifier replay passed on Node 22.16.0: 92 suite assertions, dup
 ## Exact monetary comparison and basis-specific frontiers
 
 Native Node 22 verifier passed 96 suite assertions, duplicate guard and 19 commands. Git subtree identity established for all scripts, tests, registry, schemas, examples, generated data, comparison docs and decision guide. MiniMax allowance comparison preserves the two actual within-basis frontiers and abstains globally. Extreme decimal-price test preserves ordering despite identical numeric displays. [Receipt](../releases/2026-12-15-6f76541-basis.json). No operational provider claim or terminal acceptance inferred.
+
+## Sourced PAYG route coverage
+
+DeepInfra, Venice and Novita: 13 new plan-to-model links, 28 linked providers, 109 plans and 149 routes total. Short review window for observed DeepInfra discounts with unknown expiry; no provider-wide privacy extrapolation. Venice Private and Anonymized remain separate; Novita MiniMax listing requires renewed evidence. Native Node 22 combined verification passed 96 assertions, duplicate guard and 19 commands; functional subtree hashes match candidate. Scoped GLM 5.3 Flash query yields Venice at USD 2 for 10M input and 1M output, while DeepInfra and Novita have identical documented prices but unresolved privacy. [Receipt](../releases/2026-12-15-d2543dd-payg.json). No operational admission or complete market acceptance claimed.
