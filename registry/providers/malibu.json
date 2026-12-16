@@ -16,9 +16,164 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "2026-12-14 policy sections 3, 5, 7, 8"
+    },
+    {
+      "id": "rate-card",
+      "url": "https://malibu.tech/models/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Model table: exact standard PAYG ID and input/output/cache-read prices"
+    },
+    {
+      "id": "deposit-and-flat",
+      "url": "https://malibu.tech/plans/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Member Rate Card, Flat-Rate Coding Plan and billing FAQ"
     }
   ],
-  "plans": [],
+  "plans": [
+    {
+      "id": "flash-payg",
+      "source": "rate-card",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Standard PAYG rate. No inferred TEE privacy.",
+      "route_ids": [
+        "deepseek-v4-1-flash"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.042,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.006,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.175,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "flash-1214-payg",
+      "source": "rate-card",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Standard PAYG; not covered by flat plan.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1214"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.099,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.002,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.395,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "flash-tee-payg",
+      "source": "rate-card",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "TEE SKU billed at standard PAYG; deposit plan discounts do not apply.",
+      "route_ids": [
+        "deepseek-v4-1-flash-uncensored-tee"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.45,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.06,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.79,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "unlimited-30d",
+      "source": "deposit-and-flat",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "amount": "25",
+      "currency": "USD",
+      "period": "30d",
+      "mechanism": "subscription",
+      "details": "Consumed fee, 50-seat beta, manual renewal, two in-flight slots; 250M output-equivalent units per 30 days, excess standard PAYG. Only standard Flash, not 1214 or TEE. Account availability and overflow not verified.",
+      "route_ids": [
+        "deepseek-v4-1-flash"
+      ],
+      "metrics": {
+        "included_units": {
+          "value": 250000000,
+          "unit": "quota_unit/30d",
+          "basis": "malibu-flat-2026-12"
+        },
+        "concurrency": {
+          "value": 2,
+          "unit": "request"
+        }
+      },
+      "route_metrics": [
+        {
+          "id": "weights-deepseek-v4-1-flash",
+          "source": "deposit-and-flat",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "route_id": "deepseek-v4-1-flash",
+          "metrics": {
+            "quota_input_per_token": {
+              "value": 0.125,
+              "unit": "quota_unit/token",
+              "basis": "malibu-flat-2026-12"
+            },
+            "quota_cached_input_per_token": {
+              "value": 0.025,
+              "unit": "quota_unit/token",
+              "basis": "malibu-flat-2026-12"
+            },
+            "quota_output_per_token": {
+              "value": 1,
+              "unit": "quota_unit/token",
+              "basis": "malibu-flat-2026-12"
+            }
+          }
+        }
+      ]
+    }
+  ],
   "routes": [
     {
       "id": "confidential-tee",
@@ -49,6 +204,51 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "effective_until": null
+    },
+    {
+      "id": "deepseek-v4-1-flash",
+      "source": "rate-card",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "DeepSeek V4.1 Flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Standard routing, distinct from TEE. End-to-end retention/training and exact upstream version not established.",
+      "effective_until": null
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214",
+      "source": "rate-card",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "DeepSeek V4.1 Flash 1214",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Standard PAYG route; excluded from the $25 flat plan. Exact privacy not established.",
+      "effective_until": null
+    },
+    {
+      "id": "deepseek-v4-1-flash-uncensored-tee",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "DeepSeek V4.1 Flash Uncensored TEE",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Explicit TEE SKU on model rate card; declared confidential-route policy only. Client attestation not independently executed.",
+      "effective_until": null
     }
   ],
   "offers": [],
@@ -60,6 +260,14 @@
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22"
+    },
+    {
+      "id": "deposit-not-fee",
+      "source": "deposit-and-flat",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Fresh deposits $9/$19/$49/$149 retain full spendable balance; discounted rates last 30 days on only three named non-TEE models; prior balance does not renew the discount. Starter/Builder Flash rates $0.016/$0.110 and $0.014/$0.105 per million input/output; cache discount not established. Do not treat deposit as a subscription expense."
     }
   ],
   "decision_scope": "inference_candidate"

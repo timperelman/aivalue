@@ -152,7 +152,7 @@
       "category": "hosted",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/cql.json",
-      "documentary_sources": 2,
+      "documentary_sources": 3,
       "models": [
         "Digby-Dart-1",
         "core LLM/multimodal inference"
@@ -316,12 +316,15 @@
       "category": "distributed",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/malibu.json",
-      "documentary_sources": 1,
+      "documentary_sources": 3,
       "models": [
+        "DeepSeek V4.1 Flash",
+        "DeepSeek V4.1 Flash 1214",
+        "DeepSeek V4.1 Flash Uncensored TEE",
         "TEE routes (specific model not resolved)",
         "community Apple Silicon"
       ],
-      "linked_plans": 0
+      "linked_plans": 4
     },
     {
       "id": "maple",
@@ -373,11 +376,14 @@
       "category": "gateway",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/nanogpt.json",
-      "documentary_sources": 2,
+      "documentary_sources": 3,
       "models": [
-        "DeepSeek V4.1 Flash 1017 Uncensored TEE"
+        "DeepSeek V4 Pro 0813",
+        "DeepSeek V4.1 Flash 1017 Uncensored TEE",
+        "GLM 5.4",
+        "MiniMax M4"
       ],
-      "linked_plans": 0
+      "linked_plans": 1
     },
     {
       "id": "near",
@@ -746,9 +752,17 @@
       "category": "subscription",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/standard-compute.json",
-      "documentary_sources": 1,
-      "models": [],
-      "linked_plans": 0
+      "documentary_sources": 2,
+      "models": [
+        "DeepSeek V4.1 Flash 1017",
+        "GLM 5.3",
+        "GLM 5.3 Flash",
+        "Kimi K3.1 Pro",
+        "MiMo V2.6 Flash",
+        "MiMo V2.6 Pro",
+        "MiniMax M3.1 Flash"
+      ],
+      "linked_plans": 4
     },
     {
       "id": "stepfun",

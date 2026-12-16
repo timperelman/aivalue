@@ -23,6 +23,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "2026-12-14 policy, section 2"
+    },
+    {
+      "id": "preview-release",
+      "url": "https://cql.ca/news/digby-dart-1-preview.html",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "8 December release, Try Digby-Dart-1 live: cache read/write price differs from homepage"
     }
   ],
   "plans": [
@@ -33,7 +40,7 @@
       "currency": "CAD",
       "period": "usage",
       "mechanism": "payg",
-      "details": "Digby-Dart-1 core API; rate per million tokens; no claim about minimum deposit, taxes or account-specific eligibility.",
+      "details": "Digby-Dart-1 core API; rate per million tokens; no claim about minimum deposit, taxes or account-specific eligibility. Homepage and December 8 release disagree on cache-read/write rates. Cached workloads abstain pending reconciliation; uncached rates agree.",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
@@ -49,14 +56,6 @@
           "value": 0.7,
           "unit": "CAD/Mtoken"
         },
-        "cached_input_rate": {
-          "value": 0.007,
-          "unit": "CAD/Mtoken"
-        },
-        "cache_write_rate": {
-          "value": 0.14,
-          "unit": "CAD/Mtoken"
-        },
         "context_tokens": {
           "value": 1048576,
           "unit": "token"
@@ -65,7 +64,45 @@
           "value": true,
           "unit": "boolean"
         }
-      }
+      },
+      "route_metrics": [
+        {
+          "id": "cache-home",
+          "source": "home",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "route_id": "digby-dart-1",
+          "metrics": {
+            "cached_input_rate": {
+              "value": 0.007,
+              "unit": "CAD/Mtoken"
+            },
+            "cache_write_rate": {
+              "value": 0.14,
+              "unit": "CAD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "cache-preview-release",
+          "source": "preview-release",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "route_id": "digby-dart-1",
+          "metrics": {
+            "cached_input_rate": {
+              "value": 0.07,
+              "unit": "CAD/Mtoken"
+            },
+            "cache_write_rate": {
+              "value": 0.175,
+              "unit": "CAD/Mtoken"
+            }
+          }
+        }
+      ]
     }
   ],
   "routes": [
@@ -129,6 +166,14 @@
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22"
+    },
+    {
+      "id": "cache-price-conflict",
+      "source": "preview-release",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Homepage lists CAD 0.007 read and 0.14 write per million; December 8 release lists CAD 0.07 and 0.175. Both visible at review; current billing unresolved, do not select the cheaper claim."
     }
   ],
   "decision_scope": "inference_candidate"

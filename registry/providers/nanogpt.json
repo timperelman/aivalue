@@ -23,6 +23,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Routing, retention and TEE measurement qualifications"
+    },
+    {
+      "id": "api-usage",
+      "url": "https://nano-gpt.com/use-cases/llm-api",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Subscription API inclusion, concurrency, request limit and logging exceptions"
     }
   ],
   "plans": [
@@ -36,14 +43,105 @@
       "currency": "USD",
       "period": "month",
       "mechanism": "subscription",
-      "details": "60M weighted input tokens/week, cached inputs count fully, 2x on listed models including MiniMax M4; included-model outputs free; specific provider selection and many closed models billed separately; reset Monday UTC. Exact included route privacy not established.",
+      "details": "60M weighted input tokens/week, cached inputs count fully, 2x on listed models including MiniMax M4; included-model outputs free; specific provider selection and many closed models billed separately; reset Monday UTC. Exact included route privacy not established. Subscription API 16 concurrent requests, 60 requests/minute; PAYG overflow separate.",
       "metrics": {
         "weekly_weighted_input": {
           "value": 60000000,
           "unit": "weighted_token/week",
           "basis": "nanogpt-pro-v1"
+        },
+        "included_units": {
+          "value": 60000000,
+          "unit": "quota_unit/week",
+          "basis": "nanogpt-pro-v1"
+        },
+        "concurrency": {
+          "value": 16,
+          "unit": "request"
         }
-      }
+      },
+      "route_ids": [
+        "minimax-m4",
+        "glm-5-4",
+        "deepseek-v4-pro-0813"
+      ],
+      "route_metrics": [
+        {
+          "id": "weights-minimax-m4",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "route_id": "minimax-m4",
+          "metrics": {
+            "quota_input_per_token": {
+              "value": 2,
+              "unit": "quota_unit/token",
+              "basis": "nanogpt-pro-v1"
+            },
+            "quota_cached_input_per_token": {
+              "value": 2,
+              "unit": "quota_unit/token",
+              "basis": "nanogpt-pro-v1"
+            },
+            "quota_output_per_token": {
+              "value": 0,
+              "unit": "quota_unit/token",
+              "basis": "nanogpt-pro-v1"
+            }
+          }
+        },
+        {
+          "id": "weights-glm-5-4",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "route_id": "glm-5-4",
+          "metrics": {
+            "quota_input_per_token": {
+              "value": 2,
+              "unit": "quota_unit/token",
+              "basis": "nanogpt-pro-v1"
+            },
+            "quota_cached_input_per_token": {
+              "value": 2,
+              "unit": "quota_unit/token",
+              "basis": "nanogpt-pro-v1"
+            },
+            "quota_output_per_token": {
+              "value": 0,
+              "unit": "quota_unit/token",
+              "basis": "nanogpt-pro-v1"
+            }
+          }
+        },
+        {
+          "id": "weights-deepseek-v4-pro-0813",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-15",
+          "review_after": "2026-12-22",
+          "route_id": "deepseek-v4-pro-0813",
+          "metrics": {
+            "quota_input_per_token": {
+              "value": 2,
+              "unit": "quota_unit/token",
+              "basis": "nanogpt-pro-v1"
+            },
+            "quota_cached_input_per_token": {
+              "value": 2,
+              "unit": "quota_unit/token",
+              "basis": "nanogpt-pro-v1"
+            },
+            "quota_output_per_token": {
+              "value": 0,
+              "unit": "quota_unit/token",
+              "basis": "nanogpt-pro-v1"
+            }
+          }
+        }
+      ]
     }
   ],
   "routes": [
@@ -61,6 +159,51 @@
       "attestation": "provider_claimed",
       "details": "Provider describes quote validation against host-provided measurement, not independently reproduced. Exact retention/training and subscription inclusion not established.",
       "effective_until": null
+    },
+    {
+      "id": "minimax-m4",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "MiniMax M4",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Included model at 2x input debit; cached input counts fully, output included. Automatic routing only; provider pinning bills separately, privacy remains unknown.",
+      "effective_until": null
+    },
+    {
+      "id": "glm-5-4",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "GLM 5.4",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Included model at 2x input debit; cached input counts fully, output included. Automatic routing only; provider pinning bills separately, privacy remains unknown.",
+      "effective_until": null
+    },
+    {
+      "id": "deepseek-v4-pro-0813",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "DeepSeek V4 Pro 0813",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Included model at 2x input debit; cached input counts fully, output included. Automatic routing only; provider pinning bills separately, privacy remains unknown.",
+      "effective_until": null
     }
   ],
   "offers": [],
@@ -72,6 +215,14 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "summary": "Initial card minimum $1; subsequent card minimum $5; crypto from $0.10; taxes/spreads/fees depend on checkout."
+    },
+    {
+      "id": "api-limits",
+      "source": "api-usage",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "Subscription API requests: 16 concurrent, 60/minute. Provider selection and overflow charge separately; text error logging exceptions exist outside scrubbed ZDR requests."
     }
   ],
   "decision_scope": "inference_candidate"

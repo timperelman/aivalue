@@ -16,6 +16,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Plans, compute budget, privacy, model list date and trial"
+    },
+    {
+      "id": "plan-catalog",
+      "url": "https://standardcompute.com/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-15",
+      "locator": "Same model catalogue for every plan; monthly compute budgets"
     }
   ],
   "plans": [
@@ -29,14 +36,23 @@
       "currency": "USD",
       "period": "month",
       "mechanism": "subscription",
-      "details": "Monthly compute budget equals price, no short/week windows; unused resets. Provider-specific route and account settings not mapped.",
+      "details": "Monthly compute budget equals price, no short/week windows; unused resets. Provider-specific route and account settings not mapped. Shared catalog per pricing source; current endpoint and rate require confirmation.",
       "metrics": {
         "monthly_compute_budget": {
           "value": 19,
           "unit": "USD/month",
           "basis": "standard-compute-v1"
         }
-      }
+      },
+      "route_ids": [
+        "deepseek-v4-1-flash-1017",
+        "minimax-m3-1-flash",
+        "glm-5-3",
+        "glm-5-3-flash",
+        "kimi-k3-1-pro",
+        "mimo-v2-6-pro",
+        "mimo-v2-6-flash"
+      ]
     },
     {
       "id": "economy",
@@ -48,14 +64,23 @@
       "currency": "USD",
       "period": "month",
       "mechanism": "subscription",
-      "details": "Monthly compute budget equals price, no short/week windows; unused resets. Provider-specific route and account settings not mapped.",
+      "details": "Monthly compute budget equals price, no short/week windows; unused resets. Provider-specific route and account settings not mapped. Shared catalog per pricing source; current endpoint and rate require confirmation.",
       "metrics": {
         "monthly_compute_budget": {
           "value": 39,
           "unit": "USD/month",
           "basis": "standard-compute-v1"
         }
-      }
+      },
+      "route_ids": [
+        "deepseek-v4-1-flash-1017",
+        "minimax-m3-1-flash",
+        "glm-5-3",
+        "glm-5-3-flash",
+        "kimi-k3-1-pro",
+        "mimo-v2-6-pro",
+        "mimo-v2-6-flash"
+      ]
     },
     {
       "id": "standard",
@@ -67,14 +92,23 @@
       "currency": "USD",
       "period": "month",
       "mechanism": "subscription",
-      "details": "Monthly compute budget equals price, no short/week windows; unused resets. Provider-specific route and account settings not mapped.",
+      "details": "Monthly compute budget equals price, no short/week windows; unused resets. Provider-specific route and account settings not mapped. Shared catalog per pricing source; current endpoint and rate require confirmation.",
       "metrics": {
         "monthly_compute_budget": {
           "value": 89,
           "unit": "USD/month",
           "basis": "standard-compute-v1"
         }
-      }
+      },
+      "route_ids": [
+        "deepseek-v4-1-flash-1017",
+        "minimax-m3-1-flash",
+        "glm-5-3",
+        "glm-5-3-flash",
+        "kimi-k3-1-pro",
+        "mimo-v2-6-pro",
+        "mimo-v2-6-flash"
+      ]
     },
     {
       "id": "pro",
@@ -86,17 +120,132 @@
       "currency": "USD",
       "period": "month",
       "mechanism": "subscription",
-      "details": "Monthly compute budget equals price, no short/week windows; unused resets. Provider-specific route and account settings not mapped.",
+      "details": "Monthly compute budget equals price, no short/week windows; unused resets. Provider-specific route and account settings not mapped. Shared catalog per pricing source; current endpoint and rate require confirmation.",
       "metrics": {
         "monthly_compute_budget": {
           "value": 249,
           "unit": "USD/month",
           "basis": "standard-compute-v1"
         }
-      }
+      },
+      "route_ids": [
+        "deepseek-v4-1-flash-1017",
+        "minimax-m3-1-flash",
+        "glm-5-3",
+        "glm-5-3-flash",
+        "kimi-k3-1-pro",
+        "mimo-v2-6-pro",
+        "mimo-v2-6-flash"
+      ]
     }
   ],
-  "routes": [],
+  "routes": [
+    {
+      "id": "deepseek-v4-1-flash-1017",
+      "source": "facts",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Model in 6 December catalog; exact model can be pinned but upstream can change. Optional compliance rules require account configuration, not unconditional end-to-end ZDR.",
+      "effective_until": null
+    },
+    {
+      "id": "minimax-m3-1-flash",
+      "source": "facts",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "MiniMax M3.1 Flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Model in 6 December catalog; exact model can be pinned but upstream can change. Optional compliance rules require account configuration, not unconditional end-to-end ZDR.",
+      "effective_until": null
+    },
+    {
+      "id": "glm-5-3",
+      "source": "facts",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "GLM 5.3",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Model in 6 December catalog; exact model can be pinned but upstream can change. Optional compliance rules require account configuration, not unconditional end-to-end ZDR.",
+      "effective_until": null
+    },
+    {
+      "id": "glm-5-3-flash",
+      "source": "facts",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "GLM 5.3 Flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Model in 6 December catalog; exact model can be pinned but upstream can change. Optional compliance rules require account configuration, not unconditional end-to-end ZDR.",
+      "effective_until": null
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "source": "facts",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "Kimi K3.1 Pro",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Model in 6 December catalog; exact model can be pinned but upstream can change. Optional compliance rules require account configuration, not unconditional end-to-end ZDR.",
+      "effective_until": null
+    },
+    {
+      "id": "mimo-v2-6-pro",
+      "source": "facts",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "MiMo V2.6 Pro",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Model in 6 December catalog; exact model can be pinned but upstream can change. Optional compliance rules require account configuration, not unconditional end-to-end ZDR.",
+      "effective_until": null
+    },
+    {
+      "id": "mimo-v2-6-flash",
+      "source": "facts",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "model": "MiMo V2.6 Flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Model in 6 December catalog; exact model can be pinned but upstream can change. Optional compliance rules require account configuration, not unconditional end-to-end ZDR.",
+      "effective_until": null
+    }
+  ],
   "offers": [],
   "observations": [
     {
@@ -106,6 +255,14 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "summary": "Gateway declares no prompt/response storage/training, optional upstream ZDR and region rules; region rule does not constrain gateway itself. Model list dated Dec 6; exact scope requires fresh endpoint evidence."
+    },
+    {
+      "id": "shared-catalog",
+      "source": "plan-catalog",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-15",
+      "review_after": "2026-12-22",
+      "summary": "All plans use the same model catalog. Exact per-model upstream and rates are not established by the plan price."
     }
   ],
   "decision_scope": "inference_candidate"
