@@ -1,0 +1,83 @@
+{
+  "base_commit": "b14dc030fe820329a1f1f2914ba8eaa1dacaea6c",
+  "as_of": "2026-12-16",
+  "scope": "AV-11 manual receipt path and AV-04/05/06 scoped documentary evidence",
+  "retrieval": {
+    "review_recorded_at": "2026-12-16T04:30:08.040Z",
+    "sources": 4,
+    "raw_bytes_available": 0,
+    "status": "retrieved_uncompared",
+    "automatic_promotion": false
+  },
+  "native_scoped": {
+    "node": "v22.16.0",
+    "refresh_tests": "PASS",
+    "validateDecisionData": "PASS for Venice record",
+    "due_sources_before": 5,
+    "semantic_delta_additions": 6,
+    "consumer": "original decision.mjs/lifecycle.mjs with SHA-matched original dependencies; Venice-only before/after",
+    "before": {
+      "frontier": "venice/glm-5-3-flash-payg/glm-5-3-flash",
+      "cost_usd": 3.65
+    },
+    "after": {
+      "frontier": "venice/deepseek-v4-1-flash-1017-payg/deepseek-v4-1-flash-1017",
+      "cost_usd": 2.5
+    },
+    "decision_status": "conditional_frontier_incomplete",
+    "additional_adverse": [
+      "duplicate approval identity with alternate URL rejected",
+      "real Venice due read-only",
+      "exclusive predecessor retirement cutoff",
+      "strict no-cache and unknown automation rights abstain"
+    ]
+  },
+  "export_recovery": {
+    "provider_records": 73,
+    "baseline_exports_byte_hash_matched": 9,
+    "method": "original render function text matched; canonical input tree blobs checked"
+  },
+  "remaining": [
+    "native combined verify-native.sh on complete candidate; connector-fed semantic tests are not a substitute",
+    "confirm actual predecessor removal and conflicting price",
+    "Qwen cached rate, account eligibility, actual quality, cache behavior, automation rights and attestation",
+    "AV-16 authorized real measurement"
+  ],
+  "terminal_acceptance": false,
+  "connector_full_registry": {
+    "runtime": "connector-fed ECMAScript execution; original module functions with import/export adapter, no Node filesystem CLI or shell verifier",
+    "provider_count": 73,
+    "metric_dictionary_validation": "PASS",
+    "original_assertions": 96,
+    "status": "PASS",
+    "corrected_oracles": [
+      "inclusive start equality",
+      "due immutability",
+      "real linked eligible witness set",
+      "training witness set"
+    ],
+    "actual_full_registry_consumer": {
+      "frontier": [
+        "venice/deepseek-v4-1-flash-1017-payg/deepseek-v4-1-flash-1017"
+      ],
+      "cost_usd": 2.5,
+      "status": "conditional_frontier_incomplete",
+      "due_sources": 7
+    },
+    "combined_hetzner": "PASS: full original four semantic suites, complete candidate registry"
+  },
+  "hetzner": {
+    "review_recorded_at": "2026-12-16T04:36:37.067Z",
+    "retrieved_uncompared": 4,
+    "raw_bytes_available": 0,
+    "semantic_delta_additions": 9,
+    "native_scoped": "PASS: original decision/lifecycle modules, 0 to 3 documentary text routes, no linked price-qualified route, strict no-cache abstention",
+    "consumer": "examples/hetzner-eu-zdr.json",
+    "price_status": "unresolved numerical token rates and account currency; no economic ranking",
+    "remaining": [
+      "actual account admission/attestation",
+      "Kolibri versus Bienenelfe identity",
+      "exact pricing and billing currency"
+    ]
+  }
+}

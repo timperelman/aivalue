@@ -5,6 +5,7 @@ import {validate,query,render} from "./core.mjs";
 import {decide,newProvider,fieldIndex} from "./decision.mjs";
 import {dueSources,semanticChanges,receiptMetrics} from "./lifecycle.mjs";
 import {quotaAssess} from "./quota.mjs";
+import {runRefreshTests} from "../tests/refresh.test.mjs";
 import {runQuotaTests} from "../tests/quota.test.mjs";
 import {runLifecycleTests} from "../tests/lifecycle.test.mjs";
 import {runDecisionTests} from "../tests/decision.test.mjs";
@@ -16,7 +17,7 @@ const day=read("registry/meta.json").snapshot;
 const [cmd,...args]=process.argv.slice(2);
 const errors=validate(records,read("registry/metrics.json"));if(errors.length)throw Error(errors.join("\n"));
 if(cmd==="validate"){console.log("Valid providers: "+records.length)}
-else if(cmd==="test"){runTests(records,day);runDecisionTests(records,day);runLifecycleTests(records,day);runQuotaTests(records,day)}
+else if(cmd==="test"){runTests(records,day);runDecisionTests(records,day);runLifecycleTests(records,day);runQuotaTests(records,day);runRefreshTests()}
 else if(cmd==="generate"||cmd==="check"){
  for(const [p,c] of Object.entries(render(records,day))){
   const dest=path.join(root,p);

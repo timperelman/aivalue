@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "providers": [
     {
       "schema_version": "1.0.0",
@@ -2548,10 +2548,102 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "Inference API product announcement"
+        },
+        {
+          "id": "api-data-protection",
+          "url": "https://docs.hetzner.com/ai/inference-api/data-protection/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-16",
+          "locator": "Processing in EU; no storage; prompt caching"
+        },
+        {
+          "id": "api-models",
+          "url": "https://docs.hetzner.com/ai/inference-api/models/models-and-licences/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-16",
+          "locator": "Model names in the API; license and changes"
+        },
+        {
+          "id": "api-product",
+          "url": "https://www.hetzner.com/ai/inference-api/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-16",
+          "locator": "Model table and FAQ: prices, limits, automation and retention"
+        },
+        {
+          "id": "api-billing",
+          "url": "https://docs.hetzner.com/ai/inference-api/billing/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-16",
+          "locator": "Billing model, calculated tokens and rounding"
         }
       ],
       "plans": [],
-      "routes": [],
+      "routes": [
+        {
+          "id": "glm-5-3",
+          "source": "api-data-protection",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-16",
+          "review_after": "2026-12-22",
+          "model": "GLM 5.3",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "permitted",
+          "attestation": "unknown",
+          "details": "Hetzner Inference API: provider-declared zero prompt/output retention and no training; intermediate prefix cache automatically retained briefly in RAM; Germany/Finland EU processing with no location choice. Continuous automated use expressly supported within token/account limits and applicable terms. No attestation or actual account admission verified. API ID zai-org/GLM-5.3 confirmed by api-models; automation and RAM cache by api-product.",
+          "effective_until": null,
+          "metrics": {
+            "processing_region": {
+              "value": "EU",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "glm-5-3-flash",
+          "source": "api-data-protection",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-16",
+          "review_after": "2026-12-22",
+          "model": "GLM 5.3 Flash",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "permitted",
+          "attestation": "unknown",
+          "details": "Hetzner Inference API: provider-declared zero prompt/output retention and no training; intermediate prefix cache automatically retained briefly in RAM; Germany/Finland EU processing with no location choice. Continuous automated use expressly supported within token/account limits and applicable terms. No attestation or actual account admission verified. API ID zai-org/GLM-5.3-Flash confirmed by api-models; automation and RAM cache by api-product.",
+          "effective_until": null,
+          "metrics": {
+            "processing_region": {
+              "value": "EU",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "qwen4-35b-a3b",
+          "source": "api-data-protection",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-16",
+          "review_after": "2026-12-22",
+          "model": "Qwen 4 35B A3B",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "permitted",
+          "attestation": "unknown",
+          "details": "Hetzner Inference API: provider-declared zero prompt/output retention and no training; intermediate prefix cache automatically retained briefly in RAM; Germany/Finland EU processing with no location choice. Continuous automated use expressly supported within token/account limits and applicable terms. No attestation or actual account admission verified. API ID Qwen/Qwen4-35B-A3B confirmed by api-models; automation and RAM cache by api-product.",
+          "effective_until": null,
+          "metrics": {
+            "processing_region": {
+              "value": "EU",
+              "unit": "category"
+            }
+          }
+        }
+      ],
       "offers": [],
       "observations": [
         {
@@ -2561,6 +2653,22 @@
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22",
           "summary": "Open-weight inference API hosted in Europe and zero-retention marketing claim; endpoint-specific policy, rates and training terms not established."
+        },
+        {
+          "id": "api-billing-unresolved",
+          "source": "api-billing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-16",
+          "review_after": "2026-12-22",
+          "summary": "Per-model PAYG token components in EUR or USD by account; no base fee; VAT excluded, each monthly token-type/model/inference-token line rounded up to a cent. Exact numeric rates not exposed by retrieved product-page rendering; do not rank costs. Revisit rendered price table or authorized account model catalog; no account creation or spending."
+        },
+        {
+          "id": "api-model-disposition",
+          "source": "api-models",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-16",
+          "review_after": "2026-12-22",
+          "summary": "Three text models confirmed by both current sources; Kolibri 1 API documentation and Bienenelfe 1 product table differ, so no new route for that name pending reconciliation. BGE M3 (BAAI/bge-m3) is an embedding model, not substituted for text-generation workload. Recheck current authoritative model list and scope."
         }
       ],
       "decision_scope": "inference_candidate"
@@ -9683,6 +9791,20 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "Model API, pricing and privacy classification"
+        },
+        {
+          "id": "deepseek-v4-flash-0731-model",
+          "url": "https://venice.ai/models/deepseek-v4-flash-0731",
+          "kind": "provider_document",
+          "observed_at": "2026-12-16",
+          "locator": "Model API ID, privacy classification, Pricing table and FAQ; scheduled removal notice where applicable"
+        },
+        {
+          "id": "deepseek-v4-1-flash-1017-model",
+          "url": "https://venice.ai/models/deepseek-v4-1-flash-1017",
+          "kind": "provider_document",
+          "observed_at": "2026-12-16",
+          "locator": "Model API ID, privacy classification, Pricing table and FAQ; scheduled removal notice where applicable"
         }
       ],
       "plans": [
@@ -9768,6 +9890,35 @@
               "unit": "USD/Mtoken"
             }
           }
+        },
+        {
+          "id": "deepseek-v4-1-flash-1017-payg",
+          "source": "deepseek-v4-1-flash-1017-model",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-16",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Private classification, corroborated by privacy-policy source: documentary prompts/outputs retention and training claim only; cache behavior, automated-use rights and attestation remain unknown; metadata/legal exceptions apply.",
+          "route_ids": [
+            "deepseek-v4-1-flash-1017"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.3,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.01,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 1.2,
+              "unit": "USD/Mtoken"
+            }
+          }
         }
       ],
       "routes": [
@@ -9815,6 +9966,36 @@
           "attestation": "unknown",
           "details": "Anonymized classification only: downstream provider may retain or use content under its policies; no end-to-end ZDR established.",
           "effective_until": null
+        },
+        {
+          "id": "deepseek-v4-flash-0731",
+          "source": "deepseek-v4-flash-0731-model",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-16",
+          "review_after": "2026-12-22",
+          "model": "DeepSeek V4 Flash 0731",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Private classification, corroborated by privacy-policy source: documentary prompts/outputs retention and training claim only; cache behavior, automated-use rights and attestation remain unknown; metadata/legal exceptions apply. Provider announces removal December 23; exclusive cutoff used conservatively, actual removal not observed. Conflicting prices prevent a linked plan.",
+          "effective_until": "2026-12-23"
+        },
+        {
+          "id": "deepseek-v4-1-flash-1017",
+          "source": "deepseek-v4-1-flash-1017-model",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-16",
+          "review_after": "2026-12-22",
+          "model": "DeepSeek V4.1 Flash 1017",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "details": "Private classification, corroborated by privacy-policy source: documentary prompts/outputs retention and training claim only; cache behavior, automated-use rights and attestation remain unknown; metadata/legal exceptions apply.",
+          "effective_until": null
         }
       ],
       "offers": [],
@@ -9826,6 +10007,14 @@
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22",
           "summary": "Provider distinguishes fully private models from anonymized third-party models. Endpoint-specific policy and pricing required; do not apply privacy claim universally."
+        },
+        {
+          "id": "deepseek-v4-flash-0731-rate-conflict",
+          "source": "deepseek-v4-flash-0731-model",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-16",
+          "review_after": "2026-12-22",
+          "summary": "Standard pricing tables/FAQ disagree: input/output/cached input USD/Mtoken 0.13/0.26/0.03 versus 0.17/0.35/0.04. No price admitted. Recheck exact API model listing and removal announcement."
         }
       ],
       "decision_scope": "inference_candidate"

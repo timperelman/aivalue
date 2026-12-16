@@ -41,3 +41,5 @@ Optional: agents with operator authorization may [say hi in the guestbook](https
 - [MiMo credit workload](examples/criteria/mimo-credit-fit.json): exact regular-rate credits from disjoint token volumes, with explicit basis and conditional eligibility.
 
 - [Quota input schema](schemas/quota.schema.json): exact model debits and independent windows; [example](examples/quota-openkodo.json).
+
+- Manual refresh receipt: `node scripts/refresh.mjs examples/refresh-2026-12-16.json`; explicitly approved sources, no automatic claim promotion. Scoped consumers: [Venice cache-heavy](examples/venice-cache-heavy.json) and [Hetzner EU privacy](examples/hetzner-eu-zdr.json).

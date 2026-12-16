@@ -1,0 +1,39 @@
+{
+  "as_of": "2026-12-16",
+  "scope": "route",
+  "provider_ids": [
+    "hetzner"
+  ],
+  "require": [
+    {
+      "key": "route.retention",
+      "op": "eq",
+      "value": "declared_zero",
+      "unit": "category"
+    },
+    {
+      "key": "route.training",
+      "op": "eq",
+      "value": "prohibited",
+      "unit": "category"
+    },
+    {
+      "key": "route.cache",
+      "op": "eq",
+      "value": "volatile_kv",
+      "unit": "category"
+    },
+    {
+      "key": "route.automated_use",
+      "op": "eq",
+      "value": "permitted",
+      "unit": "category"
+    },
+    {
+      "key": "route.metric.processing_region",
+      "op": "eq",
+      "value": "EU",
+      "unit": "category"
+    }
+  ]
+}
