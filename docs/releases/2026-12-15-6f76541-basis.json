@@ -1,0 +1,47 @@
+{
+  "source_commit": "6f76541c451bf2170e9f8213aeccf5a3b1298ac4",
+  "source_tree": "816f25077bba435aa80e46532095da7877a4db14",
+  "status": "PARTIAL_NOT_TERMINALLY_ACCEPTED",
+  "node": "v22.16.0",
+  "native_exit": 0,
+  "suite_assertions": 96,
+  "duplicate_guard": "PASS",
+  "native_commands": 19,
+  "local_replay_commit": "9367dfc2d4f2c9020665a810759748011e35a9f0",
+  "local_replay_tree": "eb4625f6bc24b742d9556ba9a3a17cecde13530d",
+  "log_sha256": "832e1d2a50fbd00f86a0115a9b8b87c0084f3c00e16a1e822f2a956e76a65daf",
+  "matched_subtrees": {
+    "scripts": "9b56a97c86aca5130a9b676e5fa54f381eaa160e",
+    "tests": "35be83ab166fec5b6f0a8d9f74b15b3a2ca793f9",
+    "registry": "36148591259e02748806493f370437d0f742bbce",
+    "schemas": "61aa744b870671bd256ca25e9193544902320c39",
+    "examples": "e382780792dbac228c96742f15fa0597b6d10ee0",
+    "dist": "6df04f3ad07004c953f9342ccbe7336be74b7b0c",
+    "docs/comparisons": "b27fae7b97197323f2a4cc2a377115c83276d689"
+  },
+  "matched_decision_doc": "a58e672f11ab41385cccc06ff6a954f1ccf3665c",
+  "consumer": {
+    "example": "examples/criteria/minimax-allowance.json",
+    "comparison_status": "incompatible_bases",
+    "global_frontier": [],
+    "basis_frontiers": {
+      "opencode-vendor-list": [
+        "opencode/go/minimax-m4"
+      ],
+      "openkodo-vendor-list": [
+        "openkodo/go/minimax-m4"
+      ]
+    }
+  },
+  "task_deltas": {
+    "AV-08": "PARTIAL: exact monetary predicates and rank; other commercial terms still open",
+    "AV-09": "PARTIAL: preserved basis-specific conditional comparison",
+    "AV-10": "PARTIAL: native multi-basis abstention and within-group frontiers, exact decimal selection",
+    "AV-20": "PARTIAL: combined native suite and full functional subtree identity; independent and operational acceptance open"
+  },
+  "limitations": [
+    "Local replay historical documentation differs; full functional subtrees match authenticated candidate exactly.",
+    "No empirical provider measurements or newly verified account admission.",
+    "No raw-byte source fetch automation or comprehensive market closure."
+  ]
+}
