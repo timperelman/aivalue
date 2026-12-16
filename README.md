@@ -56,3 +56,5 @@ Measured evidence can be supplied to `decide` using `--receipts`; see [evaluatio
 [Release manifest](docs/releases/2026-12-15-061eab1.json) pins the source and nine derived exports. [Execution receipt](docs/research/2026-12-15-execution-status.json) reconciles the 24 original tasks and distinguishes connector verification from open native and empirical acceptance.
 
 Updated verified snapshot: [quota and credit-feasibility release](docs/releases/2026-12-15-9427f49.json) (73 documentary catalogue entries, conditional decisions; native CLI acceptance still pending).
+
+Native CLI verification: [observed receipt](docs/releases/2026-12-15-973f500-native.json). Exact source passed in Node 22 and Node 24; the earlier native-execution blocker is superseded. Remaining evidence and consumer acceptance are tracked in issue #5.

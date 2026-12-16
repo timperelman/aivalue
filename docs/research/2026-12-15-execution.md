@@ -24,3 +24,7 @@ OpenKodo billing and FAQ now supply 24 model/plan links and revised quota rules,
 ### Exact quota and decision consumer verification
 
 Updated release: [manifest](../releases/2026-12-15-9427f49.json). The OpenKodo example fits the monthly quota but exceeds the weekly quota; the MiMo credit-fit example conditionally selects Lite. All 82 connector-suite assertions and 18 virtual CLI checks passed; 73 canonical records, nine regenerated views and 16 input/source blobs matched the candidate tree. Node executed 16 assertions against the two hash-identical native modules using a selected documentary projection. Full native CLI remains NOT_RUN; the pinned verifier passed Bash syntax checking.
+
+## Native acceptance replay
+
+The owner supplied the exact source ZIP and successful native log. All 134 source files reproduce authenticated tree `eb8905df4d1bf80f0852f75695f41520c692ad8b` at commit `973f500e60b9ae7e37ca28e296992dd2589172db`. The actual original verifier passed with Node v24.20.0 on the owner host (supplied receipt), and was reproduced with Node v22.16.0 in the ChatGPT backend on a local replay commit with the identical tree. Both logs contain 82 suite assertions and a separate duplicate guard. Additional native paths for receipts, stdin and identical-snapshot changes passed. AV-01 accepted; AV-20 native execution predicate satisfied, other original obligations open. See [native receipt](../releases/2026-12-15-973f500-native.json).
