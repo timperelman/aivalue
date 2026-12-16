@@ -100,7 +100,8 @@
                 "enum": [
                   "month",
                   "member_month",
-                  "usage"
+                  "usage",
+                  "30d"
                 ]
               },
               "mechanism": {
