@@ -342,5 +342,69 @@
       "No empirical provider measurements or newly verified account admission.",
       "No raw-byte source fetch automation or comprehensive market closure."
     ]
+  },
+  "continuation_20261215_payg": {
+    "source_commit": "d2543dd537717c4825f0a320a6ee39c0aaa1b950",
+    "source_tree": "cfc5c71581c9787e4428c288dd98ad5df9de6063",
+    "status": "PARTIAL_NOT_TERMINALLY_ACCEPTED",
+    "as_of": "2026-12-15",
+    "coverage": {
+      "catalogue": 73,
+      "documentary": 73,
+      "linked_providers": 28,
+      "plans": 109,
+      "routes": 149,
+      "added_links": 13
+    },
+    "native": {
+      "node": "v22.16.0",
+      "exit": 0,
+      "suite_assertions": 96,
+      "duplicate_guard": "PASS",
+      "commands": 19,
+      "local_replay_commit": "d6adcc0f34e1ae9534e7172e78e260ef6ae6960c",
+      "local_replay_tree": "96f379cc4d93b4c5c73bfc79d7682a7ea990d144",
+      "log_sha256": "a49246a03e1305d799ec43e9fa35b951fe55488e256401bd61905b832bb5d04e",
+      "matched_functional_subtrees": {
+        "scripts": "9b56a97c86aca5130a9b676e5fa54f381eaa160e",
+        "tests": "35be83ab166fec5b6f0a8d9f74b15b3a2ca793f9",
+        "registry": "f48b0c0ad05545795fcacc8543e8abca4cb47f63",
+        "schemas": "61aa744b870671bd256ca25e9193544902320c39",
+        "examples": "e382780792dbac228c96742f15fa0597b6d10ee0",
+        "dist": "f87c03de233859b976b16f23c53e359aa1070c92",
+        "docs/comparisons": "a193e50e936889cbbde1a39cbd0abe7bb7bd99b9",
+        "docs/decision.md": "a58e672f11ab41385cccc06ff6a954f1ccf3665c"
+      }
+    },
+    "consumer": {
+      "scope": "linked",
+      "provider_ids": [
+        "deepinfra",
+        "venice",
+        "novita"
+      ],
+      "model": "GLM 5.3 Flash",
+      "requires": [
+        "declared_zero",
+        "prohibited_training"
+      ],
+      "input_tokens": 10000000,
+      "output_tokens": 1000000,
+      "documentary_cost_USD": 2,
+      "frontier": [
+        "venice/glm-5-3-flash-payg/glm-5-3-flash"
+      ],
+      "undetermined": [
+        "deepinfra/glm-5-3-flash-payg/glm-5-3-flash",
+        "novita/glm-5-3-flash-payg/glm-5-3-flash"
+      ]
+    },
+    "limitations": [
+      "Provider declarations, not operational verification.",
+      "DeepInfra discount expiry unspecified; short review boundary.",
+      "Novita MiniMax earlier listing stale pending reconciliation.",
+      "No credentials, paid inference, raw source byte retrieval, account-specific rights or independent cold consumer acceptance.",
+      "Local replay differs in historical documentation; functional subtree hashes identical."
+    ]
   }
 }
