@@ -1,0 +1,661 @@
+{
+  "schema_version": 1,
+  "status": "discovery_only",
+  "policy": {
+    "public": "Authorized public data only",
+    "confidential": "Require current scoped contractual confidentiality, training and secondary-use evidence",
+    "restricted": "Require separately qualified controlled infrastructure",
+    "encrypted_storage": "Independent client encryption and key custody; metadata and availability remain exposed; not a plaintext compute authorization",
+    "unknown": "Fails closed for required predicates"
+  },
+  "records": [
+    {
+      "id": "neon",
+      "category": "database",
+      "source_url": "https://neon.com/pricing",
+      "use_case": "Serverless PostgreSQL",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "supabase",
+      "category": "database",
+      "source_url": "https://supabase.com/pricing",
+      "use_case": "PostgreSQL, authentication; self-hosting candidate",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "turso",
+      "category": "database",
+      "source_url": "https://turso.tech",
+      "use_case": "Distributed SQLite-compatible storage",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "cloudflare-d1",
+      "category": "database",
+      "source_url": "https://developers.cloudflare.com/d1/",
+      "use_case": "Serverless SQL",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "mongodb-atlas",
+      "category": "database",
+      "source_url": "https://www.mongodb.com/pricing",
+      "use_case": "Document database",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "firebase",
+      "category": "backend",
+      "source_url": "https://firebase.google.com/pricing",
+      "use_case": "Database and authentication",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "upstash",
+      "category": "backend",
+      "source_url": "https://upstash.com/pricing",
+      "use_case": "Redis-compatible storage and queues",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "convex",
+      "category": "backend",
+      "source_url": "https://convex.dev",
+      "use_case": "Reactive backend",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "cloudflare-workers",
+      "category": "compute",
+      "source_url": "https://developers.cloudflare.com/workers/platform/pricing/",
+      "use_case": "Lightweight APIs",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "vercel",
+      "category": "hosting",
+      "source_url": "https://vercel.com/pricing",
+      "use_case": "Check commercial-use eligibility",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "netlify",
+      "category": "hosting",
+      "source_url": "https://www.netlify.com/pricing/",
+      "use_case": "Web hosting",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "github-actions",
+      "category": "compute",
+      "source_url": "https://github.com/features/actions",
+      "use_case": "CI; check runner eligibility and billing",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "gitlab",
+      "category": "compute",
+      "source_url": "https://about.gitlab.com/pricing/",
+      "use_case": "Git and CI",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "oracle-cloud",
+      "category": "compute",
+      "source_url": "https://www.oracle.com/cloud/free/",
+      "use_case": "Virtual machines; capacity and reclamation constraints",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "colab",
+      "category": "compute",
+      "source_url": "https://colab.research.google.com",
+      "use_case": "Public research notebooks",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "kaggle",
+      "category": "compute",
+      "source_url": "https://www.kaggle.com",
+      "use_case": "Public ML experiments",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "huggingface-spaces",
+      "category": "hosting",
+      "source_url": "https://huggingface.co/spaces",
+      "use_case": "Public AI demonstrations",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "cloudflare-r2",
+      "category": "storage",
+      "source_url": "https://developers.cloudflare.com/r2/pricing/",
+      "use_case": "Public assets or client-encrypted backups",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "backblaze-b2",
+      "category": "storage",
+      "source_url": "https://www.backblaze.com/cloud-storage",
+      "use_case": "Client-encrypted backups",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "github-releases",
+      "category": "distribution",
+      "source_url": "https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases",
+      "use_case": "Software distribution",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "huggingface-hub",
+      "category": "distribution",
+      "source_url": "https://huggingface.co",
+      "use_case": "Models and datasets",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "zenodo",
+      "category": "archive",
+      "source_url": "https://zenodo.org",
+      "use_case": "Research artifacts",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "osf",
+      "category": "archive",
+      "source_url": "https://osf.io",
+      "use_case": "Research provenance",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "internet-archive",
+      "category": "archive",
+      "source_url": "https://archive.org",
+      "use_case": "Public archival material",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "proton-drive",
+      "category": "storage",
+      "source_url": "https://proton.me/drive",
+      "use_case": "Client-side encryption candidate",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "mega",
+      "category": "storage",
+      "source_url": "https://mega.io",
+      "use_case": "Client-side encryption candidate",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "filen",
+      "category": "storage",
+      "source_url": "https://filen.io",
+      "use_case": "Client-side encryption candidate",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    }
+  ]
+}
