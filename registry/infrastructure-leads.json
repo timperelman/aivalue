@@ -6,7 +6,8 @@
     "confidential": "Require current scoped contractual confidentiality, training and secondary-use evidence",
     "restricted": "Require separately qualified controlled infrastructure",
     "encrypted_storage": "Independent client encryption and key custody; metadata and availability remain exposed; not a plaintext compute authorization",
-    "unknown": "Fails closed for required predicates"
+    "unknown": "Fails closed for required predicates",
+    "contractual_scope": "Lawfulness, contractual permission, provider declarations, operational approval and technical access are independent. Missing or conflicting evidence is not permission. Corporate policies do not automatically establish product-specific guarantees; end-user notice is not customer notice."
   },
   "records": [
     {
@@ -18,10 +19,26 @@
       "observed_at": null,
       "review_after": null,
       "free_tier": {
-        "availability": "unknown",
-        "quotas": null,
+        "availability": "provider_declared",
+        "quotas": {
+          "projects": 100,
+          "CU_hours_per_project_month": 100,
+          "storage_GB_per_project": 1,
+          "storage_GB_total": 20,
+          "egress_GB_per_project_month": 5,
+          "branches_per_project": 10
+        },
         "commercial_use": "unknown",
-        "overage": "unknown"
+        "overage": "hard_limit_for_listed_postgres_quotas",
+        "evidence": {
+          "source_url": "https://neon.com/pricing",
+          "locator": "Free; FAQ What happens when I hit Free plan limits?",
+          "observed_at": "2026-12-17",
+          "review_after": "2026-12-24",
+          "notes": [
+            "Postgres compute suspends after monthly compute or transfer exhaustion; growth operations fail above storage limit. Project egress is shared with other backend services. AI Gateway prepaid separately; plan availability does not establish every region supports every service."
+          ]
+        }
       },
       "privacy": {
         "confidentiality": "unknown",
@@ -166,10 +183,24 @@
       "observed_at": null,
       "review_after": null,
       "free_tier": {
-        "availability": "unknown",
-        "quotas": null,
+        "availability": "provider_declared",
+        "quotas": {
+          "rows_read_per_day": 5000000,
+          "rows_written_per_day": 100000,
+          "storage_GB_total": 5,
+          "databases": 10
+        },
         "commercial_use": "unknown",
-        "overage": "unknown"
+        "overage": "unknown",
+        "evidence": {
+          "source_url": "https://developers.cloudflare.com/d1/platform/pricing/",
+          "locator": "Billing metrics, Workers Free",
+          "observed_at": "2026-12-17",
+          "review_after": "2026-12-24",
+          "notes": [
+            "Rows read count scanned rows rather than result size; indexes can add writes. Separate per-database limits apply."
+          ]
+        }
       },
       "privacy": {
         "confidentiality": "unknown",
@@ -190,7 +221,14 @@
           "summary": "Company describes subpoena-based subscriber disclosure, generally court orders for other information, emergency exceptions and customer notice unless prohibited. Customer notice is not necessarily end-user notice.",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-17",
-          "review_after": "2027-01-17"
+          "review_after": "2027-01-17",
+          "facts": [
+            {
+              "predicate": "unconditional_customer_notice",
+              "scope": "corporate_government_request_policy",
+              "value": false
+            }
+          ]
         },
         {
           "key": "corporate-abuse",
@@ -310,10 +348,21 @@
       "observed_at": null,
       "review_after": null,
       "free_tier": {
-        "availability": "unknown",
-        "quotas": null,
+        "availability": "provider_declared",
+        "quotas": {
+          "requests_per_day": 100000
+        },
         "commercial_use": "unknown",
-        "overage": "unknown"
+        "overage": "unknown",
+        "evidence": {
+          "source_url": "https://developers.cloudflare.com/workers/platform/limits/",
+          "locator": "Workers Free request limits",
+          "observed_at": "2026-12-17",
+          "review_after": "2026-12-24",
+          "notes": [
+            "Daily request limit resets at midnight UTC; other CPU, memory and subrequest limits apply. Does not cover D1 or R2."
+          ]
+        }
       },
       "privacy": {
         "confidentiality": "unknown",
@@ -334,7 +383,14 @@
           "summary": "Company describes subpoena-based subscriber disclosure, generally court orders for other information, emergency exceptions and customer notice unless prohibited. Customer notice is not necessarily end-user notice.",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-17",
-          "review_after": "2027-01-17"
+          "review_after": "2027-01-17",
+          "facts": [
+            {
+              "predicate": "unconditional_customer_notice",
+              "scope": "corporate_government_request_policy",
+              "value": false
+            }
+          ]
         },
         {
           "key": "corporate-abuse",
@@ -358,10 +414,19 @@
       "observed_at": null,
       "review_after": null,
       "free_tier": {
-        "availability": "unknown",
+        "availability": "provider_declared",
         "quotas": null,
-        "commercial_use": "unknown",
-        "overage": "unknown"
+        "commercial_use": "prohibited",
+        "overage": "unknown",
+        "evidence": {
+          "source_url": "https://vercel.com/legal/terms",
+          "locator": "Subscription plans; Hobby",
+          "observed_at": "2026-12-17",
+          "review_after": "2026-12-24",
+          "notes": [
+            "Hobby is personal/noncommercial only; quota and metering review still needed."
+          ]
+        }
       },
       "privacy": {
         "confidentiality": "unknown",
@@ -393,7 +458,14 @@
           "summary": "Hobby is limited to personal or noncommercial use.",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-17",
-          "review_after": "2027-01-17"
+          "review_after": "2027-01-17",
+          "facts": [
+            {
+              "predicate": "commercial_primary_site",
+              "scope": "free_plan",
+              "value": false
+            }
+          ]
         }
       ]
     },
@@ -406,10 +478,21 @@
       "observed_at": null,
       "review_after": null,
       "free_tier": {
-        "availability": "unknown",
-        "quotas": null,
+        "availability": "provider_declared",
+        "quotas": {
+          "credits_per_month": 300
+        },
         "commercial_use": "unknown",
-        "overage": "unknown"
+        "overage": "unknown",
+        "evidence": {
+          "source_url": "https://www.netlify.com/pricing/",
+          "locator": "Free credit-based plan",
+          "observed_at": "2026-12-17",
+          "review_after": "2026-12-24",
+          "notes": [
+            "Credits cover multiple resources; not equivalent to requests or dollars. Legacy subscription arrangements differ."
+          ]
+        }
       },
       "privacy": {
         "confidentiality": "unknown",
@@ -431,6 +514,24 @@
           "evidence": "provider_declaration",
           "observed_at": "2026-12-17",
           "review_after": "2027-01-17"
+        },
+        {
+          "key": "ordinary-commercial-free",
+          "topic": "commercial_use",
+          "scope": "Credit-based Free plan; ordinary lawful commercial projects, subject to AUP and terms",
+          "source_url": "https://www.netlify.com/solutions/web-applications/",
+          "locator": "Free plan commercial use",
+          "summary": "Provider states ordinary commercial use is not restricted by the Free plan itself. This is not a determination of compatibility for any particular regulated activity.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2026-12-24",
+          "facts": [
+            {
+              "predicate": "commercial_primary_site",
+              "scope": "free_plan",
+              "value": true
+            }
+          ]
         }
       ]
     },
@@ -626,7 +727,14 @@
           "summary": "Company describes subpoena-based subscriber disclosure, generally court orders for other information, emergency exceptions and customer notice unless prohibited. Customer notice is not necessarily end-user notice.",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-17",
-          "review_after": "2027-01-17"
+          "review_after": "2027-01-17",
+          "facts": [
+            {
+              "predicate": "unconditional_customer_notice",
+              "scope": "corporate_government_request_policy",
+              "value": false
+            }
+          ]
         },
         {
           "key": "corporate-abuse",
@@ -997,7 +1105,14 @@
           "summary": "Application machines and volumes run in selected regions; platform logs, control plane, metrics and standard volume snapshots are processed in the US regardless of deployment region. Images and builds are not region-bound.",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-17",
-          "review_after": "2027-01-17"
+          "review_after": "2027-01-17",
+          "facts": [
+            {
+              "predicate": "all_operational_data_in_deployment_region",
+              "scope": "standard_machines_and_volumes",
+              "value": false
+            }
+          ]
         }
       ]
     },
@@ -1010,10 +1125,23 @@
       "observed_at": null,
       "review_after": null,
       "free_tier": {
-        "availability": "unknown",
-        "quotas": null,
+        "availability": "provider_declared",
+        "quotas": {
+          "published_site_GB": 1,
+          "soft_bandwidth_GB_per_month": 100,
+          "soft_builds_per_hour": 10
+        },
         "commercial_use": "unknown",
-        "overage": "unknown"
+        "overage": "unknown",
+        "evidence": {
+          "source_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+          "locator": "Usage limits",
+          "observed_at": "2026-12-17",
+          "review_after": "2026-12-24",
+          "notes": [
+            "Build limit has a custom Actions workflow exception. Free Pages cannot be used to operate an online business or a site primarily for commercial transactions or SaaS; this is not a general prohibition of public documentation by businesses."
+          ]
+        }
       },
       "privacy": {
         "confidentiality": "unknown",
@@ -1034,7 +1162,14 @@
           "summary": "Free Pages hosting cannot be used to run an online business, e-commerce site or primarily commercial SaaS/transaction site. Published site size limit 1 GB and soft bandwidth limit 100 GB/month.",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-17",
-          "review_after": "2027-01-17"
+          "review_after": "2027-01-17",
+          "facts": [
+            {
+              "predicate": "commercial_primary_site",
+              "scope": "free_plan",
+              "value": false
+            }
+          ]
         }
       ]
     },
@@ -1082,9 +1217,128 @@
           "summary": "AWS states it makes reasonable efforts to redirect binding enterprise-content requests to customers and notifies when legally permitted.",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-17",
-          "review_after": "2027-01-17"
+          "review_after": "2027-01-17",
+          "facts": [
+            {
+              "predicate": "unconditional_customer_notice",
+              "scope": "enterprise_content_requests",
+              "value": false
+            }
+          ]
         }
       ]
+    }
+  ],
+  "jurisdiction_observations": [
+    {
+      "jurisdiction": "BR",
+      "key": "marco-civil",
+      "scope": "Brazil Law 12.965/2014 arts. 10 and 22",
+      "source_url": "https://planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+      "locator": "Art. 10 §§1–3; Art. 22",
+      "summary": "Covered logs and stored private communications have judicial-order safeguards; legally empowered administrative authorities may request specified subscriber identification details. Applicability to arbitrary application database rows and intelligence powers requires separate analysis.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    },
+    {
+      "jurisdiction": "BR",
+      "key": "eu-adequacy",
+      "scope": "EU adequacy decision for LGPD-covered transfers",
+      "source_url": "https://eur-lex.europa.eu/eli/dec_impl/2026/179/oj/eng",
+      "locator": "Decision (EU) 2026/179, recitals 224–227 and art. 1",
+      "summary": "The Commission recognizes adequacy for covered transfers to Brazil, including a scoped assessment of public-authority access. This is not immunity from lawful access.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    },
+    {
+      "jurisdiction": "DE",
+      "key": "criminal",
+      "scope": "German criminal procedure",
+      "source_url": "https://www.gesetze-im-internet.de/englisch_stpo/englisch_stpo.html",
+      "locator": "Section 100e; measures under §§100a–100c",
+      "summary": "Judicial authorization applies to specified covert measures with statutory emergency procedures. Not a blanket rule for every cloud record.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    },
+    {
+      "jurisdiction": "DE",
+      "key": "foreign-intelligence",
+      "scope": "German foreign intelligence",
+      "source_url": "https://www.gesetze-im-internet.de/bndg/__19.html",
+      "locator": "BNDG §19",
+      "summary": "Statute authorizes specified strategic foreign telecommunications intelligence measures involving content of foreigners abroad, subject to statutory purpose and safeguards; authorization and notification require additional section-specific review.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    },
+    {
+      "jurisdiction": "NL",
+      "key": "oversight",
+      "scope": "Dutch intelligence oversight",
+      "source_url": "https://www.aivd.nl/onderwerpen/wet-op-de-inlichtingen--en-veiligheidsdiensten/toetsing-toezicht-en-controle-aivd",
+      "locator": "Review, oversight and control",
+      "summary": "AIVD describes ministerial approval and review by TIB for relevant powers. Current statutory exceptions and criminal disclosure powers require separate review.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    },
+    {
+      "jurisdiction": "US",
+      "key": "extraterritorial",
+      "scope": "US Stored Communications Act",
+      "source_url": "https://uscode.house.gov/us/usc/119-154/t18/s2713/",
+      "locator": "18 USC §2713, text through Dec 2 2026",
+      "summary": "Covered providers must fulfill applicable chapter obligations for data within possession, custody or control regardless of storage location. This provision does not itself establish the process required for every request.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    },
+    {
+      "jurisdiction": "EU",
+      "key": "foreign-government",
+      "scope": "EU Data Act",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng",
+      "locator": "Regulation (EU) 2023/2854 art. 32",
+      "summary": "Data-processing providers must take adequate measures against foreign governmental access to EU-held nonpersonal data where it would conflict with applicable EU or member-state law, subject to specified exceptions.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    },
+    {
+      "jurisdiction": "GB",
+      "key": "interception",
+      "scope": "UK Investigatory Powers Act",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2016/25/part/2/2024-10-14",
+      "locator": "Part 2 targeted interception warrants; approval and urgency",
+      "summary": "Judicial Commissioner approval is required for specified warrants except statutory urgency procedures. Source is a dated consolidated version, so subsequent amendments and other access powers remain unresolved.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    },
+    {
+      "jurisdiction": "AU",
+      "key": "interception",
+      "scope": "Australian Telecommunications (Interception and Access) Act",
+      "source_url": "https://www.legislation.gov.au/C2004A02124/2026-12-06/2026-12-06/text/original/epub/OEBPS/document_1/document_1.html",
+      "locator": "Compilation Dec 6 2026; interpretation of interception and emergency provisions",
+      "summary": "The statute includes exceptions for emergency-service communications and emergency location tracing. This does not establish blanket authorization for cloud database access.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    },
+    {
+      "jurisdiction": "SG",
+      "key": "production",
+      "scope": "Singapore Criminal Procedure Code",
+      "source_url": "https://sso.agc.gov.sg/Act/CPC2010?ProvIds=P14-&ValidDate=20260915",
+      "locator": "Part IV; production orders and computer access powers",
+      "summary": "Statute provides specified written production orders and police computer-access powers for investigations. Scope, conditions, judicial involvement and subsequent changes require further review.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
     }
   ]
 }
