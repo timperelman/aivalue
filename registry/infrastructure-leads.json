@@ -1,0 +1,1344 @@
+{
+  "schema_version": 1,
+  "status": "mixed_discovery_documentary_pricing_and_policy",
+  "policy": {
+    "public": "Authorized public data only",
+    "confidential": "Require current scoped contractual confidentiality, training and secondary-use evidence",
+    "restricted": "Require separately qualified controlled infrastructure",
+    "encrypted_storage": "Independent client encryption and key custody; metadata and availability remain exposed; not a plaintext compute authorization",
+    "unknown": "Fails closed for required predicates",
+    "contractual_scope": "Lawfulness, contractual permission, provider declarations, operational approval and technical access are independent. Missing or conflicting evidence is not permission. Corporate policies do not automatically establish product-specific guarantees; end-user notice is not customer notice."
+  },
+  "records": [
+    {
+      "id": "neon",
+      "category": "database",
+      "source_url": "https://neon.com/pricing",
+      "use_case": "Serverless PostgreSQL",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "provider_declared",
+        "quotas": {
+          "projects": 100,
+          "CU_hours_per_project_month": 100,
+          "storage_GB_per_project": 1,
+          "storage_GB_total": 20,
+          "egress_GB_per_project_month": 5,
+          "branches_per_project": 10
+        },
+        "commercial_use": "unknown",
+        "overage": "hard_limit_for_listed_postgres_quotas",
+        "evidence": {
+          "source_url": "https://neon.com/pricing",
+          "locator": "Free; FAQ What happens when I hit Free plan limits?",
+          "observed_at": "2026-12-17",
+          "review_after": "2026-12-24",
+          "notes": [
+            "Postgres compute suspends after monthly compute or transfer exhaustion; growth operations fail above storage limit. Project egress is shared with other backend services. AI Gateway prepaid separately; plan availability does not establish every region supports every service."
+          ]
+        }
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "contract",
+          "topic": "contract",
+          "scope": "Neon platform services",
+          "source_url": "https://neon.com/platform-terms",
+          "locator": "Product Specific Schedule, opening paragraphs",
+          "summary": "Databricks, Inc. is the contracting entity under the published schedule; the schedule supplements its Master Cloud Services Agreement.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "master-use",
+          "topic": "acceptable_use",
+          "scope": "Neon via incorporated master agreement",
+          "source_url": "https://www.databricks.com/legal/mcsa",
+          "locator": "Use Restrictions; definition of Acceptable Use Policy",
+          "summary": "Customers must comply with applicable law and the incorporated Databricks acceptable-use policy; account-specific terms must also be checked.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "region",
+          "topic": "residency",
+          "scope": "PostgreSQL project and branches; not all operational data",
+          "source_url": "https://neon.com/faqs",
+          "locator": "Frankfurt region and project migration FAQs",
+          "summary": "Database and branches run in the selected project region; moving region requires migration to a new project.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "keys",
+          "topic": "encryption",
+          "scope": "Neon platform security",
+          "source_url": "https://neon.com/security",
+          "locator": "Encryption and key management",
+          "summary": "Provider describes TLS and use of AWS KMS and Azure Key Vault. This does not establish customer-exclusive key custody.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
+    },
+    {
+      "id": "supabase",
+      "category": "database",
+      "source_url": "https://supabase.com/pricing",
+      "use_case": "PostgreSQL, authentication; self-hosting candidate",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "provider_declared",
+        "quotas": {
+          "active_projects": 2,
+          "database_MB_per_project": 500,
+          "monthly_active_users": 50000,
+          "egress_GB": 5,
+          "cached_egress_GB": 5,
+          "file_storage_GB": 1
+        },
+        "commercial_use": "unknown",
+        "overage": "unknown",
+        "evidence": {
+          "source_url": "https://supabase.com/pricing",
+          "locator": "Free plan; database comparison",
+          "observed_at": "2026-12-17",
+          "review_after": "2026-12-24",
+          "notes": [
+            "Low activity for one week may trigger pause",
+            "Automatic backups not included"
+          ]
+        }
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "aup",
+          "topic": "acceptable_use",
+          "scope": "Hosted services",
+          "source_url": "https://supabase.com/aup",
+          "locator": "Introduction; sections 1.2 and 1.6",
+          "summary": "Applicable-law violations are prohibited; privacy restrictions apply, with stated legitimate-use exceptions. Policy violations can lead to immediate account or service suspension or termination.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
+    },
+    {
+      "id": "turso",
+      "category": "database",
+      "source_url": "https://turso.tech",
+      "use_case": "Distributed SQLite-compatible storage",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "cloudflare-d1",
+      "category": "database",
+      "source_url": "https://developers.cloudflare.com/d1/",
+      "use_case": "Serverless SQL",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "provider_declared",
+        "quotas": {
+          "rows_read_per_day": 5000000,
+          "rows_written_per_day": 100000,
+          "storage_GB_total": 5,
+          "databases": 10
+        },
+        "commercial_use": "unknown",
+        "overage": "unknown",
+        "evidence": {
+          "source_url": "https://developers.cloudflare.com/d1/platform/pricing/",
+          "locator": "Billing metrics, Workers Free",
+          "observed_at": "2026-12-17",
+          "review_after": "2026-12-24",
+          "notes": [
+            "Rows read count scanned rows rather than result size; indexes can add writes. Separate per-database limits apply."
+          ]
+        }
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "corporate-disclosure",
+          "topic": "government_access",
+          "scope": "Corporate law-enforcement policy; not a product-specific residency or content guarantee",
+          "source_url": "https://www.cloudflare.com/trust-hub/law-enforcement/",
+          "locator": "Basic subscriber data; other information; emergencies; notice",
+          "summary": "Company describes subpoena-based subscriber disclosure, generally court orders for other information, emergency exceptions and customer notice unless prohibited. Customer notice is not necessarily end-user notice.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17",
+          "facts": [
+            {
+              "predicate": "unconditional_customer_notice",
+              "scope": "corporate_government_request_policy",
+              "value": false
+            }
+          ]
+        },
+        {
+          "key": "corporate-abuse",
+          "topic": "acceptable_use",
+          "scope": "Corporate abuse policy; applicability depends on actual hosting/intermediary role",
+          "source_url": "https://developers.cloudflare.com/fundamentals/reference/report-abuse/review-policies/",
+          "locator": "Hosting abuse; illegal content",
+          "summary": "Unlawful distribution of controlled substances is among listed abuse categories. This is not affirmative approval of any regulated activity or a product-specific contract.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
+    },
+    {
+      "id": "mongodb-atlas",
+      "category": "database",
+      "source_url": "https://www.mongodb.com/pricing",
+      "use_case": "Document database",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "firebase",
+      "category": "backend",
+      "source_url": "https://firebase.google.com/pricing",
+      "use_case": "Database and authentication",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "upstash",
+      "category": "backend",
+      "source_url": "https://upstash.com/pricing",
+      "use_case": "Redis-compatible storage and queues",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "convex",
+      "category": "backend",
+      "source_url": "https://convex.dev",
+      "use_case": "Reactive backend",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "cloudflare-workers",
+      "category": "compute",
+      "source_url": "https://developers.cloudflare.com/workers/platform/pricing/",
+      "use_case": "Lightweight APIs",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "provider_declared",
+        "quotas": {
+          "requests_per_day": 100000
+        },
+        "commercial_use": "unknown",
+        "overage": "unknown",
+        "evidence": {
+          "source_url": "https://developers.cloudflare.com/workers/platform/limits/",
+          "locator": "Workers Free request limits",
+          "observed_at": "2026-12-17",
+          "review_after": "2026-12-24",
+          "notes": [
+            "Daily request limit resets at midnight UTC; other CPU, memory and subrequest limits apply. Does not cover D1 or R2."
+          ]
+        }
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "corporate-disclosure",
+          "topic": "government_access",
+          "scope": "Corporate law-enforcement policy; not a product-specific residency or content guarantee",
+          "source_url": "https://www.cloudflare.com/trust-hub/law-enforcement/",
+          "locator": "Basic subscriber data; other information; emergencies; notice",
+          "summary": "Company describes subpoena-based subscriber disclosure, generally court orders for other information, emergency exceptions and customer notice unless prohibited. Customer notice is not necessarily end-user notice.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17",
+          "facts": [
+            {
+              "predicate": "unconditional_customer_notice",
+              "scope": "corporate_government_request_policy",
+              "value": false
+            }
+          ]
+        },
+        {
+          "key": "corporate-abuse",
+          "topic": "acceptable_use",
+          "scope": "Corporate abuse policy; applicability depends on actual hosting/intermediary role",
+          "source_url": "https://developers.cloudflare.com/fundamentals/reference/report-abuse/review-policies/",
+          "locator": "Hosting abuse; illegal content",
+          "summary": "Unlawful distribution of controlled substances is among listed abuse categories. This is not affirmative approval of any regulated activity or a product-specific contract.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
+    },
+    {
+      "id": "vercel",
+      "category": "hosting",
+      "source_url": "https://vercel.com/pricing",
+      "use_case": "Check commercial-use eligibility",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "provider_declared",
+        "quotas": null,
+        "commercial_use": "prohibited",
+        "overage": "unknown",
+        "evidence": {
+          "source_url": "https://vercel.com/legal/terms",
+          "locator": "Subscription plans; Hobby",
+          "observed_at": "2026-12-17",
+          "review_after": "2026-12-24",
+          "notes": [
+            "Hobby is personal/noncommercial only; quota and metering review still needed."
+          ]
+        }
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "aup",
+          "topic": "acceptable_use",
+          "scope": "All services; additional non-Enterprise restriction",
+          "source_url": "https://vercel.com/legal/acceptable-use-policy",
+          "locator": "Section 2",
+          "summary": "Illegal goods and services cannot be promoted or facilitated. Non-Enterprise subscribers additionally face an objectionable-purpose restriction.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "hobby",
+          "topic": "commercial_use",
+          "scope": "Hobby plan only",
+          "source_url": "https://vercel.com/legal/terms",
+          "locator": "Subscription plans; Hobby",
+          "summary": "Hobby is limited to personal or noncommercial use.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17",
+          "facts": [
+            {
+              "predicate": "commercial_primary_site",
+              "scope": "free_plan",
+              "value": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "netlify",
+      "category": "hosting",
+      "source_url": "https://www.netlify.com/pricing/",
+      "use_case": "Web hosting",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "provider_declared",
+        "quotas": {
+          "credits_per_month": 300
+        },
+        "commercial_use": "unknown",
+        "overage": "unknown",
+        "evidence": {
+          "source_url": "https://www.netlify.com/pricing/",
+          "locator": "Free credit-based plan",
+          "observed_at": "2026-12-17",
+          "review_after": "2026-12-24",
+          "notes": [
+            "Credits cover multiple resources; not equivalent to requests or dollars. Legacy subscription arrangements differ."
+          ]
+        }
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "aup",
+          "topic": "acceptable_use",
+          "scope": "Netlify services",
+          "source_url": "https://www.netlify.com/legal/acceptable-use-policy/",
+          "locator": "Items 11–16",
+          "summary": "Lawful use required; specified platform components may not handle payment card account data; PHI requires a scoped BAA. Suspension without notice is possible under stated circumstances.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "ordinary-commercial-free",
+          "topic": "commercial_use",
+          "scope": "Credit-based Free plan; ordinary lawful commercial projects, subject to AUP and terms",
+          "source_url": "https://www.netlify.com/solutions/web-applications/",
+          "locator": "Free plan commercial use",
+          "summary": "Provider states ordinary commercial use is not restricted by the Free plan itself. This is not a determination of compatibility for any particular regulated activity.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2026-12-24",
+          "facts": [
+            {
+              "predicate": "commercial_primary_site",
+              "scope": "free_plan",
+              "value": true
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "github-actions",
+      "category": "compute",
+      "source_url": "https://github.com/features/actions",
+      "use_case": "CI; check runner eligibility and billing",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "gitlab",
+      "category": "compute",
+      "source_url": "https://about.gitlab.com/pricing/",
+      "use_case": "Git and CI",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "oracle-cloud",
+      "category": "compute",
+      "source_url": "https://www.oracle.com/cloud/free/",
+      "use_case": "Virtual machines; capacity and reclamation constraints",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "colab",
+      "category": "compute",
+      "source_url": "https://colab.research.google.com",
+      "use_case": "Public research notebooks",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "kaggle",
+      "category": "compute",
+      "source_url": "https://www.kaggle.com",
+      "use_case": "Public ML experiments",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "huggingface-spaces",
+      "category": "hosting",
+      "source_url": "https://huggingface.co/spaces",
+      "use_case": "Public AI demonstrations",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "cloudflare-r2",
+      "category": "storage",
+      "source_url": "https://developers.cloudflare.com/r2/pricing/",
+      "use_case": "Public assets or client-encrypted backups",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "provider_declared",
+        "quotas": {
+          "standard_storage_GB_month": 10,
+          "class_A_requests_month": 1000000,
+          "class_B_requests_month": 10000000,
+          "internet_egress_price_USD": 0
+        },
+        "commercial_use": "unknown",
+        "overage": "billable",
+        "evidence": {
+          "source_url": "https://developers.cloudflare.com/r2/pricing/",
+          "locator": "Free tier; R2 pricing",
+          "observed_at": "2026-12-17",
+          "review_after": "2026-12-24",
+          "notes": [
+            "Standard storage only; billable overages and rounding apply",
+            "Standard storage rate rises from USD 0.015 to 0.0185 per GB-month for new subscriptions from 2027-01-01 and existing PAYG from 2027-03-15"
+          ]
+        }
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "corporate-disclosure",
+          "topic": "government_access",
+          "scope": "Corporate law-enforcement policy; not a product-specific residency or content guarantee",
+          "source_url": "https://www.cloudflare.com/trust-hub/law-enforcement/",
+          "locator": "Basic subscriber data; other information; emergencies; notice",
+          "summary": "Company describes subpoena-based subscriber disclosure, generally court orders for other information, emergency exceptions and customer notice unless prohibited. Customer notice is not necessarily end-user notice.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17",
+          "facts": [
+            {
+              "predicate": "unconditional_customer_notice",
+              "scope": "corporate_government_request_policy",
+              "value": false
+            }
+          ]
+        },
+        {
+          "key": "corporate-abuse",
+          "topic": "acceptable_use",
+          "scope": "Corporate abuse policy; applicability depends on actual hosting/intermediary role",
+          "source_url": "https://developers.cloudflare.com/fundamentals/reference/report-abuse/review-policies/",
+          "locator": "Hosting abuse; illegal content",
+          "summary": "Unlawful distribution of controlled substances is among listed abuse categories. This is not affirmative approval of any regulated activity or a product-specific contract.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
+    },
+    {
+      "id": "backblaze-b2",
+      "category": "storage",
+      "source_url": "https://www.backblaze.com/cloud-storage",
+      "use_case": "Client-encrypted backups",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "github-releases",
+      "category": "distribution",
+      "source_url": "https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases",
+      "use_case": "Software distribution",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "huggingface-hub",
+      "category": "distribution",
+      "source_url": "https://huggingface.co",
+      "use_case": "Models and datasets",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "zenodo",
+      "category": "archive",
+      "source_url": "https://zenodo.org",
+      "use_case": "Research artifacts",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "osf",
+      "category": "archive",
+      "source_url": "https://osf.io",
+      "use_case": "Research provenance",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "internet-archive",
+      "category": "archive",
+      "source_url": "https://archive.org",
+      "use_case": "Public archival material",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "proton-drive",
+      "category": "storage",
+      "source_url": "https://proton.me/drive",
+      "use_case": "Client-side encryption candidate",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "mega",
+      "category": "storage",
+      "source_url": "https://mega.io",
+      "use_case": "Client-side encryption candidate",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "filen",
+      "category": "storage",
+      "source_url": "https://filen.io",
+      "use_case": "Client-side encryption candidate",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false
+    },
+    {
+      "id": "hetzner",
+      "category": "compute",
+      "source_url": "https://www.hetzner.com/cloud/",
+      "use_case": "Cloud VPS and dedicated server alternatives",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "terms",
+          "topic": "acceptable_use",
+          "scope": "General terms; additional US-customer terms may apply",
+          "source_url": "https://www.hetzner.com/legal/terms-and-conditions/",
+          "locator": "Version 2.0.1, sections 8.1–8.4, 9.2, 14",
+          "summary": "Terms include legality, third-party rights and decency-related restrictions; account or service locking is contemplated. General governing law is German.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "dpa",
+          "topic": "privacy",
+          "scope": "Processing third-party personal data",
+          "source_url": "https://www.hetzner.com/legal/terms-and-conditions/",
+          "locator": "Sections 5.5, 6.2–6.4",
+          "summary": "Customer must arrange applicable processor agreement separately and is responsible for backups and data security.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
+    },
+    {
+      "id": "hoasted",
+      "category": "hosting",
+      "source_url": "https://www.hoasted.com/hosting/",
+      "use_case": "Managed hosting and VPS",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "terms",
+          "topic": "acceptable_use",
+          "scope": "General hosting agreements",
+          "source_url": "https://www.hoasted.com/over-ons/algemene-voorwaarden/",
+          "locator": "Introduction; articles 1, 6.1–6.4 and 11.1–11.3",
+          "summary": "Dutch Hoasted B.V. purchases services from third parties unless otherwise specified. Terms allow partial or full suspension on suspected unlawful conduct; termination and other suspension grounds also apply.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "locations",
+          "topic": "residency",
+          "scope": "Advertised server infrastructure; not exhaustive data-category residency",
+          "source_url": "https://www.hoasted.com/over-ons/technologie/",
+          "locator": "Data centre locations",
+          "summary": "Provider describes servers in Dutch and German data centres.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
+    },
+    {
+      "id": "fly-io",
+      "category": "hosting",
+      "source_url": "https://fly.io/pricing/",
+      "use_case": "Regional VM application hosting",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "aup",
+          "topic": "termination",
+          "scope": "Fly.io services",
+          "source_url": "https://fly.io/legal/acceptable-use-policy/",
+          "locator": "Opening paragraphs and examples",
+          "summary": "Policy reserves discretionary suspension or termination, potentially without notice, and prohibits illegal activity.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "residency",
+          "topic": "residency",
+          "scope": "Machines, volumes and platform processing; not managed database backup claims",
+          "source_url": "https://fly.io/legal/security-questionnaire/",
+          "locator": "COMPLIANCE-6; data processing locations; EU-only residency question",
+          "summary": "Application machines and volumes run in selected regions; platform logs, control plane, metrics and standard volume snapshots are processed in the US regardless of deployment region. Images and builds are not region-bound.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17",
+          "facts": [
+            {
+              "predicate": "all_operational_data_in_deployment_region",
+              "scope": "standard_machines_and_volumes",
+              "value": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "github-pages",
+      "category": "hosting",
+      "source_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+      "use_case": "Static public site hosting",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "provider_declared",
+        "quotas": {
+          "published_site_GB": 1,
+          "soft_bandwidth_GB_per_month": 100,
+          "soft_builds_per_hour": 10
+        },
+        "commercial_use": "unknown",
+        "overage": "unknown",
+        "evidence": {
+          "source_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+          "locator": "Usage limits",
+          "observed_at": "2026-12-17",
+          "review_after": "2026-12-24",
+          "notes": [
+            "Build limit has a custom Actions workflow exception. Free Pages cannot be used to operate an online business or a site primarily for commercial transactions or SaaS; this is not a general prohibition of public documentation by businesses."
+          ]
+        }
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "limits",
+          "topic": "commercial_use",
+          "scope": "GitHub Pages free hosting; not general repository hosting",
+          "source_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+          "locator": "Usage limits",
+          "summary": "Free Pages hosting cannot be used to run an online business, e-commerce site or primarily commercial SaaS/transaction site. Published site size limit 1 GB and soft bandwidth limit 100 GB/month.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17",
+          "facts": [
+            {
+              "predicate": "commercial_primary_site",
+              "scope": "free_plan",
+              "value": false
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "aws",
+      "category": "compute",
+      "source_url": "https://aws.amazon.com/",
+      "use_case": "Cloud infrastructure; product-specific qualification required",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "aup",
+          "topic": "acceptable_use",
+          "scope": "AWS services",
+          "source_url": "https://aws.amazon.com/aup/",
+          "locator": "July 1, 2021; prohibited uses and investigation/enforcement",
+          "summary": "Illegal or fraudulent activity prohibited; AWS may investigate suspected violations and disable violating content or resources.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "disclosure",
+          "topic": "government_access",
+          "scope": "Enterprise customer content; not a universal end-user guarantee",
+          "source_url": "https://aws.amazon.com/compliance/cloud-act/",
+          "locator": "Law enforcement requests; CLOUD Act",
+          "summary": "AWS states it makes reasonable efforts to redirect binding enterprise-content requests to customers and notifies when legally permitted.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17",
+          "facts": [
+            {
+              "predicate": "unconditional_customer_notice",
+              "scope": "enterprise_content_requests",
+              "value": false
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "jurisdiction_observations": [
+    {
+      "jurisdiction": "BR",
+      "key": "marco-civil",
+      "scope": "Brazil Law 12.965/2014 arts. 10 and 22",
+      "source_url": "https://planalto.gov.br/ccivil_03/_ato2011-2014/2014/lei/l12965.htm",
+      "locator": "Art. 10 §§1–3; Art. 22",
+      "summary": "Covered logs and stored private communications have judicial-order safeguards; legally empowered administrative authorities may request specified subscriber identification details. Applicability to arbitrary application database rows and intelligence powers requires separate analysis.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    },
+    {
+      "jurisdiction": "BR",
+      "key": "eu-adequacy",
+      "scope": "EU adequacy decision for LGPD-covered transfers",
+      "source_url": "https://eur-lex.europa.eu/eli/dec_impl/2026/179/oj/eng",
+      "locator": "Decision (EU) 2026/179, recitals 224–227 and art. 1",
+      "summary": "The Commission recognizes adequacy for covered transfers to Brazil, including a scoped assessment of public-authority access. This is not immunity from lawful access.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    },
+    {
+      "jurisdiction": "DE",
+      "key": "criminal",
+      "scope": "German criminal procedure",
+      "source_url": "https://www.gesetze-im-internet.de/englisch_stpo/englisch_stpo.html",
+      "locator": "Section 100e; measures under §§100a–100c",
+      "summary": "Judicial authorization applies to specified covert measures with statutory emergency procedures. Not a blanket rule for every cloud record.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    },
+    {
+      "jurisdiction": "DE",
+      "key": "foreign-intelligence",
+      "scope": "German foreign intelligence",
+      "source_url": "https://www.gesetze-im-internet.de/bndg/__19.html",
+      "locator": "BNDG §19",
+      "summary": "Statute authorizes specified strategic foreign telecommunications intelligence measures involving content of foreigners abroad, subject to statutory purpose and safeguards; authorization and notification require additional section-specific review.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    },
+    {
+      "jurisdiction": "NL",
+      "key": "oversight",
+      "scope": "Dutch intelligence oversight",
+      "source_url": "https://www.aivd.nl/onderwerpen/wet-op-de-inlichtingen--en-veiligheidsdiensten/toetsing-toezicht-en-controle-aivd",
+      "locator": "Review, oversight and control",
+      "summary": "AIVD describes ministerial approval and review by TIB for relevant powers. Current statutory exceptions and criminal disclosure powers require separate review.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    },
+    {
+      "jurisdiction": "US",
+      "key": "extraterritorial",
+      "scope": "US Stored Communications Act",
+      "source_url": "https://uscode.house.gov/us/usc/119-154/t18/s2713/",
+      "locator": "18 USC §2713, text through Dec 2 2026",
+      "summary": "Covered providers must fulfill applicable chapter obligations for data within possession, custody or control regardless of storage location. This provision does not itself establish the process required for every request.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    },
+    {
+      "jurisdiction": "EU",
+      "key": "foreign-government",
+      "scope": "EU Data Act",
+      "source_url": "https://eur-lex.europa.eu/eli/reg/2023/2854/oj/eng",
+      "locator": "Regulation (EU) 2023/2854 art. 32",
+      "summary": "Data-processing providers must take adequate measures against foreign governmental access to EU-held nonpersonal data where it would conflict with applicable EU or member-state law, subject to specified exceptions.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    },
+    {
+      "jurisdiction": "GB",
+      "key": "interception",
+      "scope": "UK Investigatory Powers Act",
+      "source_url": "https://www.legislation.gov.uk/ukpga/2016/25/part/2/2024-10-14",
+      "locator": "Part 2 targeted interception warrants; approval and urgency",
+      "summary": "Judicial Commissioner approval is required for specified warrants except statutory urgency procedures. Source is a dated consolidated version, so subsequent amendments and other access powers remain unresolved.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    },
+    {
+      "jurisdiction": "AU",
+      "key": "interception",
+      "scope": "Australian Telecommunications (Interception and Access) Act",
+      "source_url": "https://www.legislation.gov.au/C2004A02124/2026-12-06/2026-12-06/text/original/epub/OEBPS/document_1/document_1.html",
+      "locator": "Compilation Dec 6 2026; interpretation of interception and emergency provisions",
+      "summary": "The statute includes exceptions for emergency-service communications and emergency location tracing. This does not establish blanket authorization for cloud database access.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    },
+    {
+      "jurisdiction": "SG",
+      "key": "production",
+      "scope": "Singapore Criminal Procedure Code",
+      "source_url": "https://sso.agc.gov.sg/Act/CPC2010?ProvIds=P14-&ValidDate=20260915",
+      "locator": "Part IV; production orders and computer access powers",
+      "summary": "Statute provides specified written production orders and police computer-access powers for investigations. Scope, conditions, judicial involvement and subsequent changes require further review.",
+      "evidence": "primary_legal_or_authority_source",
+      "observed_at": "2026-12-17",
+      "review_after": "2027-01-17"
+    }
+  ]
+}

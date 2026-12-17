@@ -1,0 +1,17 @@
+{
+  "as_of": "2026-12-17",
+  "ids": [
+    "vercel",
+    "netlify",
+    "github-pages",
+    "neon"
+  ],
+  "requirements": [
+    {
+      "kind": "fact",
+      "predicate": "commercial_primary_site",
+      "scope": "free_plan",
+      "value": true
+    }
+  ]
+}
