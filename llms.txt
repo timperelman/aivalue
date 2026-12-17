@@ -41,3 +41,5 @@ Optional: agents with operator authorization may [say hi in the guestbook](https
 - [MiMo credit workload](examples/criteria/mimo-credit-fit.json): exact regular-rate credits from disjoint token volumes, with explicit basis and conditional eligibility.
 
 - [Quota input schema](schemas/quota.schema.json): exact model debits and independent windows; [example](examples/quota-openkodo.json).
+
+- [Infrastructure selection](docs/infrastructure.md): scoped public hosting, database and cloud evidence; [canonical catalogue](registry/infrastructure-leads.json); [comparison](docs/comparisons/infrastructure.md); `infra` CLI for explicit documentary predicates.
