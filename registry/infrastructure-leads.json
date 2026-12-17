@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "mixed_discovery_and_documentary_pricing",
+  "status": "mixed_discovery_documentary_pricing_and_policy",
   "policy": {
     "public": "Authorized public data only",
     "confidential": "Require current scoped contractual confidentiality, training and secondary-use evidence",
@@ -31,7 +31,53 @@
         "encryption_at_rest": "unknown",
         "client_side_encryption": "unknown"
       },
-      "operationally_qualified": false
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "contract",
+          "topic": "contract",
+          "scope": "Neon platform services",
+          "source_url": "https://neon.com/platform-terms",
+          "locator": "Product Specific Schedule, opening paragraphs",
+          "summary": "Databricks, Inc. is the contracting entity under the published schedule; the schedule supplements its Master Cloud Services Agreement.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "master-use",
+          "topic": "acceptable_use",
+          "scope": "Neon via incorporated master agreement",
+          "source_url": "https://www.databricks.com/legal/mcsa",
+          "locator": "Use Restrictions; definition of Acceptable Use Policy",
+          "summary": "Customers must comply with applicable law and the incorporated Databricks acceptable-use policy; account-specific terms must also be checked.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "region",
+          "topic": "residency",
+          "scope": "PostgreSQL project and branches; not all operational data",
+          "source_url": "https://neon.com/faqs",
+          "locator": "Frankfurt region and project migration FAQs",
+          "summary": "Database and branches run in the selected project region; moving region requires migration to a new project.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "keys",
+          "topic": "encryption",
+          "scope": "Neon platform security",
+          "source_url": "https://neon.com/security",
+          "locator": "Encryption and key management",
+          "summary": "Provider describes TLS and use of AWS KMS and Azure Key Vault. This does not establish customer-exclusive key custody.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
     },
     {
       "id": "supabase",
@@ -72,7 +118,20 @@
         "encryption_at_rest": "unknown",
         "client_side_encryption": "unknown"
       },
-      "operationally_qualified": false
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "aup",
+          "topic": "acceptable_use",
+          "scope": "Hosted services",
+          "source_url": "https://supabase.com/aup",
+          "locator": "Introduction; sections 1.2 and 1.6",
+          "summary": "Applicable-law violations are prohibited; privacy restrictions apply, with stated legitimate-use exceptions. Policy violations can lead to immediate account or service suspension or termination.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
     },
     {
       "id": "turso",
@@ -120,7 +179,31 @@
         "encryption_at_rest": "unknown",
         "client_side_encryption": "unknown"
       },
-      "operationally_qualified": false
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "corporate-disclosure",
+          "topic": "government_access",
+          "scope": "Corporate law-enforcement policy; not a product-specific residency or content guarantee",
+          "source_url": "https://www.cloudflare.com/trust-hub/law-enforcement/",
+          "locator": "Basic subscriber data; other information; emergencies; notice",
+          "summary": "Company describes subpoena-based subscriber disclosure, generally court orders for other information, emergency exceptions and customer notice unless prohibited. Customer notice is not necessarily end-user notice.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "corporate-abuse",
+          "topic": "acceptable_use",
+          "scope": "Corporate abuse policy; applicability depends on actual hosting/intermediary role",
+          "source_url": "https://developers.cloudflare.com/fundamentals/reference/report-abuse/review-policies/",
+          "locator": "Hosting abuse; illegal content",
+          "summary": "Unlawful distribution of controlled substances is among listed abuse categories. This is not affirmative approval of any regulated activity or a product-specific contract.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
     },
     {
       "id": "mongodb-atlas",
@@ -240,7 +323,31 @@
         "encryption_at_rest": "unknown",
         "client_side_encryption": "unknown"
       },
-      "operationally_qualified": false
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "corporate-disclosure",
+          "topic": "government_access",
+          "scope": "Corporate law-enforcement policy; not a product-specific residency or content guarantee",
+          "source_url": "https://www.cloudflare.com/trust-hub/law-enforcement/",
+          "locator": "Basic subscriber data; other information; emergencies; notice",
+          "summary": "Company describes subpoena-based subscriber disclosure, generally court orders for other information, emergency exceptions and customer notice unless prohibited. Customer notice is not necessarily end-user notice.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "corporate-abuse",
+          "topic": "acceptable_use",
+          "scope": "Corporate abuse policy; applicability depends on actual hosting/intermediary role",
+          "source_url": "https://developers.cloudflare.com/fundamentals/reference/report-abuse/review-policies/",
+          "locator": "Hosting abuse; illegal content",
+          "summary": "Unlawful distribution of controlled substances is among listed abuse categories. This is not affirmative approval of any regulated activity or a product-specific contract.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
     },
     {
       "id": "vercel",
@@ -264,7 +371,31 @@
         "encryption_at_rest": "unknown",
         "client_side_encryption": "unknown"
       },
-      "operationally_qualified": false
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "aup",
+          "topic": "acceptable_use",
+          "scope": "All services; additional non-Enterprise restriction",
+          "source_url": "https://vercel.com/legal/acceptable-use-policy",
+          "locator": "Section 2",
+          "summary": "Illegal goods and services cannot be promoted or facilitated. Non-Enterprise subscribers additionally face an objectionable-purpose restriction.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "hobby",
+          "topic": "commercial_use",
+          "scope": "Hobby plan only",
+          "source_url": "https://vercel.com/legal/terms",
+          "locator": "Subscription plans; Hobby",
+          "summary": "Hobby is limited to personal or noncommercial use.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
     },
     {
       "id": "netlify",
@@ -288,7 +419,20 @@
         "encryption_at_rest": "unknown",
         "client_side_encryption": "unknown"
       },
-      "operationally_qualified": false
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "aup",
+          "topic": "acceptable_use",
+          "scope": "Netlify services",
+          "source_url": "https://www.netlify.com/legal/acceptable-use-policy/",
+          "locator": "Items 11–16",
+          "summary": "Lawful use required; specified platform components may not handle payment card account data; PHI requires a scoped BAA. Suspension without notice is possible under stated circumstances.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
     },
     {
       "id": "github-actions",
@@ -471,7 +615,31 @@
         "encryption_at_rest": "unknown",
         "client_side_encryption": "unknown"
       },
-      "operationally_qualified": false
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "corporate-disclosure",
+          "topic": "government_access",
+          "scope": "Corporate law-enforcement policy; not a product-specific residency or content guarantee",
+          "source_url": "https://www.cloudflare.com/trust-hub/law-enforcement/",
+          "locator": "Basic subscriber data; other information; emergencies; notice",
+          "summary": "Company describes subpoena-based subscriber disclosure, generally court orders for other information, emergency exceptions and customer notice unless prohibited. Customer notice is not necessarily end-user notice.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "corporate-abuse",
+          "topic": "acceptable_use",
+          "scope": "Corporate abuse policy; applicability depends on actual hosting/intermediary role",
+          "source_url": "https://developers.cloudflare.com/fundamentals/reference/report-abuse/review-policies/",
+          "locator": "Hosting abuse; illegal content",
+          "summary": "Unlawful distribution of controlled substances is among listed abuse categories. This is not affirmative approval of any regulated activity or a product-specific contract.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
     },
     {
       "id": "backblaze-b2",
@@ -688,6 +856,235 @@
         "client_side_encryption": "unknown"
       },
       "operationally_qualified": false
+    },
+    {
+      "id": "hetzner",
+      "category": "compute",
+      "source_url": "https://www.hetzner.com/cloud/",
+      "use_case": "Cloud VPS and dedicated server alternatives",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "terms",
+          "topic": "acceptable_use",
+          "scope": "General terms; additional US-customer terms may apply",
+          "source_url": "https://www.hetzner.com/legal/terms-and-conditions/",
+          "locator": "Version 2.0.1, sections 8.1–8.4, 9.2, 14",
+          "summary": "Terms include legality, third-party rights and decency-related restrictions; account or service locking is contemplated. General governing law is German.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "dpa",
+          "topic": "privacy",
+          "scope": "Processing third-party personal data",
+          "source_url": "https://www.hetzner.com/legal/terms-and-conditions/",
+          "locator": "Sections 5.5, 6.2–6.4",
+          "summary": "Customer must arrange applicable processor agreement separately and is responsible for backups and data security.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
+    },
+    {
+      "id": "hoasted",
+      "category": "hosting",
+      "source_url": "https://www.hoasted.com/hosting/",
+      "use_case": "Managed hosting and VPS",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "terms",
+          "topic": "acceptable_use",
+          "scope": "General hosting agreements",
+          "source_url": "https://www.hoasted.com/over-ons/algemene-voorwaarden/",
+          "locator": "Introduction; articles 1, 6.1–6.4 and 11.1–11.3",
+          "summary": "Dutch Hoasted B.V. purchases services from third parties unless otherwise specified. Terms allow partial or full suspension on suspected unlawful conduct; termination and other suspension grounds also apply.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "locations",
+          "topic": "residency",
+          "scope": "Advertised server infrastructure; not exhaustive data-category residency",
+          "source_url": "https://www.hoasted.com/over-ons/technologie/",
+          "locator": "Data centre locations",
+          "summary": "Provider describes servers in Dutch and German data centres.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
+    },
+    {
+      "id": "fly-io",
+      "category": "hosting",
+      "source_url": "https://fly.io/pricing/",
+      "use_case": "Regional VM application hosting",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "aup",
+          "topic": "termination",
+          "scope": "Fly.io services",
+          "source_url": "https://fly.io/legal/acceptable-use-policy/",
+          "locator": "Opening paragraphs and examples",
+          "summary": "Policy reserves discretionary suspension or termination, potentially without notice, and prohibits illegal activity.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "residency",
+          "topic": "residency",
+          "scope": "Machines, volumes and platform processing; not managed database backup claims",
+          "source_url": "https://fly.io/legal/security-questionnaire/",
+          "locator": "COMPLIANCE-6; data processing locations; EU-only residency question",
+          "summary": "Application machines and volumes run in selected regions; platform logs, control plane, metrics and standard volume snapshots are processed in the US regardless of deployment region. Images and builds are not region-bound.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
+    },
+    {
+      "id": "github-pages",
+      "category": "hosting",
+      "source_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+      "use_case": "Static public site hosting",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "limits",
+          "topic": "commercial_use",
+          "scope": "GitHub Pages free hosting; not general repository hosting",
+          "source_url": "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits",
+          "locator": "Usage limits",
+          "summary": "Free Pages hosting cannot be used to run an online business, e-commerce site or primarily commercial SaaS/transaction site. Published site size limit 1 GB and soft bandwidth limit 100 GB/month.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
+    },
+    {
+      "id": "aws",
+      "category": "compute",
+      "source_url": "https://aws.amazon.com/",
+      "use_case": "Cloud infrastructure; product-specific qualification required",
+      "evidence": "unverified_lead",
+      "observed_at": null,
+      "review_after": null,
+      "free_tier": {
+        "availability": "unknown",
+        "quotas": null,
+        "commercial_use": "unknown",
+        "overage": "unknown"
+      },
+      "privacy": {
+        "confidentiality": "unknown",
+        "training": "unknown",
+        "secondary_use": "unknown",
+        "provider_access": "unknown",
+        "encryption_at_rest": "unknown",
+        "client_side_encryption": "unknown"
+      },
+      "operationally_qualified": false,
+      "policy_observations": [
+        {
+          "key": "aup",
+          "topic": "acceptable_use",
+          "scope": "AWS services",
+          "source_url": "https://aws.amazon.com/aup/",
+          "locator": "July 1, 2021; prohibited uses and investigation/enforcement",
+          "summary": "Illegal or fraudulent activity prohibited; AWS may investigate suspected violations and disable violating content or resources.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        },
+        {
+          "key": "disclosure",
+          "topic": "government_access",
+          "scope": "Enterprise customer content; not a universal end-user guarantee",
+          "source_url": "https://aws.amazon.com/compliance/cloud-act/",
+          "locator": "Law enforcement requests; CLOUD Act",
+          "summary": "AWS states it makes reasonable efforts to redirect binding enterprise-content requests to customers and notifies when legally permitted.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-17",
+          "review_after": "2027-01-17"
+        }
+      ]
     }
   ]
 }
