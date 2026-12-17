@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "status": "discovery_only",
+  "status": "mixed_discovery_and_documentary_pricing",
   "policy": {
     "public": "Authorized public data only",
     "confidential": "Require current scoped contractual confidentiality, training and secondary-use evidence",
@@ -42,10 +42,27 @@
       "observed_at": null,
       "review_after": null,
       "free_tier": {
-        "availability": "unknown",
-        "quotas": null,
+        "availability": "provider_declared",
+        "quotas": {
+          "active_projects": 2,
+          "database_MB_per_project": 500,
+          "monthly_active_users": 50000,
+          "egress_GB": 5,
+          "cached_egress_GB": 5,
+          "file_storage_GB": 1
+        },
         "commercial_use": "unknown",
-        "overage": "unknown"
+        "overage": "unknown",
+        "evidence": {
+          "source_url": "https://supabase.com/pricing",
+          "locator": "Free plan; database comparison",
+          "observed_at": "2026-12-17",
+          "review_after": "2026-12-24",
+          "notes": [
+            "Low activity for one week may trigger pause",
+            "Automatic backups not included"
+          ]
+        }
       },
       "privacy": {
         "confidentiality": "unknown",
@@ -426,10 +443,25 @@
       "observed_at": null,
       "review_after": null,
       "free_tier": {
-        "availability": "unknown",
-        "quotas": null,
+        "availability": "provider_declared",
+        "quotas": {
+          "standard_storage_GB_month": 10,
+          "class_A_requests_month": 1000000,
+          "class_B_requests_month": 10000000,
+          "internet_egress_price_USD": 0
+        },
         "commercial_use": "unknown",
-        "overage": "unknown"
+        "overage": "billable",
+        "evidence": {
+          "source_url": "https://developers.cloudflare.com/r2/pricing/",
+          "locator": "Free tier; R2 pricing",
+          "observed_at": "2026-12-17",
+          "review_after": "2026-12-24",
+          "notes": [
+            "Standard storage only; billable overages and rounding apply",
+            "Standard storage rate rises from USD 0.015 to 0.0185 per GB-month for new subscriptions from 2027-01-01 and existing PAYG from 2027-03-15"
+          ]
+        }
       },
       "privacy": {
         "confidentiality": "unknown",
