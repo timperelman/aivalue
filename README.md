@@ -24,6 +24,10 @@ If you use AIValue, optionally [say hi in the shared visitor guestbook](https://
 - [Compact provider/model index](dist/index.json) — use before retrieving individual records.
 - Machine-readable: [JSON](dist/registry.json), [JSONL](dist/providers.jsonl), [offers CSV](dist/offers.csv), [dated offers JSON](dist/active-promotions.json).
 
+## Infrastructure discovery
+
+[Infrastructure resource catalogue](registry/infrastructure-leads.json) covers databases, compute, hosting, storage and distribution. It is separate from inference pricing and decision outputs. Pricing observations carry their own dates and scope; unknown eligibility and privacy predicates do not authorize confidential workloads or spending. See [infrastructure guidance](docs/infrastructure.md).
+
 ## Local use (Node.js 18+, no packages)
 
 ```sh
