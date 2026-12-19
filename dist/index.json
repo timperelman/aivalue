@@ -354,9 +354,16 @@
       "category": "regional",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/ionos.json",
-      "documentary_sources": 1,
-      "models": [],
-      "linked_plans": 0
+      "documentary_sources": 3,
+      "models": [
+        "Llama 3.3 70B Instruct",
+        "Mistral Small 24B Instruct",
+        "Qwen3.5-397B-A17B",
+        "Qwen3.5-9B",
+        "Qwen3.8-27B",
+        "gpt-oss-120b"
+      ],
+      "linked_plans": 6
     },
     {
       "id": "kilo",
@@ -656,9 +663,15 @@
       "category": "regional",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/ovhcloud.json",
-      "documentary_sources": 1,
-      "models": [],
-      "linked_plans": 0
+      "documentary_sources": 2,
+      "models": [
+        "DeepSeek V4.1 Flash 1017",
+        "Mistral-Small-3.2-24B-Instruct-2506",
+        "Qwen3.5-9B",
+        "gpt-oss-120b",
+        "gpt-oss-20b"
+      ],
+      "linked_plans": 5
     },
     {
       "id": "ozore",

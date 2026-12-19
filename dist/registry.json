@@ -3613,10 +3613,302 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "AI Model Hub product and pricing model"
+        },
+        {
+          "id": "pricing-dec19",
+          "url": "https://cloud.ionos.com/prices",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "AI Model Hub, lines 1143–1186: LLM input/output USD per million tokens"
+        },
+        {
+          "id": "privacy-dec19",
+          "url": "https://docs.ionos.com/cloud/ai/ai-model-hub/governance-and-compliance/data-handling",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Data Handling: prompts, processing, request metadata and sub-processors"
         }
       ],
-      "plans": [],
-      "routes": [],
+      "plans": [
+        {
+          "id": "qwen3-5-9b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public token-based inference prices, excluding applicable taxes and account-specific terms.",
+          "route_ids": [
+            "qwen3-5-9b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.11,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.17,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "qwen3-8-27b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public token-based inference prices, excluding applicable taxes and account-specific terms.",
+          "route_ids": [
+            "qwen3-8-27b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.45,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 2.7,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "qwen3-5-397b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public token-based inference prices, excluding applicable taxes and account-specific terms.",
+          "route_ids": [
+            "qwen3-5-397b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.67,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 4,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "mistral-small-24b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public token-based inference prices, excluding applicable taxes and account-specific terms.",
+          "route_ids": [
+            "mistral-small-24b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.11,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.33,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "gpt-oss-120b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public token-based inference prices, excluding applicable taxes and account-specific terms.",
+          "route_ids": [
+            "gpt-oss-120b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.17,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.71,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "llama-3-3-70b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public token-based inference prices, excluding applicable taxes and account-specific terms.",
+          "route_ids": [
+            "llama-3-3-70b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.71,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.71,
+              "unit": "USD/Mtoken"
+            }
+          }
+        }
+      ],
+      "routes": [
+        {
+          "id": "qwen3-5-9b",
+          "model": "Qwen3.5-9B",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2027-01-02",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "AI Model Hub policy states inference in Germany, no persistent prompt/output storage or training; operational metadata retained. Cache behavior and account rights unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "Germany",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "qwen3-8-27b",
+          "model": "Qwen3.8-27B",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2027-01-02",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "AI Model Hub policy states inference in Germany, no persistent prompt/output storage or training; operational metadata retained. Cache behavior and account rights unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "Germany",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "qwen3-5-397b",
+          "model": "Qwen3.5-397B-A17B",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2027-01-02",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "AI Model Hub policy states inference in Germany, no persistent prompt/output storage or training; operational metadata retained. Cache behavior and account rights unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "Germany",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "mistral-small-24b",
+          "model": "Mistral Small 24B Instruct",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2027-01-02",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "AI Model Hub policy states inference in Germany, no persistent prompt/output storage or training; operational metadata retained. Cache behavior and account rights unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "Germany",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "gpt-oss-120b",
+          "model": "gpt-oss-120b",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2027-01-02",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "AI Model Hub policy states inference in Germany, no persistent prompt/output storage or training; operational metadata retained. Cache behavior and account rights unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "Germany",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "llama-3-3-70b",
+          "model": "Llama 3.3 70B Instruct",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2027-01-02",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "AI Model Hub policy states inference in Germany, no persistent prompt/output storage or training; operational metadata retained. Cache behavior and account rights unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "Germany",
+              "unit": "category"
+            }
+          }
+        }
+      ],
       "offers": [],
       "observations": [
         {
@@ -8292,10 +8584,219 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "AI Endpoints product and privacy"
+        },
+        {
+          "id": "pricing-dec19",
+          "url": "https://www.ovhcloud.com/en/public-cloud/prices/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "AI Endpoints LLM table, lines 3358–3385; USD per million tokens excluding VAT"
         }
       ],
-      "plans": [],
-      "routes": [],
+      "plans": [
+        {
+          "id": "deepseek-v4-1-flash-1017-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public token-based inference prices, excluding applicable taxes and account-specific terms.",
+          "route_ids": [
+            "deepseek-v4-1-flash-1017"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.31,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 1.25,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "gpt-oss-120b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public token-based inference prices, excluding applicable taxes and account-specific terms.",
+          "route_ids": [
+            "gpt-oss-120b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.09,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.47,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "gpt-oss-20b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public token-based inference prices, excluding applicable taxes and account-specific terms.",
+          "route_ids": [
+            "gpt-oss-20b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.05,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.18,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "qwen3-5-9b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public token-based inference prices, excluding applicable taxes and account-specific terms.",
+          "route_ids": [
+            "qwen3-5-9b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.12,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.18,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "mistral-small-3-2-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public token-based inference prices, excluding applicable taxes and account-specific terms.",
+          "route_ids": [
+            "mistral-small-3-2"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.1,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.31,
+              "unit": "USD/Mtoken"
+            }
+          }
+        }
+      ],
+      "routes": [
+        {
+          "id": "deepseek-v4-1-flash-1017",
+          "model": "DeepSeek V4.1 Flash 1017",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "AI Endpoints model listed; exact route-specific privacy, cache, region and account rights unverified."
+        },
+        {
+          "id": "gpt-oss-120b",
+          "model": "gpt-oss-120b",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "AI Endpoints model listed; exact route-specific privacy, cache, region and account rights unverified."
+        },
+        {
+          "id": "gpt-oss-20b",
+          "model": "gpt-oss-20b",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "AI Endpoints model listed; exact route-specific privacy, cache, region and account rights unverified."
+        },
+        {
+          "id": "qwen3-5-9b",
+          "model": "Qwen3.5-9B",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "AI Endpoints model listed; exact route-specific privacy, cache, region and account rights unverified."
+        },
+        {
+          "id": "mistral-small-3-2",
+          "model": "Mistral-Small-3.2-24B-Instruct-2506",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "AI Endpoints model listed; exact route-specific privacy, cache, region and account rights unverified."
+        }
+      ],
       "offers": [],
       "observations": [
         {
