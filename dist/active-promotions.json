@@ -1,1 +1,26 @@
-[]
+[
+  {
+    "provider_id": "vora",
+    "id": "launch",
+    "source": "quickstart-dec19",
+    "summary": "New subscriptions by 31 December 2026 CET: EUR9.90/month for 12 months or EUR99 for first year; renewal EUR29.90/month or EUR299/year, plus tax.",
+    "evidence": "provider_declaration",
+    "observed_at": "2026-12-19",
+    "review_after": "2026-12-22",
+    "effective_until": "2027-01-01",
+    "metrics": {
+      "intro_monthly_price": {
+        "value": 9.9,
+        "unit": "EUR/month"
+      },
+      "regular_monthly_price": {
+        "value": 29.9,
+        "unit": "EUR/month"
+      }
+    },
+    "eligibility_conditions": [
+      "new_eligible_signup",
+      "checkout_terms_confirmed"
+    ]
+  }
+]

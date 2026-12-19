@@ -205,15 +205,20 @@
       "category": "hosted",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/deepinfra.json",
-      "documentary_sources": 2,
+      "documentary_sources": 4,
       "models": [
         "DeepSeek V4 Flash 0731",
         "DeepSeek V4 Pro 0813",
+        "DeepSeek V4.1 Flash",
+        "DeepSeek V4.1 Flash 1017",
+        "DeepSeek V4.1 Flash 1214",
+        "GLM 5.3",
         "GLM 5.3 Flash",
+        "Kimi K3.1 Pro",
         "Provider-hosted API models (specific model unresolved)",
         "Qwen 4 35B A3B"
       ],
-      "linked_plans": 4
+      "linked_plans": 9
     },
     {
       "id": "devpass",
@@ -525,7 +530,7 @@
       "category": "subscription",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/open-design.json",
-      "documentary_sources": 3,
+      "documentary_sources": 4,
       "models": [
         "DeepSeek V4.1 Flash",
         "DeepSeek V4.1 Flash Eco",
@@ -1018,7 +1023,7 @@
       "category": "subscription",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/vora.json",
-      "documentary_sources": 3,
+      "documentary_sources": 6,
       "models": [
         "Qwen4 35B-A3B"
       ],

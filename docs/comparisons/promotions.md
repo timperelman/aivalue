@@ -8,7 +8,7 @@ Snapshot: 2026-12-19. Provider declarations, not independent assurance. Stale cl
 
 | Provider | Offer | End date | Evidence |
 | --- | --- | --- | --- |
-
+| Vora Compute | New subscriptions by 31 December 2026 CET: EUR9.90/month for 12 months or EUR99 for first year; renewal EUR29.90/month or EUR299/year, plus tax. | 2027-01-01 | [source](https://inference.voracompute.com/docs) |
 
 ## Observed offers with unknown expiry (recheck before use)
 
