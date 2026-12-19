@@ -23,9 +23,192 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Prepaid model metering"
+    },
+    {
+      "id": "pricing-dec19",
+      "url": "https://chutes.ai/pricing/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "Published model rates in USD, language models"
     }
   ],
-  "plans": [],
+  "plans": [
+    {
+      "id": "ergo-tee-payg",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published input/output list rates; other fees and account terms unverified.",
+      "route_ids": [
+        "ergo-tee"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.85,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 2.65,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "gemma-4-31b-heretic-tee-payg",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published input/output list rates; other fees and account terms unverified.",
+      "route_ids": [
+        "gemma-4-31b-heretic-tee"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.4,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.2,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-uncensored-tee-payg",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published input/output list rates; other fees and account terms unverified.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1214-uncensored-tee"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.55,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.4,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "glm-5-3-flash-tee-payg",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published input/output list rates; other fees and account terms unverified.",
+      "route_ids": [
+        "glm-5-3-flash-tee"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.165,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.55,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-pro-0813-payg",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published input/output list rates; other fees and account terms unverified.",
+      "route_ids": [
+        "deepseek-v4-pro-0813"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.85,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 2.65,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017-payg",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published input/output list rates; other fees and account terms unverified.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1017"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.3,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.2,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-payg",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published input/output list rates; other fees and account terms unverified.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1214"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.55,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.4,
+          "unit": "USD/Mtoken"
+        }
+      }
+    }
+  ],
   "routes": [
     {
       "id": "supported-tee",
@@ -41,6 +224,111 @@
       "attestation": "provider_claimed",
       "details": "Client encrypts supported TEE requests, serving enclave decrypts and encrypts response. Exact retention, training, cache and client verification not established.",
       "effective_until": null
+    },
+    {
+      "id": "ergo-tee",
+      "model": "Amazon-FMR/Ergo-TEE",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "effective_until": null,
+      "details": "Pricing labels this model TEE; exact client verification and encryption flow remain unverified."
+    },
+    {
+      "id": "gemma-4-31b-heretic-tee",
+      "model": "coder3101/gemma-4-31B-it-heretic-TEE",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "effective_until": null,
+      "details": "Pricing labels this model TEE; exact client verification and encryption flow remain unverified."
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-uncensored-tee",
+      "model": "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "effective_until": null,
+      "details": "Pricing labels this model TEE; exact client verification and encryption flow remain unverified."
+    },
+    {
+      "id": "glm-5-3-flash-tee",
+      "model": "dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "effective_until": null,
+      "details": "Pricing labels this model TEE; exact client verification and encryption flow remain unverified."
+    },
+    {
+      "id": "deepseek-v4-pro-0813",
+      "model": "deepseek-ai/DeepSeek-V4-Pro-0813",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Pricing labels this model without a TEE label; privacy and execution conditions unverified."
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Pricing labels this model without a TEE label; privacy and execution conditions unverified."
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214",
+      "model": "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "effective_until": null,
+      "details": "Pricing labels this model TEE; exact client verification and encryption flow remain unverified."
     }
   ],
   "offers": [],

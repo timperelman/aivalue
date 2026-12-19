@@ -115,11 +115,18 @@
       "category": "distributed",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/chutes.json",
-      "documentary_sources": 2,
+      "documentary_sources": 3,
       "models": [
-        "Supported TEE models (model unspecified)"
+        "Amazon-FMR/Ergo-TEE",
+        "Supported TEE models (model unspecified)",
+        "coder3101/gemma-4-31B-it-heretic-TEE",
+        "dealignai/DeepSeek-V4.1-Flash-1214-UNCENSORED-TEE",
+        "dealignai/GLM-5.3-Flash-UNCENSORED-TEE",
+        "deepseek-ai/DeepSeek-V4-Pro-0813",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214-TEE"
       ],
-      "linked_plans": 0
+      "linked_plans": 7
     },
     {
       "id": "cline",
@@ -492,11 +499,25 @@
       "category": "confidential",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/near.json",
-      "documentary_sources": 1,
+      "documentary_sources": 3,
       "models": [
-        "TEE-hosted open models (model unspecified)"
+        "Qwen/Qwen3-VL-30B-A3B-Instruct",
+        "Qwen/Qwen3.6-35B-A3B-FP8",
+        "Qwen/Qwen3.8-27B",
+        "Qwen/Qwen3.8-27B-abliterated",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1017-abliterated",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+        "deepseek-ai/DeepSeek-V4.1-Flash-1214-abliterated",
+        "deepseek/deepseek-v3.2",
+        "moonshotai/kimi-k2.6",
+        "moonshotai/kimi-k3",
+        "moonshotai/kimi-k3.1-pro",
+        "moonshotai/kimi-k3.1-pro-abliterated",
+        "z-ai/glm-5.3",
+        "z-ai/glm-5.3-flash"
       ],
-      "linked_plans": 0
+      "linked_plans": 15
     },
     {
       "id": "nebius",
