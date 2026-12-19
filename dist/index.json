@@ -488,11 +488,13 @@
       "category": "hosted",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/nebius.json",
-      "documentary_sources": 2,
+      "documentary_sources": 5,
       "models": [
+        "DeepSeek V4.1 Flash 1017",
+        "GLM 5.3",
         "GLM 5.3 Flash"
       ],
-      "linked_plans": 0
+      "linked_plans": 3
     },
     {
       "id": "neuralwatt",

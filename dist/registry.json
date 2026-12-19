@@ -5075,24 +5075,163 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "GLM-5.3-Flash model offering"
+        },
+        {
+          "id": "glm-flash-dec19",
+          "url": "https://nebius.com/models/zai-org/GLM-5.3-Flash",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Public endpoint price table and model parameters"
+        },
+        {
+          "id": "glm-dec19",
+          "url": "https://nebius.com/models/zai-org/GLM-5.3",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Public endpoint price table and model parameters"
+        },
+        {
+          "id": "deepseek-dec19",
+          "url": "https://nebius.com/models/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Public endpoint price table and model parameters"
         }
       ],
-      "plans": [],
+      "plans": [
+        {
+          "id": "glm-5-3-flash-public",
+          "source": "glm-flash-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Shared public endpoint, per-million token rates. Dedicated replicas are separately priced; region and zero-retention configuration unverified.",
+          "route_ids": [
+            "glm-5-3-flash"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.15,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.03,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.5,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "glm-5-3-public",
+          "source": "glm-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Shared public endpoint, per-million token rates. Dedicated replicas are separately priced; region and zero-retention configuration unverified.",
+          "route_ids": [
+            "glm-5-3"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 1.4,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.26,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 4.4,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "deepseek-v4-1-flash-1017-public",
+          "source": "deepseek-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Shared public endpoint, per-million token rates. Dedicated replicas are separately priced; region and zero-retention configuration unverified.",
+          "route_ids": [
+            "deepseek-v4-1-flash-1017"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.3,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.006,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 1.2,
+              "unit": "USD/Mtoken"
+            }
+          }
+        }
+      ],
       "routes": [
         {
           "id": "glm-5-3-flash",
-          "source": "model",
+          "source": "glm-flash-dec19",
           "evidence": "provider_declaration",
-          "observed_at": "2026-12-15",
-          "review_after": "2026-12-22",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
           "model": "GLM 5.3 Flash",
           "retention": "unknown",
           "training": "unknown",
           "cache": "unknown",
           "automated_use": "unknown",
           "attestation": "unknown",
-          "details": "Shared Token Factory model; exact current price and enabled zero-retention configuration unresolved.",
+          "details": "Public shared Token Factory endpoint. Zero-retention mode is advertised separately; model/account activation, region, caching and fallback not established.",
           "effective_until": null
+        },
+        {
+          "id": "glm-5-3",
+          "model": "GLM 5.3",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "source": "glm-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "details": "Public shared Token Factory endpoint. Zero-retention mode is advertised separately; model/account activation, region, caching and fallback not established."
+        },
+        {
+          "id": "deepseek-v4-1-flash-1017",
+          "model": "DeepSeek V4.1 Flash 1017",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "source": "deepseek-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "details": "Public shared Token Factory endpoint. Zero-retention mode is advertised separately; model/account activation, region, caching and fallback not established."
         }
       ],
       "offers": [],
