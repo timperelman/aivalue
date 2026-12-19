@@ -70,3 +70,7 @@ Specify `workload.period` (`month`, `week`, `30d`) to request whole-period arith
 ## Monetary precision and basis-specific frontiers
 
 Amounts with exact decimal provenance are compared as exact decimal values, including hard numeric bounds, Pareto dominance and lexicographic selection. The JSON numeric display can round extreme values; use `origin.exact_decimal` for exact monetary reporting. Numeric criteria are interpreted using the canonical decimal representation of the parsed number; use only representable threshold numbers. If otherwise qualified candidates have incompatible objective basis tuples, the global frontier remains empty; `basis_frontiers` gives conditional rankings within each comparable tuple, with candidate IDs and optional lexicographic selections. `comparison_status` identifies this distinction. Never compare winners of different groups without additional evidence.
+
+## Per-request input tiers
+
+Tiered PAYG plans declare ordered inclusive `max_input_tokens` and component rates in `input_token_tiers`. Supply `workload.input_tokens_per_request` and `workload.requests` for homogeneous requests. Their product must equal the sum of uncached input, cached reads and cache writes. The selected tier prices the entire request, including output. Without a request shape, beyond the last tier, or when a required component rate is missing, the estimate abstains. Mixed-length requests must be evaluated in separate homogeneous groups. Alibaba defines K as 1,000 and M as 1,000,000 in its pricing documentation.
