@@ -69,3 +69,21 @@ Run `node scripts/registry.mjs due 2026-12-16 examples/venice-cache-heavy.json` 
 ### December 19 integration and agent catalogue
 
 The [integration audit](docs/research/2026-12-19-integration-audit.json) compares canonical identifiers and plan-route links across the 18 parents. The agent-harness entries document upstream capabilities only. They do not qualify inference routes, subscription rights or task performance. Vibe Kanban announces a sunset in its upstream README.
+
+### Pinned December 19 dataset
+
+The [release manifest](docs/releases/2026-12-19-32cf446.json) pins the exact
+source commit, tree and SHA-256 of ten generated exports. It records coverage
+at that revision. With a Git clone containing the pinned commit, verify it with
+
+```sh
+node scripts/release.mjs verify docs/releases/2026-12-19-32cf446.json
+git show 32cf4463057292f5e344a7d53df687149bdc7ebf:examples/criteria/private-payg.json
+```
+
+To reproduce decisions, check out the pinned commit in a separate working copy
+and run `node scripts/registry.mjs decide examples/criteria/private-payg.json`
+from that revision. The release commit precedes this manifest to avoid a
+self-referential Git hash. The manifest verifies bytes and coverage, not the
+truth of provider declarations. Create a future manifest with
+`node scripts/release.mjs create FULL_COMMIT "change summary"`.

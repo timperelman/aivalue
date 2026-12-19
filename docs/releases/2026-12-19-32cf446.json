@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0.0",
+  "release_kind": "pinned_git_snapshot",
+  "source_commit": "32cf4463057292f5e344a7d53df687149bdc7ebf",
+  "source_tree": "e8bc86b7933bf96329a0dbd7d4a2b2fc38879ab6",
+  "as_of": "2026-12-19",
+  "registry_schema_version": "1.0.0",
+  "hash_algorithm": "sha256",
+  "exports": {
+    "dist/active-promotions.json": "7f8d9fb3d571577d54e71d08289a1f56649a3f509c6de6bc1d78680a4c76015d",
+    "dist/index.json": "fc47b39cc9e70d642ca29ecb040c3573ea563b7f3c94b641793b188bd7fd641a",
+    "dist/offers.csv": "aff3e4958173e87cae88a788cd4be6e0ab151739000bc290dface4ee2077304a",
+    "dist/providers.jsonl": "96508429224dbaae263697b0a73be7aca20df02bb7ed887d237dc4b10f291b1f",
+    "dist/registry.json": "b9c81d0246045cfafb4139395991053d6832b61e76cc7301b774de9a2d930f74",
+    "docs/comparisons/infrastructure.md": "9b5a211127194743b43978355f682bfc2d468aafdec584fa9e6e78aa52745e3e",
+    "docs/comparisons/privacy.md": "cac43db5835b48af40de2311408020105da2d7562f1cfe7d9c921aa7729d54bb",
+    "docs/comparisons/promotions.md": "440d9d90fd9754f654a9844adbce5aa0eb9a63512ad07a72992feec66a7e5b69",
+    "docs/comparisons/providers.md": "0e8a9364556c410f4b5feb33c4dd78abbc64fdbea40f17021869dbfe87c3d0ce",
+    "docs/comparisons/subscriptions.md": "ad5d4e9d55806190d868b44ca4e1c92547237894261c1d31048ae80b99c5ab11"
+  },
+  "coverage": {
+    "catalogue": 86,
+    "documentary": 86,
+    "linked_providers": 47,
+    "plans": 277,
+    "routes": 305,
+    "offers": 11
+  },
+  "change_summary": "Consolidated provider evidence, agent catalogue, tiered tariffs and infrastructure discovery through December 19.",
+  "licensing": {
+    "software": "LICENSES/MIT.txt",
+    "original_data_and_docs": "LICENSES/CC-BY-4.0.txt",
+    "scope": "LICENSE.md"
+  },
+  "limits": [
+    "Documentary evidence is not operational approval or measured performance.",
+    "Provider terms and third-party rights remain applicable."
+  ]
+}

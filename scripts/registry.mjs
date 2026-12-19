@@ -10,6 +10,7 @@ import {runQuotaTests} from "../tests/quota.test.mjs";
 import {runLifecycleTests} from "../tests/lifecycle.test.mjs";
 import {runDecisionTests} from "../tests/decision.test.mjs";
 import {runTests} from "../tests/registry.test.mjs";
+import {runIntegrationTests} from "../tests/integration.test.mjs";
 import {validateInfrastructure,decideInfrastructure,renderInfrastructure} from "./infrastructure.mjs";
 import {runInfrastructureTests} from "../tests/infrastructure.test.mjs";
 const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),"..");
@@ -20,7 +21,7 @@ const [cmd,...args]=process.argv.slice(2);
 const infrastructure=read("registry/infrastructure-leads.json");
 const errors=[...validate(records,read("registry/metrics.json")),...validateInfrastructure(infrastructure)];if(errors.length)throw Error(errors.join("\n"));
 if(cmd==="validate"){console.log("Valid providers: "+records.length)}
-else if(cmd==="test"){runTests(records,day);runDecisionTests(records,day);runLifecycleTests(records,day);runQuotaTests(records,day);runRefreshTests();for(const name of runInfrastructureTests(infrastructure))console.log("PASS infrastructure: "+name)}
+else if(cmd==="test"){runTests(records,day);runDecisionTests(records,day);runLifecycleTests(records,day);runQuotaTests(records,day);runRefreshTests();runIntegrationTests(records,day);for(const name of runInfrastructureTests(infrastructure))console.log("PASS infrastructure: "+name)}
 else if(cmd==="generate"||cmd==="check"){
  for(const [p,c] of Object.entries({...render(records,day),...renderInfrastructure(infrastructure)})){
   const dest=path.join(root,p);
