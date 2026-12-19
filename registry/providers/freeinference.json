@@ -16,10 +16,88 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Free research API and usage description"
+    },
+    {
+      "id": "models-dec19",
+      "url": "https://doc.freeinference.org/models",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "Free and Pro model access, dynamic daily quota and quota rate accounting"
+    },
+    {
+      "id": "terms-dec19",
+      "url": "https://freeinference.org/terms",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "Sections 4–6, limits, logging and third-party processing"
     }
   ],
-  "plans": [],
-  "routes": [],
+  "plans": [
+    {
+      "id": "free-quota",
+      "source": "models-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": "0",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "free_quota",
+      "details": "No monetary charge advertised. Daily quota is dynamic, resets at 00:00 UTC and may be exhausted; no guaranteed capacity or workload cost fit. Free accounts only, routing can vary.",
+      "route_ids": [
+        "glm-5-3-flash",
+        "deepseek-v4-flash",
+        "qwen3-6-35b"
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "glm-5-3-flash",
+      "model": "glm-5.3-flash",
+      "source": "terms-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "retained",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Terms permit logging and storage of prompts and responses for research and service improvement; third-party routing possible. Do not submit confidential or sensitive data. Automated high-volume usage may be restricted."
+    },
+    {
+      "id": "deepseek-v4-flash",
+      "model": "deepseek-v4-flash",
+      "source": "terms-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "retained",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Terms permit logging and storage of prompts and responses for research and service improvement; third-party routing possible. Do not submit confidential or sensitive data. Automated high-volume usage may be restricted."
+    },
+    {
+      "id": "qwen3-6-35b",
+      "model": "qwen3.6-35b",
+      "source": "terms-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "retained",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Terms permit logging and storage of prompts and responses for research and service improvement; third-party routing possible. Do not submit confidential or sensitive data. Automated high-volume usage may be restricted."
+    }
+  ],
   "offers": [],
   "observations": [
     {
@@ -29,6 +107,14 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "summary": "Research, education and open-source inference advertised without payment card. Quotas, applicable terms, privacy and commercial eligibility remain unresolved."
+    },
+    {
+      "id": "quota-dec19",
+      "source": "models-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "Quota accounting uses model-specific USD-equivalent rates, not actual charges. DeepSeek V4 Flash listed quota rates $0.44 input, $0.014 cached, $1.32 output per 1M; dynamic account quota and routing prevent guaranteed capacity. Pro-only models excluded."
     }
   ],
   "decision_scope": "inference_candidate"

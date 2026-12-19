@@ -282,9 +282,13 @@
       "category": "research",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/freeinference.json",
-      "documentary_sources": 1,
-      "models": [],
-      "linked_plans": 0
+      "documentary_sources": 3,
+      "models": [
+        "deepseek-v4-flash",
+        "glm-5.3-flash",
+        "qwen3.6-35b"
+      ],
+      "linked_plans": 1
     },
     {
       "id": "goose",
