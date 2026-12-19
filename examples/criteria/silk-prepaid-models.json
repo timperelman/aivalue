@@ -1,0 +1,18 @@
+{
+  "as_of": "2026-12-19",
+  "scope": "linked",
+  "provider_ids": [
+    "silk-compute"
+  ],
+  "workload": {
+    "input_tokens": 1000000,
+    "output_tokens": 1000000
+  },
+  "objectives": [
+    {
+      "key": "workload.uncached_text_cost",
+      "direction": "min",
+      "unit": "USD"
+    }
+  ]
+}

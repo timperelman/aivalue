@@ -979,9 +979,16 @@
       "category": "subscription",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/silk-compute.json",
-      "documentary_sources": 1,
-      "models": [],
-      "linked_plans": 0
+      "documentary_sources": 2,
+      "models": [
+        "deepseek-v4.1-flash-1214-uncensored",
+        "glm-5.3-flash-uncensored",
+        "glm-5.3-uncensored",
+        "hy4-uncensored",
+        "kimi-k3.1-pro-uncensored",
+        "qwen4-35b-a3b-uncensored"
+      ],
+      "linked_plans": 10
     },
     {
       "id": "stackit",

@@ -27,6 +27,14 @@ export function runDecisionTests(ps,day){
  check("zero-budget legacy query",query(ps,{asOf:day,budget:"0"}).every(x=>x.plans.every(a=>a.amount==="0"&&a.currency==="USD"&&a.period==="month")));
  check("no unlinked private plan",query(ps,{asOf:day,budget:"10",zdr:true}).every(x=>x.plans.every(a=>x.routes.some(r=>a.route_ids?.includes(r.id)))));
  const sub=JSON.parse(JSON.stringify(fixture));sub.plans=[{...claim,id:"s",amount:"10",currency:"USD",period:"month",mechanism:"subscription",details:"fixture",route_ids:["r"]}];check("legacy combined returns linked",query([sub],{asOf:day,budget:"10",zdr:true}).length===1);
+ const annual=structuredClone(sub);annual.plans[0].id="annual";annual.plans[0].amount="100";annual.plans[0].period="year";
+ check("annual fee validates without prorating",validate([annual]).length===0);
+ const annualSpec={as_of:day,scope:"linked",objectives:[{key:"plan.price",direction:"min",unit:"USD/year"}]};
+ const ar=decide([annual],annualSpec).candidates[0];
+ check("annual fee keeps USD/year price basis",ar.status==="eligible"&&ar.metrics["plan.price"]?.value===100&&ar.metrics["plan.price"]?.unit==="USD/year");
+ check("annual fee cannot meet monthly price objective",decide([annual],{...annualSpec,objectives:[{key:"plan.price",direction:"min",unit:"USD/month"}]}).counts.undetermined===1);
+ check("annual plan not passed through monthly budget",query([annual],{asOf:day,budget:"100"}).length===0);
+
  check("deterministic frontier",JSON.stringify(decide([...ps].reverse(),spec))===JSON.stringify(d));
  const p=newProvider("new-service","New Service","https://example.com/",day);
  check("new contributor stub valid",validate([p]).length===0);
