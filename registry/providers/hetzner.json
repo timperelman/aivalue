@@ -44,16 +44,111 @@
       "kind": "provider_document",
       "observed_at": "2026-12-16",
       "locator": "Billing model, calculated tokens and rounding"
+    },
+    {
+      "id": "rendered-pricing-dec19",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "Rendered inference models and prices table, EUR excluding VAT"
     }
   ],
-  "plans": [],
+  "plans": [
+    {
+      "id": "glm-5-3-payg",
+      "source": "rendered-pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "EUR",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "EUR list prices before VAT. Monthly invoice line items round up to cents per model, token type and inference token; no base fee.",
+      "route_ids": [
+        "glm-5-3"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.63,
+          "unit": "EUR/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.158,
+          "unit": "EUR/Mtoken"
+        },
+        "output_rate": {
+          "value": 2.52,
+          "unit": "EUR/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "glm-5-3-flash-payg",
+      "source": "rendered-pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "EUR",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "EUR list prices before VAT. Monthly invoice line items round up to cents per model, token type and inference token; no base fee.",
+      "route_ids": [
+        "glm-5-3-flash"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.1,
+          "unit": "EUR/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.025,
+          "unit": "EUR/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.4,
+          "unit": "EUR/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "qwen4-35b-a3b-payg",
+      "source": "rendered-pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "EUR",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "EUR list prices before VAT. Monthly invoice line items round up to cents per model, token type and inference token; no base fee.",
+      "route_ids": [
+        "qwen4-35b-a3b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.055,
+          "unit": "EUR/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.01,
+          "unit": "EUR/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.33,
+          "unit": "EUR/Mtoken"
+        }
+      }
+    }
+  ],
   "routes": [
     {
       "id": "glm-5-3",
       "source": "api-data-protection",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-16",
-      "review_after": "2026-12-22",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
       "model": "GLM 5.3",
       "retention": "declared_zero",
       "training": "prohibited",
@@ -73,8 +168,8 @@
       "id": "glm-5-3-flash",
       "source": "api-data-protection",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-16",
-      "review_after": "2026-12-22",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
       "model": "GLM 5.3 Flash",
       "retention": "declared_zero",
       "training": "prohibited",
@@ -94,8 +189,8 @@
       "id": "qwen4-35b-a3b",
       "source": "api-data-protection",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-16",
-      "review_after": "2026-12-22",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
       "model": "Qwen 4 35B A3B",
       "retention": "declared_zero",
       "training": "prohibited",
@@ -137,6 +232,14 @@
       "observed_at": "2026-12-16",
       "review_after": "2026-12-22",
       "summary": "Three text models confirmed by both current sources; Kolibri 1 API documentation and Bienenelfe 1 product table differ, so no new route for that name pending reconciliation. BGE M3 (BAAI/bge-m3) is an embedding model, not substituted for text-generation workload. Recheck current authoritative model list and scope."
+    },
+    {
+      "id": "rendered-pricing-dec19",
+      "source": "rendered-pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "Rendered EUR pricing confirms three documented API IDs. Bienenelfe 1 has a published price but API model identity conflicts with Kolibri 1 documentation; excluded pending reconciliation. Embeddings excluded from text-generation plans."
     }
   ],
   "decision_scope": "inference_candidate"

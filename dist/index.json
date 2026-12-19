@@ -315,13 +315,13 @@
       "category": "infrastructure",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/hetzner.json",
-      "documentary_sources": 5,
+      "documentary_sources": 6,
       "models": [
         "GLM 5.3",
         "GLM 5.3 Flash",
         "Qwen 4 35B A3B"
       ],
-      "linked_plans": 0
+      "linked_plans": 3
     },
     {
       "id": "inference-net",
