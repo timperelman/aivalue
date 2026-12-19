@@ -16,10 +16,394 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "AI services and hosting description"
+    },
+    {
+      "id": "pricing-dec19",
+      "url": "https://www.infomaniak.com/en/hosting/ai-services/prices",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "LLM price table, input and output CHF per million tokens"
+    },
+    {
+      "id": "privacy-dec19",
+      "url": "https://www.infomaniak.com/en/support/faq/2845/ai-services-discover-the-sovereign-ai-platform-and-its-usage-modes",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "AI Services FAQ, end-to-end Swiss processing"
     }
   ],
-  "plans": [],
-  "routes": [],
+  "plans": [
+    {
+      "id": "gemma-4-31b-it-payg",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "CHF",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Public token rates; taxes and account-specific terms not verified.",
+      "route_ids": [
+        "gemma-4-31b-it"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.2,
+          "unit": "CHF/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.4,
+          "unit": "CHF/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "ministral-3-14b-payg",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "CHF",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Public token rates; taxes and account-specific terms not verified.",
+      "route_ids": [
+        "ministral-3-14b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.3,
+          "unit": "CHF/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.4,
+          "unit": "CHF/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "kimi-k2-6-payg",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "CHF",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Public token rates; taxes and account-specific terms not verified.",
+      "route_ids": [
+        "kimi-k2-6"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.6,
+          "unit": "CHF/Mtoken"
+        },
+        "output_rate": {
+          "value": 3,
+          "unit": "CHF/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "mistral-small-4-119b-payg",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "CHF",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Public token rates; taxes and account-specific terms not verified.",
+      "route_ids": [
+        "mistral-small-4-119b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.2,
+          "unit": "CHF/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.75,
+          "unit": "CHF/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "qwen3-5-397b-payg",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "CHF",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Public token rates; taxes and account-specific terms not verified.",
+      "route_ids": [
+        "qwen3-5-397b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.8,
+          "unit": "CHF/Mtoken"
+        },
+        "output_rate": {
+          "value": 3.6,
+          "unit": "CHF/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "apertus-v1-5-70b-payg",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "CHF",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Public token rates; taxes and account-specific terms not verified.",
+      "route_ids": [
+        "apertus-v1-5-70b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.7,
+          "unit": "CHF/Mtoken"
+        },
+        "output_rate": {
+          "value": 2.5,
+          "unit": "CHF/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "qwen3-8-27b-payg",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "CHF",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Public token rates; taxes and account-specific terms not verified.",
+      "route_ids": [
+        "qwen3-8-27b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.4,
+          "unit": "CHF/Mtoken"
+        },
+        "output_rate": {
+          "value": 3,
+          "unit": "CHF/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "glm-5-3-flash-payg",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "CHF",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Public token rates; taxes and account-specific terms not verified.",
+      "route_ids": [
+        "glm-5-3-flash"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.1,
+          "unit": "CHF/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.4,
+          "unit": "CHF/Mtoken"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "gemma-4-31b-it",
+      "model": "google/gemma-4-31B-it",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "AI Services FAQ declares end-to-end processing in Switzerland. Route-specific retention, training, caching and automation rights remain unverified.",
+      "metrics": {
+        "processing_region": {
+          "value": "Switzerland",
+          "unit": "category"
+        }
+      }
+    },
+    {
+      "id": "ministral-3-14b",
+      "model": "mistralai/Ministral-3-14B-Instruct-2512",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "AI Services FAQ declares end-to-end processing in Switzerland. Route-specific retention, training, caching and automation rights remain unverified.",
+      "metrics": {
+        "processing_region": {
+          "value": "Switzerland",
+          "unit": "category"
+        }
+      }
+    },
+    {
+      "id": "kimi-k2-6",
+      "model": "moonshotai/Kimi-K2.6",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "AI Services FAQ declares end-to-end processing in Switzerland. Route-specific retention, training, caching and automation rights remain unverified.",
+      "metrics": {
+        "processing_region": {
+          "value": "Switzerland",
+          "unit": "category"
+        }
+      }
+    },
+    {
+      "id": "mistral-small-4-119b",
+      "model": "mistralai/Mistral-Small-4-119B-2603",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "AI Services FAQ declares end-to-end processing in Switzerland. Route-specific retention, training, caching and automation rights remain unverified.",
+      "metrics": {
+        "processing_region": {
+          "value": "Switzerland",
+          "unit": "category"
+        }
+      }
+    },
+    {
+      "id": "qwen3-5-397b",
+      "model": "Qwen/Qwen3.5-397B-A17B-FP8",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "AI Services FAQ declares end-to-end processing in Switzerland. Route-specific retention, training, caching and automation rights remain unverified.",
+      "metrics": {
+        "processing_region": {
+          "value": "Switzerland",
+          "unit": "category"
+        }
+      }
+    },
+    {
+      "id": "apertus-v1-5-70b",
+      "model": "swiss-ai/Apertus-v1.5-70B",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "AI Services FAQ declares end-to-end processing in Switzerland. Route-specific retention, training, caching and automation rights remain unverified.",
+      "metrics": {
+        "processing_region": {
+          "value": "Switzerland",
+          "unit": "category"
+        }
+      }
+    },
+    {
+      "id": "qwen3-8-27b",
+      "model": "Qwen/Qwen3.8-27B-FP8",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "AI Services FAQ declares end-to-end processing in Switzerland. Route-specific retention, training, caching and automation rights remain unverified.",
+      "metrics": {
+        "processing_region": {
+          "value": "Switzerland",
+          "unit": "category"
+        }
+      }
+    },
+    {
+      "id": "glm-5-3-flash",
+      "model": "zai-org/GLM-5.3-Flash",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "AI Services FAQ declares end-to-end processing in Switzerland. Route-specific retention, training, caching and automation rights remain unverified.",
+      "metrics": {
+        "processing_region": {
+          "value": "Switzerland",
+          "unit": "category"
+        }
+      }
+    }
+  ],
   "offers": [],
   "observations": [
     {
@@ -29,6 +413,14 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "summary": "European-hosted OpenAI-compatible AI services, provider says queries are not stored. Exact route scope, caching and training terms need verification."
+    },
+    {
+      "id": "pricing-dec19",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "Eight publicly priced LLM routes in CHF. Welcome credits excluded because eligibility and expiration were not verified."
     }
   ],
   "decision_scope": "inference_candidate"

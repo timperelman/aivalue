@@ -344,9 +344,18 @@
       "category": "regional",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/infomaniak.json",
-      "documentary_sources": 1,
-      "models": [],
-      "linked_plans": 0
+      "documentary_sources": 3,
+      "models": [
+        "Qwen/Qwen3.5-397B-A17B-FP8",
+        "Qwen/Qwen3.8-27B-FP8",
+        "google/gemma-4-31B-it",
+        "mistralai/Ministral-3-14B-Instruct-2512",
+        "mistralai/Mistral-Small-4-119B-2603",
+        "moonshotai/Kimi-K2.6",
+        "swiss-ai/Apertus-v1.5-70B",
+        "zai-org/GLM-5.3-Flash"
+      ],
+      "linked_plans": 8
     },
     {
       "id": "ionos",

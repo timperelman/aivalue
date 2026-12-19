@@ -60,6 +60,14 @@ Snapshot: 2026-12-19. Provider declarations, not independent assurance. Stale cl
 | Inference.net | fleet | USD 200 | month | subscription | Full-speed allowance; hosted models continue standard queue afterward; optional metered overage. Starter monthly, Pro/Fleet weekly reset. Actual turn count is workload-dependent. | [source](https://inference.net/subscription/) |
 | Inference.net | glm-5-3-payg | Metered | usage | payg | Published base rates; ensure eligible hosted route and ZDR configuration, no ad routes. | [source](https://inference.net/subscription/) |
 | Inference.net | kimi-k3-1-pro-payg | Metered | usage | payg | Published base rates; exact route configuration required. | [source](https://inference.net/subscription/) |
+| Infomaniak | gemma-4-31b-it-payg | Metered | usage | payg | Public token rates; taxes and account-specific terms not verified. | [source](https://www.infomaniak.com/en/hosting/ai-services/prices) |
+| Infomaniak | ministral-3-14b-payg | Metered | usage | payg | Public token rates; taxes and account-specific terms not verified. | [source](https://www.infomaniak.com/en/hosting/ai-services/prices) |
+| Infomaniak | kimi-k2-6-payg | Metered | usage | payg | Public token rates; taxes and account-specific terms not verified. | [source](https://www.infomaniak.com/en/hosting/ai-services/prices) |
+| Infomaniak | mistral-small-4-119b-payg | Metered | usage | payg | Public token rates; taxes and account-specific terms not verified. | [source](https://www.infomaniak.com/en/hosting/ai-services/prices) |
+| Infomaniak | qwen3-5-397b-payg | Metered | usage | payg | Public token rates; taxes and account-specific terms not verified. | [source](https://www.infomaniak.com/en/hosting/ai-services/prices) |
+| Infomaniak | apertus-v1-5-70b-payg | Metered | usage | payg | Public token rates; taxes and account-specific terms not verified. | [source](https://www.infomaniak.com/en/hosting/ai-services/prices) |
+| Infomaniak | qwen3-8-27b-payg | Metered | usage | payg | Public token rates; taxes and account-specific terms not verified. | [source](https://www.infomaniak.com/en/hosting/ai-services/prices) |
+| Infomaniak | glm-5-3-flash-payg | Metered | usage | payg | Public token rates; taxes and account-specific terms not verified. | [source](https://www.infomaniak.com/en/hosting/ai-services/prices) |
 | IONOS | qwen3-5-9b-payg | Metered | usage | payg | Public token-based inference prices, excluding applicable taxes and account-specific terms. | [source](https://cloud.ionos.com/prices) |
 | IONOS | qwen3-8-27b-payg | Metered | usage | payg | Public token-based inference prices, excluding applicable taxes and account-specific terms. | [source](https://cloud.ionos.com/prices) |
 | IONOS | qwen3-5-397b-payg | Metered | usage | payg | Public token-based inference prices, excluding applicable taxes and account-specific terms. | [source](https://cloud.ionos.com/prices) |

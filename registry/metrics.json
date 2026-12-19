@@ -121,7 +121,8 @@
       "units": [
         "CAD/Mtoken",
         "USD/Mtoken",
-        "EUR/Mtoken"
+        "EUR/Mtoken",
+        "CHF/Mtoken"
       ],
       "definition": "input rate; see source and scope.",
       "basis_required": false
@@ -131,7 +132,8 @@
       "units": [
         "CAD/Mtoken",
         "USD/Mtoken",
-        "EUR/Mtoken"
+        "EUR/Mtoken",
+        "CHF/Mtoken"
       ],
       "definition": "output rate; see source and scope.",
       "basis_required": false
