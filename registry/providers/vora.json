@@ -56,18 +56,19 @@
   "plans": [
     {
       "id": "launch",
-      "source": "quickstart-dec19",
+      "source": "models-dec19",
       "amount": "9.90",
       "currency": "EUR",
       "period": "month",
       "mechanism": "subscription",
-      "details": "New subscriptions by 31 Dec 2026 CET: EUR9.90/month for 12 months or EUR99/year; renews at EUR29.90/month or EUR299/year plus tax. This monthly record excludes the annual option. API use in own apps allowed; resale of API access prohibited. Account limits apply.",
+      "details": "New subscriptions by 31 Dec 2026 CET: EUR9.90/month for 12 months or EUR99/year; renews at EUR29.90/month or EUR299/year plus tax. This monthly record excludes the annual option. API use in own apps allowed; resale of API access prohibited. Account limits apply. Model limits table includes both Qwen4 and Muse Glimmer 1.5; concurrency depends on seat configuration.",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-19",
       "review_after": "2026-12-26",
       "effective_until": "2027-01-01",
       "route_ids": [
-        "qwen4-35b-a3b"
+        "qwen4-35b-a3b",
+        "muse-glimmer-1-5-30b"
       ]
     }
   ],
@@ -86,6 +87,27 @@
       "attestation": "unknown",
       "details": "Qwen API is processed in EU; provider says API content is not persisted or used for training. Request metrics retained. Prefix cache isolated by Vora account, not app end user; persistent engine content and image caches disabled. Saved Chat is separate. Cache lifetime not established.",
       "effective_until": null,
+      "metrics": {
+        "processing_region": {
+          "value": "EU",
+          "unit": "category"
+        }
+      }
+    },
+    {
+      "id": "muse-glimmer-1-5-30b",
+      "model": "Muse Glimmer 1.5 30B",
+      "source": "models-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Models table lists EU hosting and inclusion in the Inference plan. API privacy policy declares content non-persistence; request metrics retained and prefix cache isolated by Vora account. Cache lifetime and actual account access unverified.",
       "metrics": {
         "processing_region": {
           "value": "EU",
