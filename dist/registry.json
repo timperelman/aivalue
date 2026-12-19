@@ -13220,10 +13220,246 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "Step Plan product and FAQ"
+        },
+        {
+          "id": "pricing-dec19",
+          "url": "https://platform.stepfun.ai/docs/en/guides/pricing/details",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Multimodal reasoning and reasoning model token rates"
+        },
+        {
+          "id": "step-plan-dec19",
+          "url": "https://platform.stepfun.ai/step-code",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Step Plan monthly pricing and credit quotas"
         }
       ],
-      "plans": [],
-      "routes": [],
+      "plans": [
+        {
+          "id": "step-5-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Published text token rates. Step 5 cache miss includes cache writing; output includes reasoning and final tokens.",
+          "route_ids": [
+            "step-5"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 1,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.1,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 2.7,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "step-5-preview-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Published text token rates. Step 5 cache miss includes cache writing; output includes reasoning and final tokens.",
+          "route_ids": [
+            "step-5-preview"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 1,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.1,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 2.7,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "step-3-7-flash-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Published text token rates. Step 5 cache miss includes cache writing; output includes reasoning and final tokens.",
+          "route_ids": [
+            "step-3-7-flash"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.2,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.04,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 1.15,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "step-3-5-flash-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Published text token rates. Step 5 cache miss includes cache writing; output includes reasoning and final tokens.",
+          "route_ids": [
+            "step-3-5-flash"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.1,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.02,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.3,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "step-3-5-flash-2603-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Published text token rates. Step 5 cache miss includes cache writing; output includes reasoning and final tokens.",
+          "route_ids": [
+            "step-3-5-flash-2603"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.1,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.02,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.3,
+              "unit": "USD/Mtoken"
+            }
+          }
+        }
+      ],
+      "routes": [
+        {
+          "id": "step-5",
+          "model": "step-5",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Public model pricing includes cache-hit billing; retention duration, training and automation terms unverified."
+        },
+        {
+          "id": "step-5-preview",
+          "model": "step-5-preview",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Public model pricing includes cache-hit billing; retention duration, training and automation terms unverified."
+        },
+        {
+          "id": "step-3-7-flash",
+          "model": "step-3-7-flash",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Public model pricing includes cache-hit billing; retention duration, training and automation terms unverified."
+        },
+        {
+          "id": "step-3-5-flash",
+          "model": "step-3-5-flash",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Public model pricing includes cache-hit billing; retention duration, training and automation terms unverified."
+        },
+        {
+          "id": "step-3-5-flash-2603",
+          "model": "step-3-5-flash-2603",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Public model pricing includes cache-hit billing; retention duration, training and automation terms unverified."
+        }
+      ],
       "offers": [],
       "observations": [
         {
@@ -13233,6 +13469,14 @@
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22",
           "summary": "Monthly multi-model routing subscription for coding and agents; additional studio credits advertised. Exact subscription limits, pricing and privacy not visible in retrieved text."
+        },
+        {
+          "id": "step-plan-dec19",
+          "source": "step-plan-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "Step Plan advertises Plus $9.99/1,600M, Pro $29/8,000M and Max $59/20,000M monthly credits. Studio creation credits separate. Exact model multipliers, rights and quota rules unresolved; credits are not cash or unweighted tokens."
         }
       ],
       "decision_scope": "inference_candidate"
