@@ -11284,9 +11284,9 @@
           "training": "prohibited",
           "cache": "unknown",
           "automated_use": "unknown",
-          "attestation": "provider_claimed",
+          "attestation": "unknown",
           "effective_until": null,
-          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Provider advertises a privacy audit certificate; per-response attestation is unverified. Cache and automation terms unverified.",
           "metrics": {
             "processing_region": {
               "value": "Europe",
@@ -11305,9 +11305,9 @@
           "training": "prohibited",
           "cache": "unknown",
           "automated_use": "unknown",
-          "attestation": "provider_claimed",
+          "attestation": "unknown",
           "effective_until": null,
-          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Provider advertises a privacy audit certificate; per-response attestation is unverified. Cache and automation terms unverified.",
           "metrics": {
             "processing_region": {
               "value": "Europe",
@@ -11326,9 +11326,9 @@
           "training": "prohibited",
           "cache": "unknown",
           "automated_use": "unknown",
-          "attestation": "provider_claimed",
+          "attestation": "unknown",
           "effective_until": null,
-          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Provider advertises a privacy audit certificate; per-response attestation is unverified. Cache and automation terms unverified.",
           "metrics": {
             "processing_region": {
               "value": "Europe",
@@ -11347,9 +11347,9 @@
           "training": "prohibited",
           "cache": "unknown",
           "automated_use": "unknown",
-          "attestation": "provider_claimed",
+          "attestation": "unknown",
           "effective_until": null,
-          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Provider advertises a privacy audit certificate; per-response attestation is unverified. Cache and automation terms unverified.",
           "metrics": {
             "processing_region": {
               "value": "Europe",
@@ -11368,9 +11368,9 @@
           "training": "prohibited",
           "cache": "unknown",
           "automated_use": "unknown",
-          "attestation": "provider_claimed",
+          "attestation": "unknown",
           "effective_until": null,
-          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Provider advertises a privacy audit certificate; per-response attestation is unverified. Cache and automation terms unverified.",
           "metrics": {
             "processing_region": {
               "value": "Europe",
@@ -11389,9 +11389,9 @@
           "training": "prohibited",
           "cache": "unknown",
           "automated_use": "unknown",
-          "attestation": "provider_claimed",
+          "attestation": "unknown",
           "effective_until": null,
-          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Provider advertises a privacy audit certificate; per-response attestation is unverified. Cache and automation terms unverified.",
           "metrics": {
             "processing_region": {
               "value": "Europe",
@@ -11410,9 +11410,9 @@
           "training": "prohibited",
           "cache": "unknown",
           "automated_use": "unknown",
-          "attestation": "provider_claimed",
+          "attestation": "unknown",
           "effective_until": null,
-          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Provider advertises a privacy audit certificate; per-response attestation is unverified. Cache and automation terms unverified.",
           "metrics": {
             "processing_region": {
               "value": "Europe",
@@ -11431,9 +11431,9 @@
           "training": "prohibited",
           "cache": "unknown",
           "automated_use": "unknown",
-          "attestation": "provider_claimed",
+          "attestation": "unknown",
           "effective_until": null,
-          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Provider advertises a privacy audit certificate; per-response attestation is unverified. Cache and automation terms unverified.",
           "metrics": {
             "processing_region": {
               "value": "Europe",
@@ -11452,9 +11452,9 @@
           "training": "prohibited",
           "cache": "unknown",
           "automated_use": "unknown",
-          "attestation": "provider_claimed",
+          "attestation": "unknown",
           "effective_until": null,
-          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Provider advertises a privacy audit certificate; per-response attestation is unverified. Cache and automation terms unverified.",
           "metrics": {
             "processing_region": {
               "value": "Europe",
@@ -11473,9 +11473,9 @@
           "training": "prohibited",
           "cache": "unknown",
           "automated_use": "unknown",
-          "attestation": "provider_claimed",
+          "attestation": "unknown",
           "effective_until": null,
-          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Provider advertises a privacy audit certificate; per-response attestation is unverified. Cache and automation terms unverified.",
           "metrics": {
             "processing_region": {
               "value": "Europe",
@@ -11494,9 +11494,9 @@
           "training": "prohibited",
           "cache": "unknown",
           "automated_use": "unknown",
-          "attestation": "provider_claimed",
+          "attestation": "unknown",
           "effective_until": null,
-          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Provider advertises a privacy audit certificate; per-response attestation is unverified. Cache and automation terms unverified.",
           "metrics": {
             "processing_region": {
               "value": "Europe",
@@ -11515,9 +11515,9 @@
           "training": "prohibited",
           "cache": "unknown",
           "automated_use": "unknown",
-          "attestation": "provider_claimed",
+          "attestation": "unknown",
           "effective_until": null,
-          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Provider advertises a privacy audit certificate; per-response attestation is unverified. Cache and automation terms unverified.",
           "metrics": {
             "processing_region": {
               "value": "Europe",
