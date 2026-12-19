@@ -789,9 +789,17 @@
       "category": "gateway",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/ppq.json",
-      "documentary_sources": 1,
-      "models": [],
-      "linked_plans": 0
+      "documentary_sources": 3,
+      "models": [
+        "anthropic/claude-haiku-5.5",
+        "anthropic/claude-sonnet-5.5",
+        "openai/gpt-6.2-sol",
+        "qwen/qwen3.8-flash",
+        "qwen/qwen4-max",
+        "z-ai/glm-5.3-flash",
+        "z-ai/glm-5.4"
+      ],
+      "linked_plans": 7
     },
     {
       "id": "prem",

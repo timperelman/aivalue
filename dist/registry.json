@@ -10916,10 +10916,354 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "PAYG inference API"
+        },
+        {
+          "id": "pricing-dec19",
+          "url": "https://ppq.ai/models?mode=api",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Complete text pricing, API column; price snapshot dated December 18 20:52 UTC"
+        },
+        {
+          "id": "privacy-dec19",
+          "url": "https://ppq.ai/privacy",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Chat enclave, provider routing receipts, moderation and retention boundaries"
         }
       ],
-      "plans": [],
-      "routes": [],
+      "plans": [
+        {
+          "id": "glm-5-3-flash-api",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "API rates only; web-app prices differ. Snapshot dated December 18 UTC. Provider and account terms may vary.",
+          "route_ids": [
+            "glm-5-3-flash"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.15825,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.5275,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.03165,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "qwen3-8-flash-api",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "API rates only; web-app prices differ. Snapshot dated December 18 UTC. Provider and account terms may vary.",
+          "route_ids": [
+            "qwen3-8-flash"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.15825,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.49585,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.01688,
+              "unit": "USD/Mtoken"
+            },
+            "cache_write_rate": {
+              "value": 0.211,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "glm-5-4-api",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "API rates only; web-app prices differ. Snapshot dated December 18 UTC. Provider and account terms may vary.",
+          "route_ids": [
+            "glm-5-4"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 1.477,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 4.642,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.2743,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "gpt-6-2-sol-api",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "API rates only; web-app prices differ. Snapshot dated December 18 UTC. Provider and account terms may vary.",
+          "route_ids": [
+            "gpt-6-2-sol"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 2.11,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 10.55,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.1055,
+              "unit": "USD/Mtoken"
+            },
+            "cache_write_rate": {
+              "value": 2.6375,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "claude-sonnet-5-5-api",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "API rates only; web-app prices differ. Snapshot dated December 18 UTC. Provider and account terms may vary.",
+          "route_ids": [
+            "claude-sonnet-5-5"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 2.11,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 10.55,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.1055,
+              "unit": "USD/Mtoken"
+            },
+            "cache_write_rate": {
+              "value": 2.6375,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "claude-haiku-5-5-api",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "API rates only; web-app prices differ. Snapshot dated December 18 UTC. Provider and account terms may vary.",
+          "route_ids": [
+            "claude-haiku-5-5"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.1055,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.5275,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.01055,
+              "unit": "USD/Mtoken"
+            },
+            "cache_write_rate": {
+              "value": 0.131875,
+              "unit": "USD/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "qwen4-max-api",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "API rates only; web-app prices differ. Snapshot dated December 18 UTC. Provider and account terms may vary.",
+          "route_ids": [
+            "qwen4-max"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 1.503375,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 4.510125,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.07516875,
+              "unit": "USD/Mtoken"
+            },
+            "cache_write_rate": {
+              "value": 1.87921875,
+              "unit": "USD/Mtoken"
+            }
+          }
+        }
+      ],
+      "routes": [
+        {
+          "id": "glm-5-3-flash",
+          "model": "z-ai/glm-5.3-flash",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "PPQ declares chat gateway enclave processing and signed routing receipts, which do not prove downstream inference. OpenAI/Gemini requests or fallbacks may send text to OpenAI moderation, which may retain it. Verify exact upstream and client attestation."
+        },
+        {
+          "id": "qwen3-8-flash",
+          "model": "qwen/qwen3.8-flash",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "PPQ declares chat gateway enclave processing and signed routing receipts, which do not prove downstream inference. OpenAI/Gemini requests or fallbacks may send text to OpenAI moderation, which may retain it. Verify exact upstream and client attestation."
+        },
+        {
+          "id": "glm-5-4",
+          "model": "z-ai/glm-5.4",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "PPQ declares chat gateway enclave processing and signed routing receipts, which do not prove downstream inference. OpenAI/Gemini requests or fallbacks may send text to OpenAI moderation, which may retain it. Verify exact upstream and client attestation."
+        },
+        {
+          "id": "gpt-6-2-sol",
+          "model": "openai/gpt-6.2-sol",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "PPQ declares chat gateway enclave processing and signed routing receipts, which do not prove downstream inference. OpenAI/Gemini requests or fallbacks may send text to OpenAI moderation, which may retain it. Verify exact upstream and client attestation."
+        },
+        {
+          "id": "claude-sonnet-5-5",
+          "model": "anthropic/claude-sonnet-5.5",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "PPQ declares chat gateway enclave processing and signed routing receipts, which do not prove downstream inference. OpenAI/Gemini requests or fallbacks may send text to OpenAI moderation, which may retain it. Verify exact upstream and client attestation."
+        },
+        {
+          "id": "claude-haiku-5-5",
+          "model": "anthropic/claude-haiku-5.5",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "PPQ declares chat gateway enclave processing and signed routing receipts, which do not prove downstream inference. OpenAI/Gemini requests or fallbacks may send text to OpenAI moderation, which may retain it. Verify exact upstream and client attestation."
+        },
+        {
+          "id": "qwen4-max",
+          "model": "qwen/qwen4-max",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "PPQ declares chat gateway enclave processing and signed routing receipts, which do not prove downstream inference. OpenAI/Gemini requests or fallbacks may send text to OpenAI moderation, which may retain it. Verify exact upstream and client attestation."
+        }
+      ],
       "offers": [],
       "observations": [
         {
@@ -10929,6 +11273,14 @@
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22",
           "summary": "Pay-per-use inference and no subscription advertised. Browser model benefits not automatically API credits; route policy and prices need verification."
+        },
+        {
+          "id": "privacy-scope-dec19",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "Chat processing enclave excludes non-chat endpoints. Gateway claims no prompt logs; optional account history and upstream or moderation processing have separate retention boundaries. Signed routing receipts do not prove downstream execution."
         }
       ],
       "decision_scope": "inference_candidate"

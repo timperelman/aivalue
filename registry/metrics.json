@@ -151,7 +151,8 @@
     "plan.metric.cache_write_rate": {
       "type": "number",
       "units": [
-        "CAD/Mtoken"
+        "CAD/Mtoken",
+        "USD/Mtoken"
       ],
       "definition": "cache write rate; see source and scope.",
       "basis_required": false
