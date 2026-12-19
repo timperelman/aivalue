@@ -16,6 +16,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "README.md, introduction/features; Git blob 6b09e6cf359981d7c2a6c225a6fa1b8617a8435b"
+    },
+    {
+      "id": "readme-dec19",
+      "url": "https://github.com/letta-ai/letta-code/blob/main/README.md",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README overview and feature sections; Git blob 6b09e6cf359981d7c2a6c225a6fa1b8617a8435b"
     }
   ],
   "plans": [],
@@ -29,6 +36,14 @@
       "observed_at": "2026-12-19",
       "review_after": "2026-12-26",
       "summary": "README feature overview and setup: local or cloud backend, CLI and messaging integrations, scheduling and configurable LLM connections. Cloud and model charges need separate verification."
+    },
+    {
+      "id": "backend-default",
+      "source": "readme-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "Letta Cloud is the default on first launch; local backend is an explicit option. Cloud stores agent memory, identity and conversations. Native Windows disables automatic client-side reflection by default; manual reflection remains available. Cloud and model charges require separate verification."
     }
   ],
   "decision_scope": "non_inference_catalogue"

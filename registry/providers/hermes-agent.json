@@ -23,6 +23,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "Pricing plans and FAQ: monthly subscriptions, shared usage, hosted tools and cloud machine; PAYG top-ups"
+    },
+    {
+      "id": "readme-dec19",
+      "url": "https://github.com/NousResearch/hermes-agent/blob/main/README.md",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README overview and feature sections; Git blob 0bb5282dcf5b0daa162a5d843782eb39e5da0499"
     }
   ],
   "plans": [
@@ -81,6 +88,14 @@
       "observed_at": "2026-12-19",
       "review_after": "2026-12-26",
       "summary": "Nous Portal also offers prepaid pay-as-you-go credits without a subscription. Models, API calls and extra cloud machines draw from the balance; subscription users can top up. No exact model-route entitlement established."
+    },
+    {
+      "id": "runtime-backends",
+      "source": "readme-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "Current README lists six built-in terminal backends: local, Docker, SSH, Modal, Daytona and Vercel Sandbox. Singularity/Apptainer is a plugin. Hosting costs and provider terms are separate."
     }
   ],
   "decision_scope": "non_inference_catalogue"

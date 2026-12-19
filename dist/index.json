@@ -139,7 +139,7 @@
       "category": "terminal_tool",
       "decision_scope": "non_inference_catalogue",
       "path": "registry/providers/cmux.json",
-      "documentary_sources": 1,
+      "documentary_sources": 2,
       "models": [],
       "linked_plans": 0
     },
@@ -293,7 +293,7 @@
       "category": "agent_workspace",
       "decision_scope": "non_inference_catalogue",
       "path": "registry/providers/happy.json",
-      "documentary_sources": 1,
+      "documentary_sources": 2,
       "models": [],
       "linked_plans": 0
     },
@@ -303,7 +303,7 @@
       "category": "agent_harness",
       "decision_scope": "non_inference_catalogue",
       "path": "registry/providers/hermes-agent.json",
-      "documentary_sources": 2,
+      "documentary_sources": 3,
       "models": [],
       "linked_plans": 0
     },
@@ -389,7 +389,7 @@
       "category": "agent_harness",
       "decision_scope": "non_inference_catalogue",
       "path": "registry/providers/letta-code.json",
-      "documentary_sources": 1,
+      "documentary_sources": 2,
       "models": [],
       "linked_plans": 0
     },
@@ -545,7 +545,7 @@
       "category": "agent_harness",
       "decision_scope": "non_inference_catalogue",
       "path": "registry/providers/openclaw.json",
-      "documentary_sources": 1,
+      "documentary_sources": 2,
       "models": [],
       "linked_plans": 0
     },
@@ -965,7 +965,7 @@
       "category": "local_inference_tool",
       "decision_scope": "non_inference_catalogue",
       "path": "registry/providers/unsloth.json",
-      "documentary_sources": 1,
+      "documentary_sources": 2,
       "models": [],
       "linked_plans": 0
     },
@@ -1013,7 +1013,7 @@
       "category": "agent_workspace",
       "decision_scope": "non_inference_catalogue",
       "path": "registry/providers/vibe-kanban.json",
-      "documentary_sources": 1,
+      "documentary_sources": 2,
       "models": [],
       "linked_plans": 0
     },

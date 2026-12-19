@@ -16,6 +16,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "README.md, introduction/features; Git blob e4752cf31813091f71f11d6a6e83a933c0a21d76"
+    },
+    {
+      "id": "readme-dec19",
+      "url": "https://github.com/BloopAI/vibe-kanban/blob/main/README.md",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README overview and feature sections; Git blob e4752cf31813091f71f11d6a6e83a933c0a21d76"
     }
   ],
   "plans": [],
@@ -29,6 +36,14 @@
       "observed_at": "2026-12-19",
       "review_after": "2026-12-26",
       "summary": "README sunset notice and overview: workspaces for coding agents and planning boards. Treat lifecycle as sunsetting; verify maintenance and hosted availability before adoption."
+    },
+    {
+      "id": "sunset",
+      "source": "readme-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "Upstream explicitly announces Vibe Kanban is sunsetting. Self-hosting instructions remain documented; future maintenance and hosted availability are not established. Avoid treating it as an actively supported replacement."
     }
   ],
   "decision_scope": "non_inference_catalogue"

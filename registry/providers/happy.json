@@ -16,6 +16,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "README.md, introduction/features; Git blob 4233039fae6fa3d19827afc8d0821756530c971e"
+    },
+    {
+      "id": "readme-dec19",
+      "url": "https://github.com/slopus/happy-agent/blob/main/README.md",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README overview and feature sections; Git blob e4acfcbeff26cd28a59b5c8fd2dfffcbeb683f53"
     }
   ],
   "plans": [],
@@ -29,6 +36,14 @@
       "observed_at": "2026-12-19",
       "review_after": "2026-12-26",
       "summary": "README What you get: describes subscription reuse for Claude, Codex and Grok and remote continuation from a phone. Supported account rights and quotas remain upstream-specific."
+    },
+    {
+      "id": "runtime-boundary",
+      "source": "readme-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "Happy Agent is a separate local daemon behind the desktop app. It reuses locally configured provider access without pooling or reselling it. Claude, Codex and Grok sign-ins remain governed by their providers; other ACP agents retain their own login."
     }
   ],
   "decision_scope": "non_inference_catalogue"

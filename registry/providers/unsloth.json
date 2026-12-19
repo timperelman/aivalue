@@ -16,6 +16,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "README.md, introduction/features; Git blob bdbd4fa6953d6eb51236b73526599ca54287dd49"
+    },
+    {
+      "id": "readme-dec19",
+      "url": "https://github.com/unslothai/unsloth/blob/main/README.md",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README overview and feature sections; Git blob bdbd4fa6953d6eb51236b73526599ca54287dd49"
     }
   ],
   "plans": [],
@@ -29,6 +36,14 @@
       "observed_at": "2026-12-19",
       "review_after": "2026-12-26",
       "summary": "README Features: local models, OpenAI-compatible serving and connections for Claude Code and Codex. Hardware, model licensing and upstream subscription rights remain separate."
+    },
+    {
+      "id": "local-serving",
+      "source": "readme-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "README documents local models with Claude Code, Codex and MCP, plus LAN and optional remote access. Supported hardware varies by backend. Model licenses, hardware costs and agent subscription rights remain separate."
     }
   ],
   "decision_scope": "non_inference_catalogue"

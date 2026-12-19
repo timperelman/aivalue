@@ -16,6 +16,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "README.md, introduction/features; Git blob 57d8e499baac401e73436b78905210bb743dcbf2"
+    },
+    {
+      "id": "readme-dec19",
+      "url": "https://github.com/openclaw/openclaw/blob/main/README.md",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README overview and feature sections; Git blob 57d8e499baac401e73436b78905210bb743dcbf2"
     }
   ],
   "plans": [],
@@ -29,6 +36,14 @@
       "observed_at": "2026-12-19",
       "review_after": "2026-12-26",
       "summary": "README introduction: local gateway for sessions and tools, hosted or local model providers and multiple messaging channels. Upstream prices and rights vary."
+    },
+    {
+      "id": "telemetry-boundary",
+      "source": "readme-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "Gateway update checks are on by default. The update service receives version/platform and derives approximate location; anonymous feature statistics are opt-in. Provider documents update.checkOnStart=false for update telemetry. Model and messaging providers receive configured data."
     }
   ],
   "decision_scope": "non_inference_catalogue"

@@ -16,9 +16,29 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "README.md, introduction/features; Git blob 71004a2b20cd24cd37581fcc92b292b602f5e3be"
+    },
+    {
+      "id": "readme-dec19",
+      "url": "https://github.com/manaflow-ai/cmux/blob/main/README.md",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README overview and feature sections; Git blob 71004a2b20cd24cd37581fcc92b292b602f5e3be"
     }
   ],
-  "plans": [],
+  "plans": [
+    {
+      "id": "local-software",
+      "source": "readme-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": "0",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "free_local_software",
+      "details": "Free GPL-licensed macOS terminal. Upstream agent subscriptions and remote infrastructure excluded."
+    }
+  ],
   "routes": [],
   "offers": [],
   "observations": [
@@ -29,6 +49,14 @@
       "observed_at": "2026-12-19",
       "review_after": "2026-12-26",
       "summary": "README introduction and features: Ghostty-based terminal, vertical tabs, notifications, browser and remote SSH workspaces. macOS-specific; no inference entitlement established."
+    },
+    {
+      "id": "platform-cost",
+      "source": "readme-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "README describes a free GPL-licensed native macOS terminal with agent notifications and SSH workspaces. It does not supply inference entitlement; remote machines and agent providers are separate."
     }
   ],
   "decision_scope": "non_inference_catalogue"
