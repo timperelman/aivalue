@@ -474,9 +474,13 @@
       "category": "model-lab",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/minimax.json",
-      "documentary_sources": 1,
-      "models": [],
-      "linked_plans": 0
+      "documentary_sources": 4,
+      "models": [
+        "MiniMax-M3.1-Flash",
+        "MiniMax-M4",
+        "MiniMax-M4-Highspeed"
+      ],
+      "linked_plans": 5
     },
     {
       "id": "nanogpt",
