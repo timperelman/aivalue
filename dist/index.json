@@ -204,9 +204,13 @@
       "category": "distributed",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/dahl.json",
-      "documentary_sources": 1,
-      "models": [],
-      "linked_plans": 0
+      "documentary_sources": 5,
+      "models": [
+        "MiniMaxAI/MiniMax-M2.7",
+        "deepseek-ai/DeepSeek-V4-Flash-0731",
+        "zai-org/GLM-5.3-Flash"
+      ],
+      "linked_plans": 3
     },
     {
       "id": "deepinfra",

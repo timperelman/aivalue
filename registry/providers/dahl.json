@@ -16,10 +16,160 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Pricing calculator and free allocation"
+    },
+    {
+      "id": "pricing-dec19",
+      "url": "https://inference.dahl.global/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "Prepaid inference rate, packages and expired November promotion"
+    },
+    {
+      "id": "models-dec19",
+      "url": "https://inference.dahl.global/v1/models",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "Public live model ID list, observed December 19"
+    },
+    {
+      "id": "privacy-dec19",
+      "url": "https://inference.dahl.global/privacy/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "Inference content handling and independent operators"
+    },
+    {
+      "id": "tokens-dec19",
+      "url": "https://inference.dahl.global/docs/tokens/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "Signup grant, inactivity expiry and key allocation"
     }
   ],
-  "plans": [],
-  "routes": [],
+  "plans": [
+    {
+      "id": "minimax-m2-7-prepaid",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Prepaid balance; uniform published inference token rate. Top-up is not a recurring fee. November promotion expired.",
+      "route_ids": [
+        "minimax-m2-7"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.02,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.02,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-flash-0731-prepaid",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Prepaid balance; uniform published inference token rate. Top-up is not a recurring fee. November promotion expired.",
+      "route_ids": [
+        "deepseek-v4-flash-0731"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.02,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.02,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "glm-5-3-flash-prepaid",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Prepaid balance; uniform published inference token rate. Top-up is not a recurring fee. November promotion expired.",
+      "route_ids": [
+        "glm-5-3-flash"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.02,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.02,
+          "unit": "USD/Mtoken"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "minimax-m2-7",
+      "model": "MiniMaxAI/MiniMax-M2.7",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Model ID observed in public catalogue. Distributed operators may process requests; no general zero-retention or end-to-end confidentiality guarantee."
+    },
+    {
+      "id": "deepseek-v4-flash-0731",
+      "model": "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Model ID observed in public catalogue. Distributed operators may process requests; no general zero-retention or end-to-end confidentiality guarantee."
+    },
+    {
+      "id": "glm-5-3-flash",
+      "model": "zai-org/GLM-5.3-Flash",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Model ID observed in public catalogue. Distributed operators may process requests; no general zero-retention or end-to-end confidentiality guarantee."
+    }
+  ],
   "offers": [
     {
       "id": "welcome",
@@ -48,6 +198,14 @@
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22"
+    },
+    {
+      "id": "signup-dec19",
+      "source": "tokens-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "Signup grant advertised as 100M tokens, expires after 7 days without a request unless topped up. Keys start at zero and require allocation. No account created; eligibility unverified."
     }
   ],
   "decision_scope": "inference_candidate"
