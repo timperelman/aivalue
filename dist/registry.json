@@ -20,9 +20,36 @@
           "kind": "provider_document",
           "observed_at": "2026-12-19",
           "locator": "Repository README, Cowork and Quick Q&A sections"
+        },
+        {
+          "id": "faq",
+          "url": "https://github.com/iOfficeAI/AionUi/wiki/FAQ",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "FAQ: free/open-source software and multi-agent mode"
+        },
+        {
+          "id": "readme-dec19",
+          "url": "https://github.com/iOfficeAI/AionUi/blob/main/readme.md",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Supported agents and built-in agent; lowercase readme.md"
         }
       ],
-      "plans": [],
+      "plans": [
+        {
+          "id": "local-software",
+          "source": "faq",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": "0",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "free_local_software",
+          "details": "Free open-source desktop software. Built-in agent and external CLI integrations are distinct; model APIs, subscriptions, compute and third-party terms are separate."
+        }
+      ],
       "routes": [],
       "offers": [],
       "observations": [
@@ -33,6 +60,14 @@
           "observed_at": "2026-12-19",
           "review_after": "2026-12-26",
           "summary": "README Cowork and Quick Q&A: desktop and WebUI; built-in agent accepts API keys and can integrate Claude Code and Codex. Upstream API usage can incur charges; subscription entitlement not established."
+        },
+        {
+          "id": "supported-agents",
+          "source": "readme-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "README lists a built-in agent and external CLIs including Claude Code, Codex, Goose and OpenCode. Kimi integration refers to a Kimi For Coding plan or API key; upstream entitlement and usage limits require separate verification."
         }
       ],
       "decision_scope": "non_inference_catalogue"
@@ -2774,6 +2809,20 @@
           "kind": "provider_document",
           "observed_at": "2026-12-19",
           "locator": "README.md, introduction/features; Git blob da9dbe3c1e021abdad0cdec9674e280b2ab851fe"
+        },
+        {
+          "id": "acp-guide",
+          "url": "https://github.com/aaif-goose/goose/blob/main/documentation/docs/guides/acp-providers.md",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "ACP Providers, available providers and limitations; Git blob 83a089d9818a5674437008ce64be4d798013e904"
+        },
+        {
+          "id": "cli-guide",
+          "url": "https://github.com/aaif-goose/goose/blob/main/documentation/docs/guides/cli-providers.md",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Deprecation notice; Git blob 0ae68e139d370840e3fe1de1f103382fb6e71f0e"
         }
       ],
       "plans": [],
@@ -2787,6 +2836,22 @@
           "observed_at": "2026-12-19",
           "review_after": "2026-12-26",
           "summary": "README introduction and ACP section: desktop/CLI, MCP extensions, local in-process models and hosted provider connections. Model-specific costs and rights depend on configuration."
+        },
+        {
+          "id": "acp-subscriptions",
+          "source": "acp-guide",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "Goose documents Claude ACP with an active Claude Code subscription and Codex ACP with ChatGPT Plus/Pro or OpenAI API credits. Extensions pass as MCP servers; session resume depends on agent support. No session forking. Upstream quotas and permissions apply."
+        },
+        {
+          "id": "legacy-cli-deprecation",
+          "source": "cli-guide",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "The legacy Claude Code, Codex and Gemini CLI providers are deprecated. The guide recommends ACP for Claude and Codex, and Google API key or Vertex AI for Gemini."
         }
       ],
       "decision_scope": "non_inference_catalogue"
@@ -2844,9 +2909,53 @@
           "kind": "provider_document",
           "observed_at": "2026-12-19",
           "locator": "README.md, introduction/features; Git blob 0bb5282dcf5b0daa162a5d843782eb39e5da0499"
+        },
+        {
+          "id": "portal-pricing",
+          "url": "https://hermesagent.com/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Pricing plans and FAQ: monthly subscriptions, shared usage, hosted tools and cloud machine; PAYG top-ups"
         }
       ],
-      "plans": [],
+      "plans": [
+        {
+          "id": "portal-plus",
+          "source": "portal-pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": "20",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Plus: shared usage, paid/free models and one cloud machine. Daily, weekly and monthly limits; exact quotas and model eligibility not established. Nous Portal service, separate from self-hosted Hermes."
+        },
+        {
+          "id": "portal-super",
+          "source": "portal-pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": "100",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Super: 5× Plus usage, paid/free models and one cloud machine. Daily, weekly and monthly limits; exact quotas and model eligibility not established. Nous Portal service, separate from self-hosted Hermes."
+        },
+        {
+          "id": "portal-ultra",
+          "source": "portal-pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": "200",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Ultra: 10× Plus usage, paid/free models and one cloud machine. Daily, weekly and monthly limits; exact quotas and model eligibility not established. Nous Portal service, separate from self-hosted Hermes."
+        }
+      ],
       "routes": [],
       "offers": [],
       "observations": [
@@ -2857,6 +2966,14 @@
           "observed_at": "2026-12-19",
           "review_after": "2026-12-26",
           "summary": "README feature table: memory, skills, cron scheduling and local, Docker, SSH and hosted backends. Nous Portal is an optional subscription; current prices and quotas not established here."
+        },
+        {
+          "id": "portal-billing",
+          "source": "portal-pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "Nous Portal also offers prepaid pay-as-you-go credits without a subscription. Models, API calls and extra cloud machines draw from the balance; subscription users can top up. No exact model-route entitlement established."
         }
       ],
       "decision_scope": "non_inference_catalogue"
@@ -7938,6 +8055,13 @@
           "kind": "provider_document",
           "observed_at": "2026-12-19",
           "locator": "README.md, introduction/features; Git blob 1fdb8e7e33db2cc20a093099c622f9f89143ad18"
+        },
+        {
+          "id": "hub-hosting",
+          "url": "https://github.com/getpaseo/paseo/blob/main/public-docs/hub/hosted.md",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Hosted versus self-hosted Hub, billing and app ownership"
         }
       ],
       "plans": [],
@@ -7951,6 +8075,14 @@
           "observed_at": "2026-12-19",
           "review_after": "2026-12-26",
           "summary": "README introduction and self-hosting: local daemon connects desktop, mobile, web and CLI clients; agents can run in separate worktrees. Pricing and account eligibility unverified."
+        },
+        {
+          "id": "hub-deployment",
+          "source": "hub-hosting",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "Managed Paseo Hub has plans and owns its integrations. Self-hosted Hub uses operator-created apps and has no plans or billing. Managed pricing and upstream model entitlements remain unverified."
         }
       ],
       "decision_scope": "non_inference_catalogue"

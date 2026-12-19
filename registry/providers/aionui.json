@@ -16,9 +16,36 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "Repository README, Cowork and Quick Q&A sections"
+    },
+    {
+      "id": "faq",
+      "url": "https://github.com/iOfficeAI/AionUi/wiki/FAQ",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "FAQ: free/open-source software and multi-agent mode"
+    },
+    {
+      "id": "readme-dec19",
+      "url": "https://github.com/iOfficeAI/AionUi/blob/main/readme.md",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "Supported agents and built-in agent; lowercase readme.md"
     }
   ],
-  "plans": [],
+  "plans": [
+    {
+      "id": "local-software",
+      "source": "faq",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": "0",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "free_local_software",
+      "details": "Free open-source desktop software. Built-in agent and external CLI integrations are distinct; model APIs, subscriptions, compute and third-party terms are separate."
+    }
+  ],
   "routes": [],
   "offers": [],
   "observations": [
@@ -29,6 +56,14 @@
       "observed_at": "2026-12-19",
       "review_after": "2026-12-26",
       "summary": "README Cowork and Quick Q&A: desktop and WebUI; built-in agent accepts API keys and can integrate Claude Code and Codex. Upstream API usage can incur charges; subscription entitlement not established."
+    },
+    {
+      "id": "supported-agents",
+      "source": "readme-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "README lists a built-in agent and external CLIs including Claude Code, Codex, Goose and OpenCode. Kimi integration refers to a Kimi For Coding plan or API key; upstream entitlement and usage limits require separate verification."
     }
   ],
   "decision_scope": "non_inference_catalogue"

@@ -8,7 +8,7 @@
       "category": "agent_workspace",
       "decision_scope": "non_inference_catalogue",
       "path": "registry/providers/aionui.json",
-      "documentary_sources": 1,
+      "documentary_sources": 3,
       "models": [],
       "linked_plans": 0
     },
@@ -283,7 +283,7 @@
       "category": "agent_harness",
       "decision_scope": "non_inference_catalogue",
       "path": "registry/providers/goose.json",
-      "documentary_sources": 1,
+      "documentary_sources": 3,
       "models": [],
       "linked_plans": 0
     },
@@ -303,7 +303,7 @@
       "category": "agent_harness",
       "decision_scope": "non_inference_catalogue",
       "path": "registry/providers/hermes-agent.json",
-      "documentary_sources": 1,
+      "documentary_sources": 2,
       "models": [],
       "linked_plans": 0
     },
@@ -693,7 +693,7 @@
       "category": "agent_workspace",
       "decision_scope": "non_inference_catalogue",
       "path": "registry/providers/paseo.json",
-      "documentary_sources": 1,
+      "documentary_sources": 2,
       "models": [],
       "linked_plans": 0
     },

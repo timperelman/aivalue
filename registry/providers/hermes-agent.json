@@ -16,9 +16,53 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "README.md, introduction/features; Git blob 0bb5282dcf5b0daa162a5d843782eb39e5da0499"
+    },
+    {
+      "id": "portal-pricing",
+      "url": "https://hermesagent.com/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "Pricing plans and FAQ: monthly subscriptions, shared usage, hosted tools and cloud machine; PAYG top-ups"
     }
   ],
-  "plans": [],
+  "plans": [
+    {
+      "id": "portal-plus",
+      "source": "portal-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": "20",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Plus: shared usage, paid/free models and one cloud machine. Daily, weekly and monthly limits; exact quotas and model eligibility not established. Nous Portal service, separate from self-hosted Hermes."
+    },
+    {
+      "id": "portal-super",
+      "source": "portal-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": "100",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Super: 5× Plus usage, paid/free models and one cloud machine. Daily, weekly and monthly limits; exact quotas and model eligibility not established. Nous Portal service, separate from self-hosted Hermes."
+    },
+    {
+      "id": "portal-ultra",
+      "source": "portal-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": "200",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Ultra: 10× Plus usage, paid/free models and one cloud machine. Daily, weekly and monthly limits; exact quotas and model eligibility not established. Nous Portal service, separate from self-hosted Hermes."
+    }
+  ],
   "routes": [],
   "offers": [],
   "observations": [
@@ -29,6 +73,14 @@
       "observed_at": "2026-12-19",
       "review_after": "2026-12-26",
       "summary": "README feature table: memory, skills, cron scheduling and local, Docker, SSH and hosted backends. Nous Portal is an optional subscription; current prices and quotas not established here."
+    },
+    {
+      "id": "portal-billing",
+      "source": "portal-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "Nous Portal also offers prepaid pay-as-you-go credits without a subscription. Models, API calls and extra cloud machines draw from the balance; subscription users can top up. No exact model-route entitlement established."
     }
   ],
   "decision_scope": "non_inference_catalogue"
