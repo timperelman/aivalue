@@ -16,10 +16,126 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Model Studio product navigation"
+    },
+    {
+      "id": "qwen38-pricing-dec19",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/qwen3-8-27b",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "Model Price: Beijing and Singapore deployment scopes, implicit and explicit cache"
+    },
+    {
+      "id": "pricing-dec19",
+      "url": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "Model invocation prices and per-request tier rules"
     }
   ],
-  "plans": [],
-  "routes": [],
+  "plans": [
+    {
+      "id": "qwen3-8-27b-beijing-payg",
+      "source": "qwen38-pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Regional list prices. Cached input rate denotes implicit cache hit only; explicit cache creation and read use different rates and are excluded.",
+      "route_ids": [
+        "qwen3-8-27b-beijing"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.424,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.085,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.696,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "qwen3-8-27b-singapore-payg",
+      "source": "qwen38-pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Regional list prices. Cached input rate denotes implicit cache hit only; explicit cache creation and read use different rates and are excluded.",
+      "route_ids": [
+        "qwen3-8-27b-singapore"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.5,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.1,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 3,
+          "unit": "USD/Mtoken"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "qwen3-8-27b-beijing",
+      "model": "qwen3.8-27b",
+      "source": "qwen38-pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Model Studio deployment scope China (Beijing); endpoint retention and automation rights unverified.",
+      "metrics": {
+        "processing_region": {
+          "value": "China (Beijing)",
+          "unit": "category"
+        }
+      }
+    },
+    {
+      "id": "qwen3-8-27b-singapore",
+      "model": "qwen3.8-27b",
+      "source": "qwen38-pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Model Studio deployment scope Singapore; endpoint retention and automation rights unverified.",
+      "metrics": {
+        "processing_region": {
+          "value": "Singapore",
+          "unit": "category"
+        }
+      }
+    }
+  ],
   "offers": [],
   "observations": [
     {
@@ -29,6 +145,14 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "summary": "Model Studio and Qwen product offerings identifiable; exact QwenCloud subscription, region and privacy scope unresolved."
+    },
+    {
+      "id": "tiered-pricing-dec19",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "Many Qwen models, including Qwen3 Coder and Qwen3.5 Plus, have per-request input-length tiers. Do not apply the lowest tier to arbitrary aggregate workloads. Regional scope and explicit cache prices also differ. Tier-aware workload evaluation remains unresolved."
     }
   ],
   "decision_scope": "inference_candidate"

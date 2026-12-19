@@ -832,9 +832,11 @@
       "category": "model-lab",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/qwencloud.json",
-      "documentary_sources": 1,
-      "models": [],
-      "linked_plans": 0
+      "documentary_sources": 3,
+      "models": [
+        "qwen3.8-27b"
+      ],
+      "linked_plans": 2
     },
     {
       "id": "redpill",
