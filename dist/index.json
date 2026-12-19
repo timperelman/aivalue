@@ -592,7 +592,7 @@
       "category": "agent_workspace",
       "decision_scope": "non_inference_catalogue",
       "path": "registry/providers/openhands.json",
-      "documentary_sources": 1,
+      "documentary_sources": 3,
       "models": [],
       "linked_plans": 0
     },
@@ -602,7 +602,7 @@
       "category": "agent_harness",
       "decision_scope": "non_inference_catalogue",
       "path": "registry/providers/openharness.json",
-      "documentary_sources": 1,
+      "documentary_sources": 2,
       "models": [],
       "linked_plans": 0
     },

@@ -16,6 +16,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "README.md, introduction/features; Git blob 62be8edd15a18decc30d380735337db80579f98e"
+    },
+    {
+      "id": "provider-profiles",
+      "url": "https://github.com/HKUDS/OpenHarness/blob/main/src/openharness/config/settings.py",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "default_provider_profiles; Git blob c046a7123b7f91bd8efaa1e58300921fca2c57ef"
     }
   ],
   "plans": [],
@@ -29,6 +36,14 @@
       "observed_at": "2026-12-19",
       "review_after": "2026-12-26",
       "summary": "README introduction: ohmo claims reuse of existing Claude Code or Codex subscriptions. Verify supported authentication and upstream terms before relying on that claim."
+    },
+    {
+      "id": "auth-profiles",
+      "source": "provider-profiles",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2027-01-02",
+      "summary": "Source declares separate Claude subscription, Codex subscription, Copilot OAuth and OpenAI-compatible API-key profiles. Profile definitions do not establish upstream permission, model entitlement or successful authentication."
     }
   ],
   "decision_scope": "non_inference_catalogue"

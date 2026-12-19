@@ -6739,9 +6739,48 @@
           "kind": "provider_document",
           "observed_at": "2026-12-19",
           "locator": "README.md, introduction/features; Git blob 12a403e4acfd1ad49de8f55828b46b58d7ca063b"
+        },
+        {
+          "id": "pricing",
+          "url": "https://hub.openhands.dev/pricing",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Open Source and Teams pricing cards and comparison table; Teams session cap"
+        },
+        {
+          "id": "canvas-docs",
+          "url": "https://docs.openhands.dev/openhands/usage/agent-canvas/overview",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Model Access and How Agent Canvas Works"
         }
       ],
-      "plans": [],
+      "plans": [
+        {
+          "id": "open-source",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": "0",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "free_local_software",
+          "details": "Self-hosted software, single user/shared identity; bring your own LLM key or agent. Compute and upstream charges excluded."
+        },
+        {
+          "id": "teams",
+          "source": "pricing",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": "500",
+          "currency": "USD",
+          "period": "month",
+          "mechanism": "subscription",
+          "details": "Self-hosted Teams, 10 users included; additional seats $50/month, 5,000 sessions/month cap. Bring your own LLM key; infrastructure and upstream charges excluded."
+        }
+      ],
       "routes": [],
       "offers": [],
       "observations": [
@@ -6752,6 +6791,14 @@
           "observed_at": "2026-12-19",
           "review_after": "2026-12-26",
           "summary": "README introduction and backends: local, remote and cloud agent backends; supports OpenHands and third-party ACP agents. Cloud and enterprise are optional. Exact charges and upstream entitlements not established."
+        },
+        {
+          "id": "model-access",
+          "source": "canvas-docs",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2027-01-02",
+          "summary": "Documentation describes direct provider keys, local compatible servers and ACP subscription login when the backend runs on the same machine as the login. This does not establish upstream terms, plan-to-model eligibility or runtime verification."
         }
       ],
       "decision_scope": "non_inference_catalogue"
@@ -6774,6 +6821,13 @@
           "kind": "provider_document",
           "observed_at": "2026-12-19",
           "locator": "README.md, introduction/features; Git blob 62be8edd15a18decc30d380735337db80579f98e"
+        },
+        {
+          "id": "provider-profiles",
+          "url": "https://github.com/HKUDS/OpenHarness/blob/main/src/openharness/config/settings.py",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "default_provider_profiles; Git blob c046a7123b7f91bd8efaa1e58300921fca2c57ef"
         }
       ],
       "plans": [],
@@ -6787,6 +6841,14 @@
           "observed_at": "2026-12-19",
           "review_after": "2026-12-26",
           "summary": "README introduction: ohmo claims reuse of existing Claude Code or Codex subscriptions. Verify supported authentication and upstream terms before relying on that claim."
+        },
+        {
+          "id": "auth-profiles",
+          "source": "provider-profiles",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2027-01-02",
+          "summary": "Source declares separate Claude subscription, Codex subscription, Copilot OAuth and OpenAI-compatible API-key profiles. Profile definitions do not establish upstream permission, model entitlement or successful authentication."
         }
       ],
       "decision_scope": "non_inference_catalogue"
