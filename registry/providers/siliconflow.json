@@ -16,10 +16,107 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "AI Cloud product overview"
+    },
+    {
+      "id": "pricing-dec19",
+      "url": "https://www.siliconflow.com/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "Serverless Pricing, DeepSeek-V4.1-Flash-1017 and GLM-5.3-Flash per-million token tables"
     }
   ],
-  "plans": [],
-  "routes": [],
+  "plans": [
+    {
+      "id": "deepseek-v4-1-flash-1017-serverless",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Serverless per-million token pricing; applicable taxes, account terms and privacy configuration unverified.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1017"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.003,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.6,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "glm-5-3-flash-serverless",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Serverless per-million token pricing; applicable taxes, account terms and privacy configuration unverified.",
+      "route_ids": [
+        "glm-5-3-flash"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.03,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.5,
+          "unit": "USD/Mtoken"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "deepseek-v4-1-flash-1017",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Serverless model listed in pricing. Cache-read price does not establish retention, cache duration, data policy or account rights."
+    },
+    {
+      "id": "glm-5-3-flash",
+      "model": "GLM 5.3 Flash",
+      "source": "pricing-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Serverless model listed in pricing. Cache-read price does not establish retention, cache duration, data policy or account rights."
+    }
+  ],
   "offers": [],
   "observations": [
     {

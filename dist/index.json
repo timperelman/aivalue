@@ -850,9 +850,12 @@
       "category": "hosted",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/siliconflow.json",
-      "documentary_sources": 1,
-      "models": [],
-      "linked_plans": 0
+      "documentary_sources": 2,
+      "models": [
+        "DeepSeek V4.1 Flash 1017",
+        "GLM 5.3 Flash"
+      ],
+      "linked_plans": 2
     },
     {
       "id": "silk-compute",
