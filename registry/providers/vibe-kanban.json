@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "id": "vibe-kanban",
+  "name": "Vibe Kanban",
+  "website": "https://github.com/BloopAI/vibe-kanban",
+  "category": "agent_workspace",
+  "discovery": {
+    "date": "2026-12-19",
+    "status": "unverified_lead",
+    "summary": "complement: Kanban planning and workspaces for coding agents; upstream announces sunset."
+  },
+  "sources": [
+    {
+      "id": "upstream-readme",
+      "url": "https://github.com/BloopAI/vibe-kanban",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README.md, introduction/features; Git blob e4752cf31813091f71f11d6a6e83a933c0a21d76"
+    }
+  ],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": [
+    {
+      "id": "documented-capabilities",
+      "source": "upstream-readme",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "README sunset notice and overview: workspaces for coding agents and planning boards. Treat lifecycle as sunsetting; verify maintenance and hosted availability before adoption."
+    }
+  ],
+  "decision_scope": "non_inference_catalogue"
+}

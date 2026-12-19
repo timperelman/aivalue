@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "id": "happy",
+  "name": "Happy Engineering",
+  "website": "https://github.com/slopus/happy",
+  "category": "agent_workspace",
+  "discovery": {
+    "date": "2026-12-19",
+    "status": "unverified_lead",
+    "summary": "competitor: Remote continuation of coding-agent sessions."
+  },
+  "sources": [
+    {
+      "id": "upstream-readme",
+      "url": "https://github.com/slopus/happy",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README.md, introduction/features; Git blob 4233039fae6fa3d19827afc8d0821756530c971e"
+    }
+  ],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": [
+    {
+      "id": "documented-capabilities",
+      "source": "upstream-readme",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "README What you get: describes subscription reuse for Claude, Codex and Grok and remote continuation from a phone. Supported account rights and quotas remain upstream-specific."
+    }
+  ],
+  "decision_scope": "non_inference_catalogue"
+}

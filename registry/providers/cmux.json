@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "id": "cmux",
+  "name": "cmux",
+  "website": "https://github.com/manaflow-ai/cmux",
+  "category": "terminal_tool",
+  "discovery": {
+    "date": "2026-12-19",
+    "status": "unverified_lead",
+    "summary": "complement: macOS terminal and browser workspace for coding agents."
+  },
+  "sources": [
+    {
+      "id": "upstream-readme",
+      "url": "https://github.com/manaflow-ai/cmux",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README.md, introduction/features; Git blob 71004a2b20cd24cd37581fcc92b292b602f5e3be"
+    }
+  ],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": [
+    {
+      "id": "documented-capabilities",
+      "source": "upstream-readme",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "README introduction and features: Ghostty-based terminal, vertical tabs, notifications, browser and remote SSH workspaces. macOS-specific; no inference entitlement established."
+    }
+  ],
+  "decision_scope": "non_inference_catalogue"
+}

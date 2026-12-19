@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "id": "unsloth",
+  "name": "Unsloth",
+  "website": "https://github.com/unslothai/unsloth",
+  "category": "local_inference_tool",
+  "discovery": {
+    "date": "2026-12-19",
+    "status": "unverified_lead",
+    "summary": "complement: Local model training and serving tools for agent integrations."
+  },
+  "sources": [
+    {
+      "id": "upstream-readme",
+      "url": "https://github.com/unslothai/unsloth",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README.md, introduction/features; Git blob bdbd4fa6953d6eb51236b73526599ca54287dd49"
+    }
+  ],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": [
+    {
+      "id": "documented-capabilities",
+      "source": "upstream-readme",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "README Features: local models, OpenAI-compatible serving and connections for Claude Code and Codex. Hardware, model licensing and upstream subscription rights remain separate."
+    }
+  ],
+  "decision_scope": "non_inference_catalogue"
+}

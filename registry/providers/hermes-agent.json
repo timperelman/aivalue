@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "id": "hermes-agent",
+  "name": "Hermes Agent",
+  "website": "https://github.com/NousResearch/hermes-agent",
+  "category": "agent_harness",
+  "discovery": {
+    "date": "2026-12-19",
+    "status": "unverified_lead",
+    "summary": "competitor: Persistent agent with scheduled automations and multiple execution backends."
+  },
+  "sources": [
+    {
+      "id": "upstream-readme",
+      "url": "https://github.com/NousResearch/hermes-agent",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README.md, introduction/features; Git blob 0bb5282dcf5b0daa162a5d843782eb39e5da0499"
+    }
+  ],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": [
+    {
+      "id": "documented-capabilities",
+      "source": "upstream-readme",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "README feature table: memory, skills, cron scheduling and local, Docker, SSH and hosted backends. Nous Portal is an optional subscription; current prices and quotas not established here."
+    }
+  ],
+  "decision_scope": "non_inference_catalogue"
+}

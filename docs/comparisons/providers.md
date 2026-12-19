@@ -6,6 +6,7 @@ Snapshot: 2026-12-19. Provider declarations, not independent assurance. Stale cl
 
 | Provider | Category | Evidence | Discovery lead (not verified) |
 | --- | --- | --- | --- |
+| [AionUi](../../registry/providers/aionui.json) | agent_workspace | documentary observations | competitor: Desktop cowork workspace integrating CLI agents. |
 | [AIReiter](../../registry/providers/aireiter.json) | gateway | documentary observations | Reported ~$10 introductory multimodal access, gateway no-training. |
 | [AppuBot](../../registry/providers/appubot.json) | gateway | documentary observations | Desktop agent harness with optional paid cloud computers. Uses existing upstream AI accounts or cloud-included Claude allowances; not an independently qualified inference endpoint. |
 | [Articul8 Bivia](../../registry/providers/articul8.json) | hosted | documentary observations | Reported 1B launch tokens for first 10,000; specialized model. |
@@ -16,6 +17,7 @@ Snapshot: 2026-12-19. Provider declarations, not independent assurance. Stale cl
 | [CheapestInference](../../registry/providers/cheapestinference.json) | reserved | documentary observations | 8-hour windows, Core $22, Frontier $71, Flagship $199. Declared ZDR reported but unverified here. |
 | [Chutes](../../registry/providers/chutes.json) | distributed | documentary observations | Confidential route availability reported; qualify exact endpoint. |
 | [Cline](../../registry/providers/cline.json) | gateway | documentary observations | Provider-independent coding harness. |
+| [cmux](../../registry/providers/cmux.json) | terminal_tool | documentary observations | complement: macOS terminal and browser workspace for coding agents. |
 | [CometAPI](../../registry/providers/cometapi.json) | gateway | documentary observations | Christmas token boost reported; privacy unresolved. |
 | [Command Code](../../registry/providers/command-code.json) | subscription | documentary observations | Reported $1 entry; privacy route-dependent. |
 | [Confidential AI](../../registry/providers/confidential-ai.json) | confidential | documentary observations | Intel TDX/NVIDIA confidential GPU lead. |
@@ -27,12 +29,16 @@ Snapshot: 2026-12-19. Provider declarations, not independent assurance. Stale cl
 | [Enclave42](../../registry/providers/enclave42.json) | confidential | documentary observations | Attested encrypted inference lead. |
 | [Fireworks](../../registry/providers/fireworks.json) | hosted | documentary observations | ZDR supported endpoint lead. |
 | [FreeInference](../../registry/providers/freeinference.json) | research | documentary observations | Reported academic free inference; verify eligibility and data use. |
+| [goose](../../registry/providers/goose.json) | agent_harness | documentary observations | competitor: Extensible desktop and CLI agent with local-model support. |
+| [Happy Engineering](../../registry/providers/happy.json) | agent_workspace | documentary observations | competitor: Remote continuation of coding-agent sessions. |
+| [Hermes Agent](../../registry/providers/hermes-agent.json) | agent_harness | documentary observations | competitor: Persistent agent with scheduled automations and multiple execution backends. |
 | [Hetzner](../../registry/providers/hetzner.json) | infrastructure | documentary observations | Germany; verify actual inference product. |
 | [Inference.net](../../registry/providers/inference-net.json) | subscription | documentary observations | Reported queued inference after quota, hosted ZDR. |
 | [Infomaniak](../../registry/providers/infomaniak.json) | regional | documentary observations | Reported 1M welcome credits, Swiss processing. |
 | [IONOS](../../registry/providers/ionos.json) | regional | documentary observations | Germany; AI Model Hub ZDR lead. |
 | [Kilo](../../registry/providers/kilo.json) | gateway | documentary observations | Provider-independent coding harness. |
 | [Kimi](../../registry/providers/kimi.json) | model-lab | documentary observations | Reported $19. |
+| [Letta Code](../../registry/providers/letta-code.json) | agent_harness | documentary observations | competitor: Stateful agent harness with memory and schedules. |
 | [Malibu](../../registry/providers/malibu.json) | distributed | documentary observations | Reported $9/$19/$49/$149 deposits; Flash estimated 354M/823M/2.12B/6.45B tokens at 90:10 input:output; TEE rates unverified. Starter $0.016/$0.110 and Builder $0.014/$0.105 per M input/output reported. |
 | [Maple](../../registry/providers/maple.json) | confidential | documentary observations | Private inference lead. |
 | [Merry Shipmas](../../registry/providers/merry-shipmas.json) | grant | documentary observations | Reported hackathon API credits; not inference provider. |
@@ -45,13 +51,17 @@ Snapshot: 2026-12-19. Provider declarations, not independent assurance. Stale cl
 | [Nodion](../../registry/providers/nodion.json) | subscription | documentary observations | Reported EUR20/month and enforceable ZDR. |
 | [Novita](../../registry/providers/novita.json) | hosted | documentary observations | Route qualification needed. |
 | [OpenDesign Go](../../registry/providers/open-design.json) | subscription | documentary observations | Reported $8 introductory month, $10 regular; Flash Eco $220, Flash $120, V4 Pro $60, M4 $60, GLM Flash $60, GPT Luna $15 allowances; route privacy unresolved. |
+| [OpenClaw](../../registry/providers/openclaw.json) | agent_harness | documentary observations | competitor: Self-hosted assistant with messaging channels and extensible tools. |
 | [OpenCode](../../registry/providers/opencode.json) | subscription | documentary observations | Go $10, Plus $40; annual discount up to 10%; shared model allowances; privacy model-dependent. |
+| [OpenHands Agent Canvas](../../registry/providers/openhands.json) | agent_workspace | documentary observations | competitor: Self-hosted control center for coding agents and automations. |
+| [OpenHarness](../../registry/providers/openharness.json) | agent_harness | documentary observations | competitor: Lightweight agent infrastructure and the ohmo personal agent. |
 | [OpenKodo](../../registry/providers/openkodo.json) | subscription | documentary observations | Lite $4.99, Go $9.90, Pro $19.90; prior sweep reported 16.7% annual discount and 16.6%/25% short/weekly quota; verify current billing. |
 | [OpenRouter](../../registry/providers/openrouter.json) | gateway | documentary observations | Configurable ZDR; investigate safety retention exceptions, November removal of 125 endpoints and fallback controls. |
 | [OVHcloud](../../registry/providers/ovhcloud.json) | regional | documentary observations | France; AI Endpoints ZDR lead. |
 | [Ozore](../../registry/providers/ozore.json) | subscription | documentary observations | Reported $10; Privacy Pack for ZDR. |
 | [Packet.ai](../../registry/providers/packet.json) | hosted | documentary observations | Reported temporary free inference until Dec 16. |
 | [Parasail](../../registry/providers/parasail.json) | distributed | documentary observations | Route qualification needed. |
+| [Paseo](../../registry/providers/paseo.json) | agent_workspace | documentary observations | competitor: Cross-device development environment for multiple coding agents. |
 | [Phala](../../registry/providers/phala.json) | confidential | documentary observations | Confidential infrastructure lead. |
 | [Phoenix Grove](../../registry/providers/phoenix-grove.json) | subscription | documentary observations | Reported $4, bankable allowance; retention exceptions. |
 | [Pi](../../registry/providers/pi.json) | harness | documentary observations | Provider-independent harness lead; official locator unresolved. |
@@ -74,9 +84,11 @@ Snapshot: 2026-12-19. Provider declarations, not independent assurance. Stale cl
 | [Synthetic](../../registry/providers/synthetic.json) | subscription | documentary observations | Reported $9/$30/$90/$300; weekly allowance; Infinite Mode on higher tiers; verify detailed terms. |
 | [Tinfoil](../../registry/providers/tinfoil.json) | confidential | documentary observations | Attested CPU/GPU enclave lead. |
 | [Together AI](../../registry/providers/together.json) | hosted | documentary observations | ZDR controls lead. |
+| [Unsloth](../../registry/providers/unsloth.json) | local_inference_tool | documentary observations | complement: Local model training and serving tools for agent integrations. |
 | [Venice](../../registry/providers/venice.json) | gateway | documentary observations | Model-specific encrypted routes lead. |
 | [Vercel AI Gateway](../../registry/providers/vercel.json) | gateway | documentary observations | PAYG, configurable privacy; promotional models. |
 | [Verda](../../registry/providers/verda.json) | regional | documentary observations | Finland, confidential options; GLM-5.4 discount reported. |
+| [Vibe Kanban](../../registry/providers/vibe-kanban.json) | agent_workspace | documentary observations | complement: Kanban planning and workspaces for coding agents; upstream announces sunset. |
 | [Vora Compute](../../registry/providers/vora.json) | subscription | documentary observations | EUR9.90 first-year launch, reported EUR99 yearly; Qwen4 35B-A3B, 4 concurrent, 1M context reported. |
 | [Z.ai](../../registry/providers/zai.json) | model-lab | documentary observations | Reported $18 entry; December promotion not verified. |
 | [ZenMux](../../registry/providers/zenmux.json) | gateway | documentary observations | Reported $20. |

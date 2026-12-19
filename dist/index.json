@@ -3,6 +3,16 @@
   "as_of": "2026-12-19",
   "providers": [
     {
+      "id": "aionui",
+      "name": "AionUi",
+      "category": "agent_workspace",
+      "decision_scope": "non_inference_catalogue",
+      "path": "registry/providers/aionui.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
       "id": "aireiter",
       "name": "AIReiter",
       "category": "gateway",
@@ -121,6 +131,16 @@
       "models": [
         "Managed Cline inference (model unspecified)"
       ],
+      "linked_plans": 0
+    },
+    {
+      "id": "cmux",
+      "name": "cmux",
+      "category": "terminal_tool",
+      "decision_scope": "non_inference_catalogue",
+      "path": "registry/providers/cmux.json",
+      "documentary_sources": 1,
+      "models": [],
       "linked_plans": 0
     },
     {
@@ -253,6 +273,36 @@
       "linked_plans": 0
     },
     {
+      "id": "goose",
+      "name": "goose",
+      "category": "agent_harness",
+      "decision_scope": "non_inference_catalogue",
+      "path": "registry/providers/goose.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "happy",
+      "name": "Happy Engineering",
+      "category": "agent_workspace",
+      "decision_scope": "non_inference_catalogue",
+      "path": "registry/providers/happy.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "hermes-agent",
+      "name": "Hermes Agent",
+      "category": "agent_harness",
+      "decision_scope": "non_inference_catalogue",
+      "path": "registry/providers/hermes-agent.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
       "id": "hetzner",
       "name": "Hetzner",
       "category": "infrastructure",
@@ -327,6 +377,16 @@
         "Kimi K3.1 Pro Highspeed"
       ],
       "linked_plans": 4
+    },
+    {
+      "id": "letta-code",
+      "name": "Letta Code",
+      "category": "agent_harness",
+      "decision_scope": "non_inference_catalogue",
+      "path": "registry/providers/letta-code.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
     },
     {
       "id": "malibu",
@@ -475,6 +535,16 @@
       "linked_plans": 4
     },
     {
+      "id": "openclaw",
+      "name": "OpenClaw",
+      "category": "agent_harness",
+      "decision_scope": "non_inference_catalogue",
+      "path": "registry/providers/openclaw.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
       "id": "opencode",
       "name": "OpenCode",
       "category": "subscription",
@@ -515,6 +585,26 @@
         "SubQ Savant 1.4 Free"
       ],
       "linked_plans": 2
+    },
+    {
+      "id": "openhands",
+      "name": "OpenHands Agent Canvas",
+      "category": "agent_workspace",
+      "decision_scope": "non_inference_catalogue",
+      "path": "registry/providers/openhands.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "openharness",
+      "name": "OpenHarness",
+      "category": "agent_harness",
+      "decision_scope": "non_inference_catalogue",
+      "path": "registry/providers/openharness.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
     },
     {
       "id": "openkodo",
@@ -591,6 +681,16 @@
         "MiniMax M3.1 Flash"
       ],
       "linked_plans": 1
+    },
+    {
+      "id": "paseo",
+      "name": "Paseo",
+      "category": "agent_workspace",
+      "decision_scope": "non_inference_catalogue",
+      "path": "registry/providers/paseo.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
     },
     {
       "id": "phala",
@@ -855,6 +955,16 @@
       "linked_plans": 4
     },
     {
+      "id": "unsloth",
+      "name": "Unsloth",
+      "category": "local_inference_tool",
+      "decision_scope": "non_inference_catalogue",
+      "path": "registry/providers/unsloth.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
       "id": "venice",
       "name": "Venice",
       "category": "gateway",
@@ -888,6 +998,16 @@
       "category": "regional",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/verda.json",
+      "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "vibe-kanban",
+      "name": "Vibe Kanban",
+      "category": "agent_workspace",
+      "decision_scope": "non_inference_catalogue",
+      "path": "registry/providers/vibe-kanban.json",
       "documentary_sources": 1,
       "models": [],
       "linked_plans": 0

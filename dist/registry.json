@@ -4,6 +4,41 @@
   "providers": [
     {
       "schema_version": "1.0.0",
+      "id": "aionui",
+      "name": "AionUi",
+      "website": "https://github.com/iOfficeAI/AionUi",
+      "category": "agent_workspace",
+      "discovery": {
+        "date": "2026-12-19",
+        "status": "unverified_lead",
+        "summary": "competitor: Desktop cowork workspace integrating CLI agents."
+      },
+      "sources": [
+        {
+          "id": "upstream-readme",
+          "url": "https://github.com/iOfficeAI/AionUi",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Repository README, Cowork and Quick Q&A sections"
+        }
+      ],
+      "plans": [],
+      "routes": [],
+      "offers": [],
+      "observations": [
+        {
+          "id": "documented-capabilities",
+          "source": "upstream-readme",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "README Cowork and Quick Q&A: desktop and WebUI; built-in agent accepts API keys and can integrate Claude Code and Codex. Upstream API usage can incur charges; subscription entitlement not established."
+        }
+      ],
+      "decision_scope": "non_inference_catalogue"
+    },
+    {
+      "schema_version": "1.0.0",
       "id": "aireiter",
       "name": "AIReiter",
       "website": "https://aireiter.com/",
@@ -1353,6 +1388,41 @@
     },
     {
       "schema_version": "1.0.0",
+      "id": "cmux",
+      "name": "cmux",
+      "website": "https://github.com/manaflow-ai/cmux",
+      "category": "terminal_tool",
+      "discovery": {
+        "date": "2026-12-19",
+        "status": "unverified_lead",
+        "summary": "complement: macOS terminal and browser workspace for coding agents."
+      },
+      "sources": [
+        {
+          "id": "upstream-readme",
+          "url": "https://github.com/manaflow-ai/cmux",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "README.md, introduction/features; Git blob 71004a2b20cd24cd37581fcc92b292b602f5e3be"
+        }
+      ],
+      "plans": [],
+      "routes": [],
+      "offers": [],
+      "observations": [
+        {
+          "id": "documented-capabilities",
+          "source": "upstream-readme",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "README introduction and features: Ghostty-based terminal, vertical tabs, notifications, browser and remote SSH workspaces. macOS-specific; no inference entitlement established."
+        }
+      ],
+      "decision_scope": "non_inference_catalogue"
+    },
+    {
+      "schema_version": "1.0.0",
       "id": "cometapi",
       "name": "CometAPI",
       "website": "https://www.cometapi.com/",
@@ -2674,6 +2744,111 @@
     },
     {
       "schema_version": "1.0.0",
+      "id": "goose",
+      "name": "goose",
+      "website": "https://github.com/aaif-goose/goose",
+      "category": "agent_harness",
+      "discovery": {
+        "date": "2026-12-19",
+        "status": "unverified_lead",
+        "summary": "competitor: Extensible desktop and CLI agent with local-model support."
+      },
+      "sources": [
+        {
+          "id": "upstream-readme",
+          "url": "https://github.com/aaif-goose/goose",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "README.md, introduction/features; Git blob da9dbe3c1e021abdad0cdec9674e280b2ab851fe"
+        }
+      ],
+      "plans": [],
+      "routes": [],
+      "offers": [],
+      "observations": [
+        {
+          "id": "documented-capabilities",
+          "source": "upstream-readme",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "README introduction and ACP section: desktop/CLI, MCP extensions, local in-process models and hosted provider connections. Model-specific costs and rights depend on configuration."
+        }
+      ],
+      "decision_scope": "non_inference_catalogue"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "happy",
+      "name": "Happy Engineering",
+      "website": "https://github.com/slopus/happy",
+      "category": "agent_workspace",
+      "discovery": {
+        "date": "2026-12-19",
+        "status": "unverified_lead",
+        "summary": "competitor: Remote continuation of coding-agent sessions."
+      },
+      "sources": [
+        {
+          "id": "upstream-readme",
+          "url": "https://github.com/slopus/happy",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "README.md, introduction/features; Git blob 4233039fae6fa3d19827afc8d0821756530c971e"
+        }
+      ],
+      "plans": [],
+      "routes": [],
+      "offers": [],
+      "observations": [
+        {
+          "id": "documented-capabilities",
+          "source": "upstream-readme",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "README What you get: describes subscription reuse for Claude, Codex and Grok and remote continuation from a phone. Supported account rights and quotas remain upstream-specific."
+        }
+      ],
+      "decision_scope": "non_inference_catalogue"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "hermes-agent",
+      "name": "Hermes Agent",
+      "website": "https://github.com/NousResearch/hermes-agent",
+      "category": "agent_harness",
+      "discovery": {
+        "date": "2026-12-19",
+        "status": "unverified_lead",
+        "summary": "competitor: Persistent agent with scheduled automations and multiple execution backends."
+      },
+      "sources": [
+        {
+          "id": "upstream-readme",
+          "url": "https://github.com/NousResearch/hermes-agent",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "README.md, introduction/features; Git blob 0bb5282dcf5b0daa162a5d843782eb39e5da0499"
+        }
+      ],
+      "plans": [],
+      "routes": [],
+      "offers": [],
+      "observations": [
+        {
+          "id": "documented-capabilities",
+          "source": "upstream-readme",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "README feature table: memory, skills, cron scheduling and local, Docker, SSH and hosted backends. Nous Portal is an optional subscription; current prices and quotas not established here."
+        }
+      ],
+      "decision_scope": "non_inference_catalogue"
+    },
+    {
+      "schema_version": "1.0.0",
       "id": "hetzner",
       "name": "Hetzner",
       "website": "https://www.hetzner.com/",
@@ -3386,6 +3561,41 @@
           "revisit": "Official product, policy or rate documentation becomes accessible"
         }
       ]
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "letta-code",
+      "name": "Letta Code",
+      "website": "https://github.com/letta-ai/letta-code",
+      "category": "agent_harness",
+      "discovery": {
+        "date": "2026-12-19",
+        "status": "unverified_lead",
+        "summary": "competitor: Stateful agent harness with memory and schedules."
+      },
+      "sources": [
+        {
+          "id": "upstream-readme",
+          "url": "https://github.com/letta-ai/letta-code",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "README.md, introduction/features; Git blob 6b09e6cf359981d7c2a6c225a6fa1b8617a8435b"
+        }
+      ],
+      "plans": [],
+      "routes": [],
+      "offers": [],
+      "observations": [
+        {
+          "id": "documented-capabilities",
+          "source": "upstream-readme",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "README feature overview and setup: local or cloud backend, CLI and messaging integrations, scheduling and configurable LLM connections. Cloud and model charges need separate verification."
+        }
+      ],
+      "decision_scope": "non_inference_catalogue"
     },
     {
       "schema_version": "1.0.0",
@@ -5047,6 +5257,41 @@
     },
     {
       "schema_version": "1.0.0",
+      "id": "openclaw",
+      "name": "OpenClaw",
+      "website": "https://github.com/openclaw/openclaw",
+      "category": "agent_harness",
+      "discovery": {
+        "date": "2026-12-19",
+        "status": "unverified_lead",
+        "summary": "competitor: Self-hosted assistant with messaging channels and extensible tools."
+      },
+      "sources": [
+        {
+          "id": "upstream-readme",
+          "url": "https://github.com/openclaw/openclaw",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "README.md, introduction/features; Git blob 57d8e499baac401e73436b78905210bb743dcbf2"
+        }
+      ],
+      "plans": [],
+      "routes": [],
+      "offers": [],
+      "observations": [
+        {
+          "id": "documented-capabilities",
+          "source": "upstream-readme",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "README introduction: local gateway for sessions and tools, hosted or local model providers and multiple messaging channels. Upstream prices and rights vary."
+        }
+      ],
+      "decision_scope": "non_inference_catalogue"
+    },
+    {
+      "schema_version": "1.0.0",
       "id": "opencode",
       "name": "OpenCode",
       "website": "https://opencode.ai/docs/console/go/",
@@ -6478,6 +6723,76 @@
     },
     {
       "schema_version": "1.0.0",
+      "id": "openhands",
+      "name": "OpenHands Agent Canvas",
+      "website": "https://github.com/OpenHands/OpenHands",
+      "category": "agent_workspace",
+      "discovery": {
+        "date": "2026-12-19",
+        "status": "unverified_lead",
+        "summary": "competitor: Self-hosted control center for coding agents and automations."
+      },
+      "sources": [
+        {
+          "id": "upstream-readme",
+          "url": "https://github.com/OpenHands/OpenHands",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "README.md, introduction/features; Git blob 12a403e4acfd1ad49de8f55828b46b58d7ca063b"
+        }
+      ],
+      "plans": [],
+      "routes": [],
+      "offers": [],
+      "observations": [
+        {
+          "id": "documented-capabilities",
+          "source": "upstream-readme",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "README introduction and backends: local, remote and cloud agent backends; supports OpenHands and third-party ACP agents. Cloud and enterprise are optional. Exact charges and upstream entitlements not established."
+        }
+      ],
+      "decision_scope": "non_inference_catalogue"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "openharness",
+      "name": "OpenHarness",
+      "website": "https://github.com/HKUDS/OpenHarness",
+      "category": "agent_harness",
+      "discovery": {
+        "date": "2026-12-19",
+        "status": "unverified_lead",
+        "summary": "competitor: Lightweight agent infrastructure and the ohmo personal agent."
+      },
+      "sources": [
+        {
+          "id": "upstream-readme",
+          "url": "https://github.com/HKUDS/OpenHarness",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "README.md, introduction/features; Git blob 62be8edd15a18decc30d380735337db80579f98e"
+        }
+      ],
+      "plans": [],
+      "routes": [],
+      "offers": [],
+      "observations": [
+        {
+          "id": "documented-capabilities",
+          "source": "upstream-readme",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "README introduction: ohmo claims reuse of existing Claude Code or Codex subscriptions. Verify supported authentication and upstream terms before relying on that claim."
+        }
+      ],
+      "decision_scope": "non_inference_catalogue"
+    },
+    {
+      "schema_version": "1.0.0",
       "id": "openkodo",
       "name": "OpenKodo",
       "website": "https://openkodo.ai/pricing",
@@ -7513,6 +7828,41 @@
         }
       ],
       "decision_scope": "inference_candidate"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "paseo",
+      "name": "Paseo",
+      "website": "https://github.com/getpaseo/paseo",
+      "category": "agent_workspace",
+      "discovery": {
+        "date": "2026-12-19",
+        "status": "unverified_lead",
+        "summary": "competitor: Cross-device development environment for multiple coding agents."
+      },
+      "sources": [
+        {
+          "id": "upstream-readme",
+          "url": "https://github.com/getpaseo/paseo",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "README.md, introduction/features; Git blob 1fdb8e7e33db2cc20a093099c622f9f89143ad18"
+        }
+      ],
+      "plans": [],
+      "routes": [],
+      "offers": [],
+      "observations": [
+        {
+          "id": "documented-capabilities",
+          "source": "upstream-readme",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "README introduction and self-hosting: local daemon connects desktop, mobile, web and CLI clients; agents can run in separate worktrees. Pricing and account eligibility unverified."
+        }
+      ],
+      "decision_scope": "non_inference_catalogue"
     },
     {
       "schema_version": "1.0.0",
@@ -9889,6 +10239,41 @@
     },
     {
       "schema_version": "1.0.0",
+      "id": "unsloth",
+      "name": "Unsloth",
+      "website": "https://github.com/unslothai/unsloth",
+      "category": "local_inference_tool",
+      "discovery": {
+        "date": "2026-12-19",
+        "status": "unverified_lead",
+        "summary": "complement: Local model training and serving tools for agent integrations."
+      },
+      "sources": [
+        {
+          "id": "upstream-readme",
+          "url": "https://github.com/unslothai/unsloth",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "README.md, introduction/features; Git blob bdbd4fa6953d6eb51236b73526599ca54287dd49"
+        }
+      ],
+      "plans": [],
+      "routes": [],
+      "offers": [],
+      "observations": [
+        {
+          "id": "documented-capabilities",
+          "source": "upstream-readme",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "README Features: local models, OpenAI-compatible serving and connections for Claude Code and Codex. Hardware, model licensing and upstream subscription rights remain separate."
+        }
+      ],
+      "decision_scope": "non_inference_catalogue"
+    },
+    {
+      "schema_version": "1.0.0",
       "id": "venice",
       "name": "Venice",
       "website": "https://venice.ai/",
@@ -10253,6 +10638,41 @@
         }
       ],
       "decision_scope": "inference_candidate"
+    },
+    {
+      "schema_version": "1.0.0",
+      "id": "vibe-kanban",
+      "name": "Vibe Kanban",
+      "website": "https://github.com/BloopAI/vibe-kanban",
+      "category": "agent_workspace",
+      "discovery": {
+        "date": "2026-12-19",
+        "status": "unverified_lead",
+        "summary": "complement: Kanban planning and workspaces for coding agents; upstream announces sunset."
+      },
+      "sources": [
+        {
+          "id": "upstream-readme",
+          "url": "https://github.com/BloopAI/vibe-kanban",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "README.md, introduction/features; Git blob e4752cf31813091f71f11d6a6e83a933c0a21d76"
+        }
+      ],
+      "plans": [],
+      "routes": [],
+      "offers": [],
+      "observations": [
+        {
+          "id": "documented-capabilities",
+          "source": "upstream-readme",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "README sunset notice and overview: workspaces for coding agents and planning boards. Treat lifecycle as sunsetting; verify maintenance and hosted availability before adoption."
+        }
+      ],
+      "decision_scope": "non_inference_catalogue"
     },
     {
       "schema_version": "1.0.0",

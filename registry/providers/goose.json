@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "id": "goose",
+  "name": "goose",
+  "website": "https://github.com/aaif-goose/goose",
+  "category": "agent_harness",
+  "discovery": {
+    "date": "2026-12-19",
+    "status": "unverified_lead",
+    "summary": "competitor: Extensible desktop and CLI agent with local-model support."
+  },
+  "sources": [
+    {
+      "id": "upstream-readme",
+      "url": "https://github.com/aaif-goose/goose",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README.md, introduction/features; Git blob da9dbe3c1e021abdad0cdec9674e280b2ab851fe"
+    }
+  ],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": [
+    {
+      "id": "documented-capabilities",
+      "source": "upstream-readme",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "README introduction and ACP section: desktop/CLI, MCP extensions, local in-process models and hosted provider connections. Model-specific costs and rights depend on configuration."
+    }
+  ],
+  "decision_scope": "non_inference_catalogue"
+}

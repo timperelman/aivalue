@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "id": "openclaw",
+  "name": "OpenClaw",
+  "website": "https://github.com/openclaw/openclaw",
+  "category": "agent_harness",
+  "discovery": {
+    "date": "2026-12-19",
+    "status": "unverified_lead",
+    "summary": "competitor: Self-hosted assistant with messaging channels and extensible tools."
+  },
+  "sources": [
+    {
+      "id": "upstream-readme",
+      "url": "https://github.com/openclaw/openclaw",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README.md, introduction/features; Git blob 57d8e499baac401e73436b78905210bb743dcbf2"
+    }
+  ],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": [
+    {
+      "id": "documented-capabilities",
+      "source": "upstream-readme",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "README introduction: local gateway for sessions and tools, hosted or local model providers and multiple messaging channels. Upstream prices and rights vary."
+    }
+  ],
+  "decision_scope": "non_inference_catalogue"
+}

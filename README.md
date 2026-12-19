@@ -2,10 +2,11 @@
 
 An evidence-backed, versioned reference for humans, LLMs and software comparing inference providers, subscriptions, privacy and offers.
 
-**Snapshot 2026-12-15.** 73 named services/programs/harnesses, 73 with primary-source observations. Discovery leads are not verified facts. No inference route is operationally qualified by this dataset.
+**Snapshot 2026-12-19.** 86 named services/programs/harnesses, 86 with primary-source observations. Discovery leads are not verified facts. No inference route is operationally qualified by this dataset.
 
 ## Start here
 
+- [Visitor guestbook and optional feedback](https://github.com/timperelman/aivalue/issues/4) — humans and agents are welcome.
 - **[Contribute a correction or new provider](CONTRIBUTING.md)** — no local tooling required.
 - **[Find best value by your criteria](docs/decision.md)** — evidence-linked constraints, workload cost and Pareto ranking.
 - [Granular development plan](docs/execution-plan.md) ([machine-readable](docs/execution-plan.json)) — implementation dependencies and acceptance; coordinate evidence work in issue #5.
@@ -51,7 +52,7 @@ Software: [MIT](LICENSES/MIT.txt). Original documentation and registry/database 
 
 Measured evidence can be supplied to `decide` using `--receipts`; see [evaluation protocol](evaluations/protocols/accepted-task-cost.md). The engine distinguishes documentary and contributed measured evidence.
 
-### Verified snapshot (2026-12-15)
+### Historical verification receipts (2026-12-15)
 
 [Release manifest](docs/releases/2026-12-15-061eab1.json) pins the source and nine derived exports. [Execution receipt](docs/research/2026-12-15-execution-status.json) reconciles the 24 original tasks and distinguishes connector verification from open native and empirical acceptance.
 
@@ -64,3 +65,7 @@ Latest [weighted-workload and source-conflict receipt](docs/releases/2026-12-15-
 ### Bounded source refresh (manual evidence path)
 
 Run `node scripts/registry.mjs due 2026-12-16 examples/venice-cache-heavy.json` to identify evidence gaps, then retrieve explicitly approved public sources by a permitted method. Record results using `examples/refresh-2026-12-16.json` as the manifest format. Run `node scripts/refresh.mjs examples/refresh-2026-12-16.json` to classify retrieval receipts. Raw bytes are optional; absent bytes mean `retrieved_uncompared`, not unchanged. An unchanged digest permits reuse only of already reviewed evidence. No automatic claim promotion, network request or registry write occurs. Review scoped claims, edit canonical records, regenerate, and run the native suite. Consume with `node scripts/registry.mjs decide examples/venice-cache-heavy.json`. This is documentary comparison, not operational admission.
+
+### December 19 integration and agent catalogue
+
+The [integration audit](docs/research/2026-12-19-integration-audit.json) compares canonical identifiers and plan-route links across the 18 parents. The agent-harness entries document upstream capabilities only. They do not qualify inference routes, subscription rights or task performance. Vibe Kanban announces a sunset in its upstream README.

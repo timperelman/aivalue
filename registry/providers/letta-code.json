@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "id": "letta-code",
+  "name": "Letta Code",
+  "website": "https://github.com/letta-ai/letta-code",
+  "category": "agent_harness",
+  "discovery": {
+    "date": "2026-12-19",
+    "status": "unverified_lead",
+    "summary": "competitor: Stateful agent harness with memory and schedules."
+  },
+  "sources": [
+    {
+      "id": "upstream-readme",
+      "url": "https://github.com/letta-ai/letta-code",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README.md, introduction/features; Git blob 6b09e6cf359981d7c2a6c225a6fa1b8617a8435b"
+    }
+  ],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": [
+    {
+      "id": "documented-capabilities",
+      "source": "upstream-readme",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "README feature overview and setup: local or cloud backend, CLI and messaging integrations, scheduling and configurable LLM connections. Cloud and model charges need separate verification."
+    }
+  ],
+  "decision_scope": "non_inference_catalogue"
+}

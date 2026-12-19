@@ -1,0 +1,199 @@
+{
+  "schema_version": "1.0.0",
+  "date": "2026-12-19",
+  "basis_commit": "45ab2536fa7be90b2bf3c551337e005a5d94351e",
+  "basis_tree": "ae22952667d52c9fa24306e750c05e4576818d26",
+  "method": "Retrieved all 18 direct parent recursive Git trees, verified provider blob SHA-1 against Git object IDs, compared canonical section IDs and plan route_ids/route_metrics IDs to the integrated tree. Repeated IDs are counted per parent in observations_examined.",
+  "parents": [
+    "b14dc030fe820329a1f1f2914ba8eaa1dacaea6c",
+    "cc5497ce5e975019d3a01cd728de13a3099469ef",
+    "88f0b08e1dddc17455302eb7bc328746b80ff670",
+    "41fe3fb4bd394a2424fbec4b89cc8e3c0e3e5165",
+    "295399b804f7da4281ff0619ee018ae4798ef707",
+    "6274625e86b6dfd72f7fb92edbe3c719fdae857c",
+    "780cddf076b2dcf741cf5cdd92b70872d400eb88",
+    "39d8c97e27c8dc218c95aea2244f57450585c373",
+    "cfb966159b53a8c0afee3f8639255b439cec2099",
+    "bd65d4ff928fabe87094cd834c3fe72a0d6bf96a",
+    "96c636a9c2fff3a658af48e3b4cc8124f13f0da1",
+    "debb8dcdd6a3edcaa9506bb9e2bd394b42124ccd",
+    "272801896968aa5f3c96ae9ba04e1b937ca20510",
+    "e689081ba14b3bad809152c694124e60e96cc029",
+    "2f31c2f09324eed2239ac3e99a02532e76cd5acf",
+    "df1a0bb5461b5b863d2a158a42a1ff506dd10b9d",
+    "d2e54495d4afe1c78dd2c1ba7f105dedb70211a2",
+    "cbb4a7331f15d64c756a1701c1db1a92906f4694"
+  ],
+  "observations_examined": {
+    "sources": 1659,
+    "offers": 150,
+    "observations": 996,
+    "plans": 1309,
+    "routes": 1977
+  },
+  "missing_ids": [],
+  "lost_plan_route_links": [],
+  "changed_record_ids": [
+    [
+      "aireiter",
+      "offers",
+      "early-bird"
+    ],
+    [
+      "cheapestinference",
+      "plans",
+      "core"
+    ],
+    [
+      "cheapestinference",
+      "plans",
+      "flagship"
+    ],
+    [
+      "cheapestinference",
+      "plans",
+      "frontier"
+    ],
+    [
+      "cometapi",
+      "offers",
+      "christmas-2026"
+    ],
+    [
+      "cql",
+      "offers",
+      "welcome"
+    ],
+    [
+      "cql",
+      "plans",
+      "digby-payg"
+    ],
+    [
+      "dahl",
+      "offers",
+      "welcome"
+    ],
+    [
+      "dl-new",
+      "offers",
+      "intro-conflicted"
+    ],
+    [
+      "inference-net",
+      "offers",
+      "first-payment"
+    ],
+    [
+      "nanogpt",
+      "plans",
+      "pro"
+    ],
+    [
+      "novita",
+      "routes",
+      "minimax-m3-1-flash"
+    ],
+    [
+      "open-design",
+      "offers",
+      "first-month"
+    ],
+    [
+      "open-design",
+      "offers",
+      "starter-credit"
+    ],
+    [
+      "opencode",
+      "plans",
+      "go"
+    ],
+    [
+      "opencode",
+      "plans",
+      "go-plus"
+    ],
+    [
+      "opencode",
+      "routes",
+      "deepseek-v4-1-flash"
+    ],
+    [
+      "opencode",
+      "routes",
+      "muse-ember-1-1-free"
+    ],
+    [
+      "opencode",
+      "routes",
+      "subq-savant-1-4-free"
+    ],
+    [
+      "openkodo",
+      "plans",
+      "go"
+    ],
+    [
+      "openkodo",
+      "plans",
+      "lite"
+    ],
+    [
+      "openkodo",
+      "plans",
+      "pro"
+    ],
+    [
+      "sail",
+      "offers",
+      "recurring-credit"
+    ],
+    [
+      "standard-compute",
+      "plans",
+      "economy"
+    ],
+    [
+      "standard-compute",
+      "plans",
+      "pro"
+    ],
+    [
+      "standard-compute",
+      "plans",
+      "standard"
+    ],
+    [
+      "standard-compute",
+      "plans",
+      "starter"
+    ],
+    [
+      "vora",
+      "offers",
+      "launch"
+    ],
+    [
+      "vora",
+      "plans",
+      "launch"
+    ]
+  ],
+  "limitations": [
+    "Identity and link preservation does not establish equivalence of every claim value. Changed historical values remain available in the parent commits.",
+    "The 18 parents are direct parents of the integration commit. No independent source revalidation of every historical claim is implied."
+  ],
+  "native_verification": {
+    "source_tree": "ae22952667d52c9fa24306e750c05e4576818d26",
+    "node": "v24.24.0",
+    "command": "AIVALUE_SCRATCH_ROOT=<admitted scratch> bash scripts/verify-native.sh <local commit with identical tree>",
+    "result": "PASS",
+    "scope": "Native CLI acceptance, validation, tests, generated-byte check, representative decision and refresh consumers. Source tree reconstructed and verified against GitHub; local commit identity differs."
+  },
+  "rectification": {
+    "readme": "Snapshot and count corrected, guestbook linked; historical receipts labeled historical.",
+    "promotions": "No dated offers in active output at snapshot. Unknown-expiry AppuBot trial remains visible in the separate recheck section.",
+    "catalogue": "Added 12 non-inference agent and local-tool records using upstream documentation; no operational or subscription qualification asserted."
+  }
+}

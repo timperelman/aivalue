@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "id": "openharness",
+  "name": "OpenHarness",
+  "website": "https://github.com/HKUDS/OpenHarness",
+  "category": "agent_harness",
+  "discovery": {
+    "date": "2026-12-19",
+    "status": "unverified_lead",
+    "summary": "competitor: Lightweight agent infrastructure and the ohmo personal agent."
+  },
+  "sources": [
+    {
+      "id": "upstream-readme",
+      "url": "https://github.com/HKUDS/OpenHarness",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README.md, introduction/features; Git blob 62be8edd15a18decc30d380735337db80579f98e"
+    }
+  ],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": [
+    {
+      "id": "documented-capabilities",
+      "source": "upstream-readme",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "README introduction: ohmo claims reuse of existing Claude Code or Codex subscriptions. Verify supported authentication and upstream terms before relying on that claim."
+    }
+  ],
+  "decision_scope": "non_inference_catalogue"
+}

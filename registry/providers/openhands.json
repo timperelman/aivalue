@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "id": "openhands",
+  "name": "OpenHands Agent Canvas",
+  "website": "https://github.com/OpenHands/OpenHands",
+  "category": "agent_workspace",
+  "discovery": {
+    "date": "2026-12-19",
+    "status": "unverified_lead",
+    "summary": "competitor: Self-hosted control center for coding agents and automations."
+  },
+  "sources": [
+    {
+      "id": "upstream-readme",
+      "url": "https://github.com/OpenHands/OpenHands",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README.md, introduction/features; Git blob 12a403e4acfd1ad49de8f55828b46b58d7ca063b"
+    }
+  ],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": [
+    {
+      "id": "documented-capabilities",
+      "source": "upstream-readme",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "README introduction and backends: local, remote and cloud agent backends; supports OpenHands and third-party ACP agents. Cloud and enterprise are optional. Exact charges and upstream entitlements not established."
+    }
+  ],
+  "decision_scope": "non_inference_catalogue"
+}

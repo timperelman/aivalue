@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "id": "aionui",
+  "name": "AionUi",
+  "website": "https://github.com/iOfficeAI/AionUi",
+  "category": "agent_workspace",
+  "discovery": {
+    "date": "2026-12-19",
+    "status": "unverified_lead",
+    "summary": "competitor: Desktop cowork workspace integrating CLI agents."
+  },
+  "sources": [
+    {
+      "id": "upstream-readme",
+      "url": "https://github.com/iOfficeAI/AionUi",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "Repository README, Cowork and Quick Q&A sections"
+    }
+  ],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": [
+    {
+      "id": "documented-capabilities",
+      "source": "upstream-readme",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "README Cowork and Quick Q&A: desktop and WebUI; built-in agent accepts API keys and can integrate Claude Code and Codex. Upstream API usage can incur charges; subscription entitlement not established."
+    }
+  ],
+  "decision_scope": "non_inference_catalogue"
+}

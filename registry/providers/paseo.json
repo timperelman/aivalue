@@ -1,0 +1,35 @@
+{
+  "schema_version": "1.0.0",
+  "id": "paseo",
+  "name": "Paseo",
+  "website": "https://github.com/getpaseo/paseo",
+  "category": "agent_workspace",
+  "discovery": {
+    "date": "2026-12-19",
+    "status": "unverified_lead",
+    "summary": "competitor: Cross-device development environment for multiple coding agents."
+  },
+  "sources": [
+    {
+      "id": "upstream-readme",
+      "url": "https://github.com/getpaseo/paseo",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README.md, introduction/features; Git blob 1fdb8e7e33db2cc20a093099c622f9f89143ad18"
+    }
+  ],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": [
+    {
+      "id": "documented-capabilities",
+      "source": "upstream-readme",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "README introduction and self-hosting: local daemon connects desktop, mobile, web and CLI clients; agents can run in separate worktrees. Pricing and account eligibility unverified."
+    }
+  ],
+  "decision_scope": "non_inference_catalogue"
+}
