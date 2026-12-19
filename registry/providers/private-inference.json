@@ -30,9 +30,449 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Enclave software trust assumptions"
+    },
+    {
+      "id": "live-tariff-dec19",
+      "url": "https://privateinference.gg/v1/models",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "Public model catalog tariff t2_9283daa1ac06; privacy-level input/output and cache rates"
+    },
+    {
+      "id": "privacy-dec19",
+      "url": "https://docs.privateinference.gg/privacy",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "X-PI-Privacy levels, provider routing and ZDR commitments"
     }
   ],
-  "plans": [],
+  "plans": [
+    {
+      "id": "openai-gpt-6-1-sol-standard-prepaid",
+      "source": "live-tariff-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Prepaid API tariff t2_9283daa1ac06 for standard privacy. Select X-PI-Privacy explicitly. More expensive fallback and optional web search charges excluded.",
+      "route_ids": [
+        "openai-gpt-6-1-sol-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 1.495,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 7.475,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.07475,
+          "unit": "USD/Mtoken"
+        },
+        "cache_write_rate": {
+          "value": 1.86875,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "openai-gpt-6-1-sol-zdr-prepaid",
+      "source": "live-tariff-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Prepaid API tariff t2_9283daa1ac06 for zdr privacy. Select X-PI-Privacy explicitly. More expensive fallback and optional web search charges excluded.",
+      "route_ids": [
+        "openai-gpt-6-1-sol-zdr"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 2.277,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 11.385,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.11385,
+          "unit": "USD/Mtoken"
+        },
+        "cache_write_rate": {
+          "value": 2.84625,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "openai-gpt-6-sol-standard-prepaid",
+      "source": "live-tariff-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Prepaid API tariff t2_9283daa1ac06 for standard privacy. Select X-PI-Privacy explicitly. More expensive fallback and optional web search charges excluded.",
+      "route_ids": [
+        "openai-gpt-6-sol-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 1.495,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 7.475,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.1495,
+          "unit": "USD/Mtoken"
+        },
+        "cache_write_rate": {
+          "value": 1.86875,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "openai-gpt-6-sol-zdr-prepaid",
+      "source": "live-tariff-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Prepaid API tariff t2_9283daa1ac06 for zdr privacy. Select X-PI-Privacy explicitly. More expensive fallback and optional web search charges excluded.",
+      "route_ids": [
+        "openai-gpt-6-sol-zdr"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 2.277,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 11.385,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.2277,
+          "unit": "USD/Mtoken"
+        },
+        "cache_write_rate": {
+          "value": 2.84625,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "openai-gpt-6-luna-standard-prepaid",
+      "source": "live-tariff-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Prepaid API tariff t2_9283daa1ac06 for standard privacy. Select X-PI-Privacy explicitly. More expensive fallback and optional web search charges excluded.",
+      "route_ids": [
+        "openai-gpt-6-luna-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.085756,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.428778,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.008576,
+          "unit": "USD/Mtoken"
+        },
+        "cache_write_rate": {
+          "value": 0.107195,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "openai-gpt-6-luna-zdr-prepaid",
+      "source": "live-tariff-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Prepaid API tariff t2_9283daa1ac06 for zdr privacy. Select X-PI-Privacy explicitly. More expensive fallback and optional web search charges excluded.",
+      "route_ids": [
+        "openai-gpt-6-luna-zdr"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.08625,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.43125,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.008625,
+          "unit": "USD/Mtoken"
+        },
+        "cache_write_rate": {
+          "value": 0.107813,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "openai-gpt-5-6-luna-standard-prepaid",
+      "source": "live-tariff-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Prepaid API tariff t2_9283daa1ac06 for standard privacy. Select X-PI-Privacy explicitly. More expensive fallback and optional web search charges excluded.",
+      "route_ids": [
+        "openai-gpt-5-6-luna-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.092,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.552,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.0092,
+          "unit": "USD/Mtoken"
+        },
+        "cache_write_rate": {
+          "value": 0.115,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "openai-gpt-5-6-luna-zdr-prepaid",
+      "source": "live-tariff-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Prepaid API tariff t2_9283daa1ac06 for zdr privacy. Select X-PI-Privacy explicitly. More expensive fallback and optional web search charges excluded.",
+      "route_ids": [
+        "openai-gpt-5-6-luna-zdr"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.2277,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.3662,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.02277,
+          "unit": "USD/Mtoken"
+        },
+        "cache_write_rate": {
+          "value": 0.284625,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "google-gemini-3-8-flash-standard-prepaid",
+      "source": "live-tariff-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Prepaid API tariff t2_9283daa1ac06 for standard privacy. Select X-PI-Privacy explicitly. More expensive fallback and optional web search charges excluded.",
+      "route_ids": [
+        "google-gemini-3-8-flash-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.782892,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 3.914457,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.07829,
+          "unit": "USD/Mtoken"
+        },
+        "cache_write_rate": {
+          "value": 2.074663,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "google-gemini-3-8-flash-zdr-prepaid",
+      "source": "live-tariff-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Prepaid API tariff t2_9283daa1ac06 for zdr privacy. Select X-PI-Privacy explicitly. More expensive fallback and optional web search charges excluded.",
+      "route_ids": [
+        "google-gemini-3-8-flash-zdr"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.853875,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 4.269375,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.085388,
+          "unit": "USD/Mtoken"
+        },
+        "cache_write_rate": {
+          "value": 2.262769,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "moonshotai-kimi-k2-7-code-standard-prepaid",
+      "source": "live-tariff-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Prepaid API tariff t2_9283daa1ac06 for standard privacy. Select X-PI-Privacy explicitly. More expensive fallback and optional web search charges excluded.",
+      "route_ids": [
+        "moonshotai-kimi-k2-7-code-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.483432,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 2.0355,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.096687,
+          "unit": "USD/Mtoken"
+        },
+        "cache_write_rate": {
+          "value": 0.671715,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "moonshotai-kimi-k2-7-code-zdr-prepaid",
+      "source": "live-tariff-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Prepaid API tariff t2_9283daa1ac06 for zdr privacy. Select X-PI-Privacy explicitly. More expensive fallback and optional web search charges excluded.",
+      "route_ids": [
+        "moonshotai-kimi-k2-7-code-zdr"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.736345,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 3.1004,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.147269,
+          "unit": "USD/Mtoken"
+        },
+        "cache_write_rate": {
+          "value": 1.023132,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "z-ai-glm-5-3-flash-private-prepaid",
+      "source": "live-tariff-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Prepaid API tariff t2_9283daa1ac06 for private privacy. Select X-PI-Privacy explicitly. More expensive fallback and optional web search charges excluded.",
+      "route_ids": [
+        "z-ai-glm-5-3-flash-private"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.092,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.575,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.0138,
+          "unit": "USD/Mtoken"
+        }
+      }
+    }
+  ],
   "routes": [
     {
       "id": "claude-sonnet-5-5-zdr",
@@ -63,6 +503,201 @@
       "attestation": "unknown",
       "details": "Dec 8 catalogue names CheaperInference as ZDR supplier; current price, precise supplier policy, training and cache not established.",
       "effective_until": null
+    },
+    {
+      "id": "openai-gpt-6-1-sol-standard",
+      "model": "openai/gpt-6.1-sol",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Select X-PI-Privacy: standard; quoted provider(s): cheaperinference. Supplier may read content under its own terms. Pin provider if fallback cost matters."
+    },
+    {
+      "id": "openai-gpt-6-1-sol-zdr",
+      "model": "openai/gpt-6.1-sol",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Select X-PI-Privacy: zdr; quoted provider(s): cheaperinference. Supplier ZDR commitment is contractual; no web search."
+    },
+    {
+      "id": "openai-gpt-6-sol-standard",
+      "model": "openai/gpt-6-sol",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Select X-PI-Privacy: standard; quoted provider(s): cheaperinference. Supplier may read content under its own terms. Pin provider if fallback cost matters."
+    },
+    {
+      "id": "openai-gpt-6-sol-zdr",
+      "model": "openai/gpt-6-sol",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Select X-PI-Privacy: zdr; quoted provider(s): cheaperinference. Supplier ZDR commitment is contractual; no web search."
+    },
+    {
+      "id": "openai-gpt-6-luna-standard",
+      "model": "openai/gpt-6-luna",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Select X-PI-Privacy: standard; quoted provider(s): cheaperinference. Supplier may read content under its own terms. Pin provider if fallback cost matters."
+    },
+    {
+      "id": "openai-gpt-6-luna-zdr",
+      "model": "openai/gpt-6-luna",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Select X-PI-Privacy: zdr; quoted provider(s): cheaperinference. Supplier ZDR commitment is contractual; no web search."
+    },
+    {
+      "id": "openai-gpt-5-6-luna-standard",
+      "model": "openai/gpt-5.6-luna",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Select X-PI-Privacy: standard; quoted provider(s): cheaperinference. Supplier may read content under its own terms. Pin provider if fallback cost matters."
+    },
+    {
+      "id": "openai-gpt-5-6-luna-zdr",
+      "model": "openai/gpt-5.6-luna",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Select X-PI-Privacy: zdr; quoted provider(s): cheaperinference. Supplier ZDR commitment is contractual; no web search."
+    },
+    {
+      "id": "google-gemini-3-8-flash-standard",
+      "model": "google/gemini-3.8-flash",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Select X-PI-Privacy: standard; quoted provider(s): cheaperinference. Supplier may read content under its own terms. Pin provider if fallback cost matters."
+    },
+    {
+      "id": "google-gemini-3-8-flash-zdr",
+      "model": "google/gemini-3.8-flash",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Select X-PI-Privacy: zdr; quoted provider(s): cheaperinference, openrouter. Supplier ZDR commitment is contractual; no web search."
+    },
+    {
+      "id": "moonshotai-kimi-k2-7-code-standard",
+      "model": "moonshotai/kimi-k2.7-code",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Select X-PI-Privacy: standard; quoted provider(s): cheaperinference. Supplier may read content under its own terms. Pin provider if fallback cost matters."
+    },
+    {
+      "id": "moonshotai-kimi-k2-7-code-zdr",
+      "model": "moonshotai/kimi-k2.7-code",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Select X-PI-Privacy: zdr; quoted provider(s): cheaperinference. Supplier ZDR commitment is contractual; no web search."
+    },
+    {
+      "id": "z-ai-glm-5-3-flash-private",
+      "model": "z-ai/glm-5.3-flash",
+      "source": "privacy-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "effective_until": null,
+      "details": "Select X-PI-Privacy: private; quoted provider(s): near. Private mode claims hardware attestation; client verification not performed."
     }
   ],
   "offers": [],
@@ -74,6 +709,14 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "summary": "Standard routes may retain per supplier terms. ZDR restricts supplier endpoints and disables web search; automatic model selection sends prompt excerpts to OpenRouter outside ZDR. Private execution is browser-encrypted to verified enclave key; metadata remains exposed. No live attestation verified."
+    },
+    {
+      "id": "live-tariff-dec19",
+      "source": "live-tariff-dec19",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "summary": "Selected live tariff t2_9283daa1ac06 models across distinct privacy levels. Standard, ZDR and Private are different paths; optional extras and dearer fallbacks excluded. No inference or client attestation performed."
     }
   ],
   "decision_scope": "inference_candidate"
