@@ -15,3 +15,4 @@ Snapshot: 2026-12-19. Provider declarations, not independent assurance. Stale cl
 | Provider | Offer | Evidence |
 | --- | --- | --- |
 | AppuBot | Advertised $1 for initial three days on cloud plans, followed by recurring plan billing. No fixed campaign expiry established; eligibility and cancellation conditions require account-level confirmation. | [source](https://appu.bot/pricing) |
+| Canada Quant Labs | CAD 20 welcome credit for verified Canadian accounts; no expiry stated. | [source](https://cql.ca/api-platform.html) |

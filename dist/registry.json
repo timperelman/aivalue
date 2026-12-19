@@ -1683,6 +1683,20 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "8 December release, Try Digby-Dart-1 live: cache read/write price differs from homepage"
+        },
+        {
+          "id": "platform-dec19",
+          "url": "https://cql.ca/api-platform.html",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Live Model Catalog & CAD Pricing, lines 99–107; instant API keys and limits"
+        },
+        {
+          "id": "privacy-dec19",
+          "url": "https://cql.ca/privacy.html",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Section 2 and sections 4, 7–8: core API ZDR, volatile KV cache, metadata and optional web tools"
         }
       ],
       "plans": [
@@ -1756,48 +1770,152 @@
               }
             }
           ]
+        },
+        {
+          "id": "muse-glimmer-1-5-30b-payg",
+          "source": "platform-dec19",
+          "amount": null,
+          "currency": "CAD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Listed live model, prepaid credits or approved metered invoicing. Cached input rates are documented; cache-write rate, taxes and account terms not established.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "route_ids": [
+            "muse-glimmer-1-5-30b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.2,
+              "unit": "CAD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.01,
+              "unit": "CAD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.8,
+              "unit": "CAD/Mtoken"
+            },
+            "context_tokens": {
+              "value": 1048576,
+              "unit": "token"
+            },
+            "tool_calling": {
+              "value": true,
+              "unit": "boolean"
+            }
+          }
+        },
+        {
+          "id": "deepseek-v4-1-flash-1214-payg",
+          "source": "platform-dec19",
+          "amount": null,
+          "currency": "CAD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Listed live model, prepaid credits or approved metered invoicing. Cached input rates are documented; cache-write rate, taxes and account terms not established.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "route_ids": [
+            "deepseek-v4-1-flash-1214"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.4,
+              "unit": "CAD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.008,
+              "unit": "CAD/Mtoken"
+            },
+            "output_rate": {
+              "value": 1.6,
+              "unit": "CAD/Mtoken"
+            },
+            "context_tokens": {
+              "value": 1048576,
+              "unit": "token"
+            },
+            "tool_calling": {
+              "value": true,
+              "unit": "boolean"
+            }
+          }
         }
       ],
       "routes": [
         {
           "id": "core-api",
-          "source": "privacy",
+          "source": "privacy-dec19",
           "model": "core LLM/multimodal inference",
           "retention": "declared_zero",
           "training": "prohibited",
           "cache": "volatile_kv",
           "automated_use": "unknown",
           "attestation": "unknown",
-          "details": "Chat Completions, Responses, Completions. Volatile shared KV caching; operational metadata retained; optional external web tools disclose query/URL externally and are excluded. Dedicated isolation or disabled cache requires separate arrangement.",
+          "details": "Core API content processed in volatile memory with no training or persistent content logs, per provider policy. KV prefix cache uses volatile GPU memory; operational and billing metadata retained. Optional web tools transmit queries or URLs externally. Dedicated isolation or cache disablement requires separate arrangement.",
           "evidence": "provider_declaration",
-          "observed_at": "2026-12-15",
-          "review_after": "2026-12-22",
+          "observed_at": "2026-12-19",
+          "review_after": "2027-01-02",
           "effective_until": null
         },
         {
           "id": "digby-dart-1",
-          "source": "privacy",
+          "source": "privacy-dec19",
           "model": "Digby-Dart-1",
           "retention": "declared_zero",
           "training": "prohibited",
           "cache": "volatile_kv",
           "automated_use": "unknown",
           "attestation": "unknown",
-          "details": "Chat Completions, Responses, Completions. Volatile shared KV caching; operational metadata retained; optional external web tools disclose query/URL externally and are excluded. Dedicated isolation or disabled cache requires separate arrangement. Scope limited to core inference without optional web tools.",
+          "details": "Core API content processed in volatile memory with no training or persistent content logs, per provider policy. KV prefix cache uses volatile GPU memory; operational and billing metadata retained. Optional web tools transmit queries or URLs externally. Dedicated isolation or cache disablement requires separate arrangement.",
           "evidence": "provider_declaration",
-          "observed_at": "2026-12-15",
-          "review_after": "2026-12-22",
+          "observed_at": "2026-12-19",
+          "review_after": "2027-01-02",
           "effective_until": null
+        },
+        {
+          "id": "muse-glimmer-1-5-30b",
+          "model": "Muse-Glimmer-1.5-30B",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2027-01-02",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Provider declares core API zero content retention and no training, with volatile KV cache and retained operational metadata. Optional external web tools excluded; account-specific rights unverified."
+        },
+        {
+          "id": "deepseek-v4-1-flash-1214",
+          "model": "DeepSeek-V4.1-Flash-1214",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2027-01-02",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Provider declares core API zero content retention and no training, with volatile KV cache and retained operational metadata. Optional external web tools excluded; account-specific rights unverified."
         }
       ],
       "offers": [
         {
           "id": "welcome",
-          "source": "home",
-          "summary": "CAD 20 welcome credit after verified email; no expiry stated.",
+          "source": "platform-dec19",
+          "summary": "CAD 20 welcome credit for verified Canadian accounts; no expiry stated.",
           "evidence": "provider_declaration",
-          "observed_at": "2026-12-15",
-          "review_after": "2026-12-18",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-22",
           "effective_until": null,
           "metrics": {
             "welcome_credit": {
@@ -1807,7 +1925,8 @@
           },
           "eligibility_conditions": [
             "verified_email",
-            "welcome_credit_available"
+            "welcome_credit_available",
+            "canadian_account"
           ]
         }
       ],
@@ -1827,6 +1946,14 @@
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22",
           "summary": "Homepage lists CAD 0.007 read and 0.14 write per million; December 8 release lists CAD 0.07 and 0.175. Both visible at review; current billing unresolved, do not select the cheaper claim."
+        },
+        {
+          "id": "platform-cache-conflict",
+          "source": "platform-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "Live platform table agrees with homepage on Digby cached reads at CAD 0.007/M. Release still lists CAD 0.07/M and 0.175/M cache writes. Platform does not establish a write price; cached Digby billing remains unresolved. Muse and DeepSeek cached input rates are listed separately."
         }
       ],
       "decision_scope": "inference_candidate"

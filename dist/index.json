@@ -182,12 +182,14 @@
       "category": "hosted",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/cql.json",
-      "documentary_sources": 3,
+      "documentary_sources": 5,
       "models": [
+        "DeepSeek-V4.1-Flash-1214",
         "Digby-Dart-1",
+        "Muse-Glimmer-1.5-30B",
         "core LLM/multimodal inference"
       ],
-      "linked_plans": 1
+      "linked_plans": 3
     },
     {
       "id": "dahl",
