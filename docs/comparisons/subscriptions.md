@@ -120,6 +120,18 @@ Snapshot: 2026-12-19. Provider declarations, not independent assurance. Stale cl
 | Privatemode | glm-5-3-payg | Metered | usage | payg | Plus VAT when applicable; prepaid purchases expire one year after payment; terms apply. | [source](https://docs.privatemode.ai/pricing/) |
 | Privatemode | glm-5-3-flash-payg | Metered | usage | payg | Plus VAT when applicable; prepaid purchases expire one year after payment; terms apply. | [source](https://docs.privatemode.ai/pricing/) |
 | Privatemode | gpt-oss-120b-payg | Metered | usage | payg | Plus VAT when applicable; prepaid purchases expire one year after payment; terms apply. | [source](https://docs.privatemode.ai/pricing/) |
+| Regolo | apertus-70b-payg | Metered | usage | payg | Public chat PAYG input/output rates; tax and account terms unverified. | [source](https://regolo.ai/pricing/) |
+| Regolo | brick-v1-beta-payg | Metered | usage | payg | Public chat PAYG input/output rates; tax and account terms unverified. | [source](https://regolo.ai/pricing/) |
+| Regolo | deepseek-v4-1-flash-payg | Metered | usage | payg | Public chat PAYG input/output rates; tax and account terms unverified. | [source](https://regolo.ai/pricing/) |
+| Regolo | gemma4-31b-payg | Metered | usage | payg | Public chat PAYG input/output rates; tax and account terms unverified. | [source](https://regolo.ai/pricing/) |
+| Regolo | glm5-2-payg | Metered | usage | payg | Public chat PAYG input/output rates; tax and account terms unverified. | [source](https://regolo.ai/pricing/) |
+| Regolo | glm5-3-payg | Metered | usage | payg | Public chat PAYG input/output rates; tax and account terms unverified. | [source](https://regolo.ai/pricing/) |
+| Regolo | gpt-oss-120b-payg | Metered | usage | payg | Public chat PAYG input/output rates; tax and account terms unverified. | [source](https://regolo.ai/pricing/) |
+| Regolo | gpt-oss-20b-payg | Metered | usage | payg | Public chat PAYG input/output rates; tax and account terms unverified. | [source](https://regolo.ai/pricing/) |
+| Regolo | mistral-small-4-119b-payg | Metered | usage | payg | Public chat PAYG input/output rates; tax and account terms unverified. | [source](https://regolo.ai/pricing/) |
+| Regolo | qwen3-5-122b-payg | Metered | usage | payg | Public chat PAYG input/output rates; tax and account terms unverified. | [source](https://regolo.ai/pricing/) |
+| Regolo | qwen3-5-9b-payg | Metered | usage | payg | Public chat PAYG input/output rates; tax and account terms unverified. | [source](https://regolo.ai/pricing/) |
+| Regolo | qwen3-8-27b-payg | Metered | usage | payg | Public chat PAYG input/output rates; tax and account terms unverified. | [source](https://regolo.ai/pricing/) |
 | Sail Research | deepseek-v4-1-flash-1017-asap | Metered | usage | payg | Published service-tier rate; actual tier availability, latency and cache conditions require confirmation. | [source](https://docs.sailresearch.com/pricing) |
 | Sail Research | deepseek-v4-1-flash-1017-balanced | Metered | usage | payg | Published service-tier rate; actual tier availability, latency and cache conditions require confirmation. | [source](https://docs.sailresearch.com/pricing) |
 | Sail Research | deepseek-v4-1-flash-1017-flex | Metered | usage | payg | Published service-tier rate; actual tier availability, latency and cache conditions require confirmation. | [source](https://docs.sailresearch.com/pricing) |

@@ -10057,10 +10057,578 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "EU AI API and privacy claims"
+        },
+        {
+          "id": "pricing-dec19",
+          "url": "https://regolo.ai/pricing/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Models library pricing, chat PAYG and subscription allowance rules"
+        },
+        {
+          "id": "privacy-dec19",
+          "url": "https://regolo.ai/zero-data-retention/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "No storage, logging or reuse of prompts and outputs; certificate claim"
         }
       ],
-      "plans": [],
-      "routes": [],
+      "plans": [
+        {
+          "id": "apertus-70b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public chat PAYG input/output rates; tax and account terms unverified.",
+          "route_ids": [
+            "apertus-70b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 1,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 3.4,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "brick-v1-beta-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public chat PAYG input/output rates; tax and account terms unverified.",
+          "route_ids": [
+            "brick-v1-beta"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.1,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.2,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "deepseek-v4-1-flash-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public chat PAYG input/output rates; tax and account terms unverified.",
+          "route_ids": [
+            "deepseek-v4-1-flash"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.45,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 1.8,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "gemma4-31b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public chat PAYG input/output rates; tax and account terms unverified.",
+          "route_ids": [
+            "gemma4-31b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.4,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.6,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "glm5-2-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public chat PAYG input/output rates; tax and account terms unverified.",
+          "route_ids": [
+            "glm5-2"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 2.3,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 6.9,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "glm5-3-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public chat PAYG input/output rates; tax and account terms unverified.",
+          "route_ids": [
+            "glm5-3"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 2.3,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 6.9,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "gpt-oss-120b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public chat PAYG input/output rates; tax and account terms unverified.",
+          "route_ids": [
+            "gpt-oss-120b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.2,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.7,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "gpt-oss-20b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public chat PAYG input/output rates; tax and account terms unverified.",
+          "route_ids": [
+            "gpt-oss-20b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.1,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.2,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "mistral-small-4-119b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public chat PAYG input/output rates; tax and account terms unverified.",
+          "route_ids": [
+            "mistral-small-4-119b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.2,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.7,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "qwen3-5-122b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public chat PAYG input/output rates; tax and account terms unverified.",
+          "route_ids": [
+            "qwen3-5-122b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.6,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 3.4,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "qwen3-5-9b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public chat PAYG input/output rates; tax and account terms unverified.",
+          "route_ids": [
+            "qwen3-5-9b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.1,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.2,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "qwen3-8-27b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Public chat PAYG input/output rates; tax and account terms unverified.",
+          "route_ids": [
+            "qwen3-8-27b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.5,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 3.4,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        }
+      ],
+      "routes": [
+        {
+          "id": "apertus-70b",
+          "model": "apertus-70b",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "provider_claimed",
+          "effective_until": null,
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "Europe",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "brick-v1-beta",
+          "model": "brick-v1-beta",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "provider_claimed",
+          "effective_until": null,
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "Europe",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "deepseek-v4-1-flash",
+          "model": "deepseek-v4-1-flash",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "provider_claimed",
+          "effective_until": null,
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "Europe",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "gemma4-31b",
+          "model": "gemma4-31b",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "provider_claimed",
+          "effective_until": null,
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "Europe",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "glm5-2",
+          "model": "glm5-2",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "provider_claimed",
+          "effective_until": null,
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "Europe",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "glm5-3",
+          "model": "glm5-3",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "provider_claimed",
+          "effective_until": null,
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "Europe",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "gpt-oss-120b",
+          "model": "gpt-oss-120b",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "provider_claimed",
+          "effective_until": null,
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "Europe",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "gpt-oss-20b",
+          "model": "gpt-oss-20b",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "provider_claimed",
+          "effective_until": null,
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "Europe",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "mistral-small-4-119b",
+          "model": "mistral-small-4-119b",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "provider_claimed",
+          "effective_until": null,
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "Europe",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "qwen3-5-122b",
+          "model": "qwen3-5-122b",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "provider_claimed",
+          "effective_until": null,
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "Europe",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "qwen3-5-9b",
+          "model": "qwen3-5-9b",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "provider_claimed",
+          "effective_until": null,
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "Europe",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "qwen3-8-27b",
+          "model": "qwen3-8-27b",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "provider_claimed",
+          "effective_until": null,
+          "details": "Provider declares no storage or training of model inputs/outputs and European processing. Certificate claim is not client-side attestation. Cache and automation terms unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "Europe",
+              "unit": "category"
+            }
+          }
+        }
+      ],
       "offers": [],
       "observations": [
         {
@@ -10070,6 +10638,14 @@
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22",
           "summary": "Provider advertises EU inference, no content retention/reuse and a trial; scope, cache, terms and account eligibility need confirmation."
+        },
+        {
+          "id": "subscription-quota-dec19",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "Core/Boost/Pro/Scale include chat models with daily allowances and model-specific usage multipliers. Subscription fit cannot be established from headline token capacities alone; obtain complete multiplier and quota semantics. Trial 30 days, 1M tokens/day, stricter limits; eligibility unverified."
         }
       ],
       "decision_scope": "inference_candidate"
