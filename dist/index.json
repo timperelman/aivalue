@@ -641,11 +641,12 @@
       "category": "gateway",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/openrouter.json",
-      "documentary_sources": 1,
+      "documentary_sources": 3,
       "models": [
+        "DeepSeek V4.1 Flash 1214 via Sail Research",
         "ZDR-only inference routing (model unspecified)"
       ],
-      "linked_plans": 0
+      "linked_plans": 2
     },
     {
       "id": "ovhcloud",

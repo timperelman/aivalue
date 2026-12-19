@@ -489,6 +489,14 @@
         "currency"
       ],
       "definition": "Documented token charge or full matching-period subscription fee if workload fits; excludes account eligibility, ancillary fees and overflow."
+    },
+    "plan.metric.platform_fee_fraction": {
+      "type": "number",
+      "units": [
+        "fraction"
+      ],
+      "definition": "Fraction charged on credit purchases, not a per-token markup. Excludes tax and separate BYOK fees.",
+      "basis_required": true
     }
   }
 }

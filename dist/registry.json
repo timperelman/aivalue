@@ -7996,9 +7996,92 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "Retention tiers, account/guardrail choices, plugins and caching"
+        },
+        {
+          "id": "pricing-dec19",
+          "url": "https://openrouter.ai/pricing",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Plans and billing FAQ: fee on credit purchases, BYOK limits, routing features"
+        },
+        {
+          "id": "deepseek-sail",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Providers table, Sail Research row: input/output/cache read rates"
         }
       ],
-      "plans": [],
+      "plans": [
+        {
+          "id": "standard-sail-deepseek-1214",
+          "source": "deepseek-sail",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Sail Research listed endpoint token rates. Standard credit purchases incur a separate 5.5% platform fee; not included in token rates. Account routing, taxes and fallback remain unverified.",
+          "route_ids": [
+            "deepseek-1214-sail"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.09,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.0006,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.3,
+              "unit": "USD/Mtoken"
+            },
+            "platform_fee_fraction": {
+              "value": 0.055,
+              "unit": "fraction",
+              "basis": "openrouter-credit-purchase"
+            }
+          }
+        },
+        {
+          "id": "business-sail-deepseek-1214",
+          "source": "deepseek-sail",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-22",
+          "amount": null,
+          "currency": "USD",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Sail Research listed endpoint token rates. Business credit purchases incur a separate 8.0% platform fee; not included in token rates. Account routing, taxes and fallback remain unverified.",
+          "route_ids": [
+            "deepseek-1214-sail"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.09,
+              "unit": "USD/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.0006,
+              "unit": "USD/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.3,
+              "unit": "USD/Mtoken"
+            },
+            "platform_fee_fraction": {
+              "value": 0.08,
+              "unit": "fraction",
+              "basis": "openrouter-credit-purchase"
+            }
+          }
+        }
+      ],
       "routes": [
         {
           "id": "zdr-only-policy",
@@ -8014,6 +8097,21 @@
           "attestation": "unknown",
           "details": "Conditional on explicit ZDR-only configuration, applicable group and eligible exact endpoint; excludes tools and Safety Retention; not a qualified model/price mapping.",
           "effective_until": null
+        },
+        {
+          "id": "deepseek-1214-sail",
+          "model": "DeepSeek V4.1 Flash 1214 via Sail Research",
+          "source": "deepseek-sail",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-22",
+          "retention": "unknown",
+          "training": "unknown",
+          "cache": "unknown",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Provider table lists Sail Research. Exact provider pin, fallback restrictions and endpoint policy must be confirmed in the account; generic ZDR routing does not qualify this endpoint."
         }
       ],
       "offers": [],
@@ -8025,6 +8123,14 @@
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22",
           "summary": "ZDR routing can allow Safety Retention by default on self-serve. Choose ZDR-only at applicable account/guardrail scope; provider request flag follows that setting. External tools excluded; volatile in-memory caching can be allowed. Exact endpoint policies and account configuration required."
+        },
+        {
+          "id": "credit-fees",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "Standard and Business charge 5.5% and 8% respectively on credit purchases, not per-request tokens. BYOK includes USD 25,000 list-price inference/month before 5% fee; provider bills inference directly. Taxes excluded. EU/US routing requires Business or Enterprise."
         }
       ],
       "decision_scope": "inference_candidate"
