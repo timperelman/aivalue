@@ -32,9 +32,19 @@ run test
 run check
 json fields linked "$day"
 json quota examples/quota-openkodo.json
-for f in examples/criteria/*.json; do json decide "$f"; done
+for f in examples/criteria/*.json; do
+  if [[ "$f" == examples/criteria/infrastructure-*.json ]]; then json infra "$f"; else json decide "$f"; fi
+done
 json query --as-of "$day" --zdr --no-training
 json due "$day"
+json decide examples/venice-cache-heavy.json
+json decide examples/hetzner-eu-zdr.json
+printf 'RUN bounded manual refresh receipt\n'
+for input in examples/refresh-2026-12-16.json examples/refresh-hetzner-2026-12-16.json; do
+  timeout 30s node scripts/refresh.mjs "$input" > "$tmp/native-output.json"
+node -e 'const o=JSON.parse(require("fs").readFileSync(process.argv[1],"utf8"));if(o.automatic_promotion!==false||o.results.length!==4||!o.results.every(r=>r.retrieval_status==="retrieved"&&r.status==="retrieved_uncompared"&&r.advance_verified===false&&r.raw_bytes===null))throw Error("refresh receipt semantic mismatch")' "$tmp/native-output.json"
+printf 'REFRESH_RECEIPT_OK\n'
+done
 json measurements examples/evaluation-fixture.json "$day"
 fixture=aivalue-native-verify-fixture
 test ! -e "registry/providers/$fixture.json"

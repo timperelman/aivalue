@@ -1,0 +1,142 @@
+{
+  "schema_version": "1.0.0",
+  "id": "appubot",
+  "name": "AppuBot",
+  "website": "https://appu.bot/",
+  "category": "gateway",
+  "discovery": {
+    "date": "2026-12-19",
+    "status": "unverified_lead",
+    "summary": "Desktop agent harness with optional paid cloud computers. Uses existing upstream AI accounts or cloud-included Claude allowances; not an independently qualified inference endpoint."
+  },
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://appu.bot/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "Pricing: Free, Starter, Pro, Ultra; hardware specifications, included AI, trial, monthly billing"
+    },
+    {
+      "id": "own-ai",
+      "url": "https://appu.bot/features/your-ai-account",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "Use your own AI account; upstream providers, local versus cloud processing and telemetry"
+    },
+    {
+      "id": "agents",
+      "url": "https://appu.bot/agents",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "Agent choices: Claude Code, Codex, Cursor, Grok, GitHub Copilot and OpenCode"
+    },
+    {
+      "id": "source-code",
+      "url": "https://github.com/sarthakguptadev/AppuBot",
+      "kind": "provider_document",
+      "observed_at": "2026-12-19",
+      "locator": "README and Licence; Apache-2.0 source with trademark, Rare UI and third-party exclusions"
+    }
+  ],
+  "plans": [
+    {
+      "id": "local-free",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": "0",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "free_local_software",
+      "details": "Desktop harness on user's computer, excluding device electricity/hardware and external AI subscriptions or usage. No included inference quota, endpoint or model-specific route demonstrated."
+    },
+    {
+      "id": "cloud-starter",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": "19",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Cloud computer: 4 GB RAM, 2 vCPU, 12 GB storage; declared $10/month of included Claude AI allowance or own upstream AI account. The allowance is not cash or evidence of any exact route, model, entitlement or effective task throughput."
+    },
+    {
+      "id": "cloud-pro",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": "49",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Cloud computer: 8 GB RAM, 4 vCPU, 20 GB storage; declared $24/month of included Claude AI allowance or own upstream AI account. Exact route, model, and vendor-allowance semantics not qualified."
+    },
+    {
+      "id": "cloud-ultra",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-26",
+      "amount": "109",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Cloud computer: 32 GB RAM, 4 vCPU, 80 GB storage; declared $54/month of included Claude AI allowance or own upstream AI account. Exact route, model, and vendor-allowance semantics not qualified."
+    }
+  ],
+  "routes": [],
+  "offers": [
+    {
+      "id": "cloud-trial",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2026-12-22",
+      "effective_until": null,
+      "summary": "Advertised $1 for initial three days on cloud plans, followed by recurring plan billing. No fixed campaign expiry established; eligibility and cancellation conditions require account-level confirmation.",
+      "eligibility_conditions": [
+        "new_trial_eligibility_confirmed"
+      ]
+    }
+  ],
+  "observations": [
+    {
+      "id": "upstream-accounts",
+      "source": "own-ai",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2027-01-02",
+      "summary": "Agent harness can use existing signed-in upstream AI accounts without AppuBot API keys. No documented blanket entitlement to autonomous third-party account use; evaluate each upstream account's terms, quota, upstream processing and fallback separately."
+    },
+    {
+      "id": "agency",
+      "source": "agents",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2027-01-02",
+      "summary": "Offers Codex, Claude Code, Cursor, Grok, Copilot and OpenCode integrations. These agent choices are not exact model routes or a verified interchangeable quota."
+    },
+    {
+      "id": "privacy-scope",
+      "source": "own-ai",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2027-01-02",
+      "summary": "Vendor states local conversations are not relayed through AppuBot servers, but sends requests to chosen upstream AI services and collects anonymous feature-use counts. Cloud computer processing is distinct. Actual retention, training, caching, telemetry, isolation and security of each path remain unverified."
+    },
+    {
+      "id": "license",
+      "source": "source-code",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-19",
+      "review_after": "2027-01-02",
+      "summary": "Desktop source states Apache-2.0 with explicit exclusions for marks, promotional media, Rare UI components and third-party notices. Public source licensing does not establish cloud service rights or a third-party security audit."
+    }
+  ],
+  "decision_scope": "non_inference_catalogue"
+}

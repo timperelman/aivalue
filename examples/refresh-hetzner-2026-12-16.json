@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "approved": [
+    {
+      "provider_id": "hetzner",
+      "source_id": "api-data-protection",
+      "url": "https://docs.hetzner.com/ai/inference-api/data-protection/",
+      "locator": "Processing in EU; no storage; prompt caching"
+    },
+    {
+      "provider_id": "hetzner",
+      "source_id": "api-models",
+      "url": "https://docs.hetzner.com/ai/inference-api/models/models-and-licences/",
+      "locator": "Model names in the API; license and changes"
+    },
+    {
+      "provider_id": "hetzner",
+      "source_id": "api-product",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "locator": "Model table and FAQ: prices, limits, automation and retention"
+    },
+    {
+      "provider_id": "hetzner",
+      "source_id": "api-billing",
+      "url": "https://docs.hetzner.com/ai/inference-api/billing/",
+      "locator": "Billing model, calculated tokens and rounding"
+    }
+  ],
+  "observations": [
+    {
+      "provider_id": "hetzner",
+      "source_id": "api-data-protection",
+      "url": "https://docs.hetzner.com/ai/inference-api/data-protection/",
+      "observed_at": "2026-12-16T04:36:37.067Z",
+      "method": "manual_web",
+      "status": "retrieved",
+      "detail": "EU Germany/Finland, no customer location choice, no prompt/output storage or training; transient intermediate computations; metadata retained."
+    },
+    {
+      "provider_id": "hetzner",
+      "source_id": "api-models",
+      "url": "https://docs.hetzner.com/ai/inference-api/models/models-and-licences/",
+      "observed_at": "2026-12-16T04:36:37.067Z",
+      "method": "manual_web",
+      "status": "retrieved",
+      "detail": "GLM 5.3, GLM 5.3 Flash, Qwen4 35B, Kolibri 1 and BGE M3; exact API IDs. Product page names Bienenelfe instead of Kolibri in its current model table."
+    },
+    {
+      "provider_id": "hetzner",
+      "source_id": "api-product",
+      "url": "https://www.hetzner.com/ai/inference-api/",
+      "observed_at": "2026-12-16T04:36:37.067Z",
+      "method": "manual_web",
+      "status": "retrieved",
+      "detail": "GLM 5.3, Flash and Qwen4 35B listed; continuous automation within account limits, short RAM cache; numerical token prices absent in retrieved rendering."
+    },
+    {
+      "provider_id": "hetzner",
+      "source_id": "api-billing",
+      "url": "https://docs.hetzner.com/ai/inference-api/billing/",
+      "observed_at": "2026-12-16T04:36:37.067Z",
+      "method": "manual_web",
+      "status": "retrieved",
+      "detail": "Usage-based, no base fee; account EUR/USD, per-model input/cache/output rates, excludes VAT; each monthly token-type/model/inference-token line rounded up to cent."
+    }
+  ]
+}

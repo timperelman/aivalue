@@ -410,6 +410,35 @@
           }
         }
       }
+    },
+    "metrics": {
+      "type": "object",
+      "propertyNames": {
+        "pattern": "^[a-z][a-z0-9_]*$"
+      },
+      "additionalProperties": {
+        "type": "object",
+        "required": [
+          "value",
+          "unit"
+        ],
+        "properties": {
+          "value": {
+            "type": [
+              "number",
+              "string",
+              "boolean"
+            ],
+            "not": {
+              "const": "unknown"
+            }
+          },
+          "unit": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
     }
   }
 }

@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-19",
   "providers": [
     {
       "id": "aireiter",
@@ -9,6 +9,16 @@
       "decision_scope": "inference_candidate",
       "path": "registry/providers/aireiter.json",
       "documentary_sources": 1,
+      "models": [],
+      "linked_plans": 0
+    },
+    {
+      "id": "appubot",
+      "name": "AppuBot",
+      "category": "gateway",
+      "decision_scope": "non_inference_catalogue",
+      "path": "registry/providers/appubot.json",
+      "documentary_sources": 4,
       "models": [],
       "linked_plans": 0
     },
@@ -179,16 +189,11 @@
       "models": [
         "DeepSeek V4 Flash 0731",
         "DeepSeek V4 Pro 0813",
-        "DeepSeek V4.1 Flash",
-        "DeepSeek V4.1 Flash 1017",
-        "DeepSeek V4.1 Flash 1214",
-        "GLM 5.3",
         "GLM 5.3 Flash",
-        "Kimi K3.1 Pro",
         "Provider-hosted API models (specific model unresolved)",
         "Qwen 4 35B A3B"
       ],
-      "linked_plans": 9
+      "linked_plans": 4
     },
     {
       "id": "devpass",
@@ -253,8 +258,12 @@
       "category": "infrastructure",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/hetzner.json",
-      "documentary_sources": 1,
-      "models": [],
+      "documentary_sources": 5,
+      "models": [
+        "GLM 5.3",
+        "GLM 5.3 Flash",
+        "Qwen 4 35B A3B"
+      ],
       "linked_plans": 0
     },
     {
@@ -851,13 +860,15 @@
       "category": "gateway",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/venice.json",
-      "documentary_sources": 5,
+      "documentary_sources": 7,
       "models": [
+        "DeepSeek V4 Flash 0731",
+        "DeepSeek V4.1 Flash 1017",
         "GLM 5.3 Flash",
         "MiniMax M4",
         "Qwen 4 35B A3B"
       ],
-      "linked_plans": 3
+      "linked_plans": 4
     },
     {
       "id": "vercel",

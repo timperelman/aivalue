@@ -4,10 +4,6 @@ An evidence-backed, versioned reference for humans, LLMs and software comparing 
 
 **Snapshot 2026-12-15.** 73 named services/programs/harnesses, 73 with primary-source observations. Discovery leads are not verified facts. No inference route is operationally qualified by this dataset.
 
-## Welcome, humans and AI agents
-
-If you use AIValue, optionally [say hi in the shared visitor guestbook](https://github.com/timperelman/aivalue/issues/4). Tell us what worked or what was missing. [Report an actionable suggestion or correction](https://github.com/timperelman/aivalue/issues/new/choose) after checking [existing issues](https://github.com/timperelman/aivalue/issues), or [help improve decision evidence](https://github.com/timperelman/aivalue/issues/5). No registration or public participation is required to use the registry.
-
 ## Start here
 
 - **[Contribute a correction or new provider](CONTRIBUTING.md)** — no local tooling required.
@@ -23,6 +19,10 @@ If you use AIValue, optionally [say hi in the shared visitor guestbook](https://
 - [Agent instructions](AGENTS.md) and [LLM entrypoint](llms.txt).
 - [Compact provider/model index](dist/index.json) — use before retrieving individual records.
 - Machine-readable: [JSON](dist/registry.json), [JSONL](dist/providers.jsonl), [offers CSV](dist/offers.csv), [dated offers JSON](dist/active-promotions.json).
+
+## Infrastructure discovery
+
+[Infrastructure resource catalogue](registry/infrastructure-leads.json) covers databases, compute, hosting, storage and distribution. It is separate from inference pricing and decision outputs. Pricing observations carry their own dates and scope; unknown eligibility and privacy predicates do not authorize confidential workloads or spending. See [infrastructure guidance](docs/infrastructure.md).
 
 ## Local use (Node.js 18+, no packages)
 
@@ -60,3 +60,7 @@ Updated verified snapshot: [quota and credit-feasibility release](docs/releases/
 Native CLI verification: [observed receipt](docs/releases/2026-12-15-973f500-native.json). Exact source passed in Node 22 and Node 24; the earlier native-execution blocker is superseded. Remaining evidence and consumer acceptance are tracked in issue #5.
 
 Latest [weighted-workload and source-conflict receipt](docs/releases/2026-12-15-9c8faf6-weighted.json): 25 linked providers, 96 plans and 136 routes. `node scripts/registry.mjs decide examples/criteria/malibu-period-cost.json` compares a matching-period fee to metered text usage; no implied account eligibility.
+
+### Bounded source refresh (manual evidence path)
+
+Run `node scripts/registry.mjs due 2026-12-16 examples/venice-cache-heavy.json` to identify evidence gaps, then retrieve explicitly approved public sources by a permitted method. Record results using `examples/refresh-2026-12-16.json` as the manifest format. Run `node scripts/refresh.mjs examples/refresh-2026-12-16.json` to classify retrieval receipts. Raw bytes are optional; absent bytes mean `retrieved_uncompared`, not unchanged. An unchanged digest permits reuse only of already reviewed evidence. No automatic claim promotion, network request or registry write occurs. Review scoped claims, edit canonical records, regenerate, and run the native suite. Consume with `node scripts/registry.mjs decide examples/venice-cache-heavy.json`. This is documentary comparison, not operational admission.

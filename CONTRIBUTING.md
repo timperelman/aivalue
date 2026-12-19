@@ -1,3 +1,5 @@
+> These instructions cover external contributions. Authorized first-party maintainers work directly on `main` and run the native verification.
+
 # Contribute to AIValue
 
 **No coding or local installation required.** Use [New issue](https://github.com/timperelman/aivalue/issues/new/choose) to report a new provider, correction, offer, or benchmark. A URL and the specific claim are enough to start. Unknowns are welcome. Do not submit secrets, personal information, private traffic, or copied full policies.

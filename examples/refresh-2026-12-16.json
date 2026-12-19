@@ -1,0 +1,67 @@
+{
+  "schema_version": "1.0.0",
+  "approved": [
+    {
+      "provider_id": "venice",
+      "source_id": "glm-5-3-flash-model",
+      "url": "https://venice.ai/models/z-ai-glm-5-3-flash",
+      "locator": "Model pricing and privacy classification"
+    },
+    {
+      "provider_id": "venice",
+      "source_id": "privacy-policy",
+      "url": "https://venice.ai/legal/privacy-policy",
+      "locator": "Prompt/output handling and model providers"
+    },
+    {
+      "provider_id": "venice",
+      "source_id": "deepseek-v4-flash-0731-model",
+      "url": "https://venice.ai/models/deepseek-v4-flash-0731",
+      "locator": "Pricing table, FAQ, removal notice"
+    },
+    {
+      "provider_id": "venice",
+      "source_id": "deepseek-v4-1-flash-1017-model",
+      "url": "https://venice.ai/models/deepseek-v4-1-flash-1017",
+      "locator": "Pricing table, model ID and privacy"
+    }
+  ],
+  "observations": [
+    {
+      "provider_id": "venice",
+      "source_id": "glm-5-3-flash-model",
+      "url": "https://venice.ai/models/z-ai-glm-5-3-flash",
+      "observed_at": "2026-12-16T04:30:08.040Z",
+      "method": "manual_web",
+      "status": "retrieved",
+      "detail": "Private, USD/Mtoken input 0.15, cached input 0.03, output 0.50; no raw bytes."
+    },
+    {
+      "provider_id": "venice",
+      "source_id": "privacy-policy",
+      "url": "https://venice.ai/legal/privacy-policy",
+      "observed_at": "2026-12-16T04:30:08.040Z",
+      "method": "manual_web",
+      "status": "retrieved",
+      "detail": "Private classification and metadata/legal exceptions; no raw bytes."
+    },
+    {
+      "provider_id": "venice",
+      "source_id": "deepseek-v4-flash-0731-model",
+      "url": "https://venice.ai/models/deepseek-v4-flash-0731",
+      "observed_at": "2026-12-16T04:30:08.040Z",
+      "method": "manual_web",
+      "status": "retrieved",
+      "detail": "Conflicting standard rates; announced removal December 23; no raw bytes."
+    },
+    {
+      "provider_id": "venice",
+      "source_id": "deepseek-v4-1-flash-1017-model",
+      "url": "https://venice.ai/models/deepseek-v4-1-flash-1017",
+      "observed_at": "2026-12-16T04:30:08.040Z",
+      "method": "manual_web",
+      "status": "retrieved",
+      "detail": "Private, USD/Mtoken input 0.30, cached input 0.01, output 1.20; no raw bytes."
+    }
+  ]
+}
