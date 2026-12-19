@@ -1083,11 +1083,14 @@
       "category": "gateway",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/vercel.json",
-      "documentary_sources": 2,
+      "documentary_sources": 7,
       "models": [
-        "AI Gateway ZDR-configured inference (model unspecified)"
+        "AI Gateway ZDR-configured inference (model unspecified)",
+        "deepseek/deepseek-v4.1-flash-1214",
+        "minimax/minimax-m4",
+        "zai/glm-5.3-flash"
       ],
-      "linked_plans": 0
+      "linked_plans": 3
     },
     {
       "id": "verda",
