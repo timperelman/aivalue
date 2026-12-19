@@ -10543,10 +10543,597 @@
           "kind": "provider_document",
           "observed_at": "2026-12-15",
           "locator": "Model-as-a-Service product navigation"
+        },
+        {
+          "id": "pricing-dec19",
+          "url": "https://www.scaleway.com/en/pricing/model-as-a-service/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Generative APIs Serverless Paris pricing, before tax"
+        },
+        {
+          "id": "privacy-dec19",
+          "url": "https://www.scaleway.com/en/docs/generative-apis/security/data-privacy/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Sections 2–4, default retention, exceptions and training"
+        },
+        {
+          "id": "billing-dec19",
+          "url": "https://www.scaleway.com/en/docs/generative-apis/faq/",
+          "kind": "provider_document",
+          "observed_at": "2026-12-19",
+          "locator": "Free tier allocation, billing units and batch discounts"
         }
       ],
-      "plans": [],
-      "routes": [],
+      "plans": [
+        {
+          "id": "glm-5-3-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Serverless Paris list prices before tax. Free tier and batch discount excluded from standard rates.",
+          "route_ids": [
+            "glm-5-3"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 1.8,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 5.5,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "deepseek-v4-1-flash-1017-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Serverless Paris list prices before tax. Free tier and batch discount excluded from standard rates.",
+          "route_ids": [
+            "deepseek-v4-1-flash-1017"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.6,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 1.8,
+              "unit": "EUR/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.12,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "qwen3-8-27b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Serverless Paris list prices before tax. Free tier and batch discount excluded from standard rates.",
+          "route_ids": [
+            "qwen3-8-27b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.6,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 3.3,
+              "unit": "EUR/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.12,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "gemma-4-26b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Serverless Paris list prices before tax. Free tier and batch discount excluded from standard rates.",
+          "route_ids": [
+            "gemma-4-26b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.25,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.5,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "mistral-medium-3-5-128b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Serverless Paris list prices before tax. Free tier and batch discount excluded from standard rates.",
+          "route_ids": [
+            "mistral-medium-3-5-128b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 1.5,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 7.5,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "llama-3-3-70b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Serverless Paris list prices before tax. Free tier and batch discount excluded from standard rates.",
+          "route_ids": [
+            "llama-3-3-70b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.9,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.9,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "qwen3-235b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Serverless Paris list prices before tax. Free tier and batch discount excluded from standard rates.",
+          "route_ids": [
+            "qwen3-235b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.75,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 2.25,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "qwen3-6-35b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Serverless Paris list prices before tax. Free tier and batch discount excluded from standard rates.",
+          "route_ids": [
+            "qwen3-6-35b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.25,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 1.5,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "qwen3-5-397b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Serverless Paris list prices before tax. Free tier and batch discount excluded from standard rates.",
+          "route_ids": [
+            "qwen3-5-397b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.6,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 3.6,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "mistral-small-3-2-24b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Serverless Paris list prices before tax. Free tier and batch discount excluded from standard rates.",
+          "route_ids": [
+            "mistral-small-3-2-24b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.15,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.35,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "gpt-oss-120b-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Serverless Paris list prices before tax. Free tier and batch discount excluded from standard rates.",
+          "route_ids": [
+            "gpt-oss-120b"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.15,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.6,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        },
+        {
+          "id": "deepseek-v4-flash-0731-payg",
+          "source": "pricing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "amount": null,
+          "currency": "EUR",
+          "period": "usage",
+          "mechanism": "payg",
+          "details": "Serverless Paris list prices before tax. Free tier and batch discount excluded from standard rates.",
+          "route_ids": [
+            "deepseek-v4-flash-0731"
+          ],
+          "metrics": {
+            "input_rate": {
+              "value": 0.4,
+              "unit": "EUR/Mtoken"
+            },
+            "output_rate": {
+              "value": 0.8,
+              "unit": "EUR/Mtoken"
+            },
+            "cached_input_rate": {
+              "value": 0.08,
+              "unit": "EUR/Mtoken"
+            }
+          }
+        }
+      ],
+      "routes": [
+        {
+          "id": "glm-5-3",
+          "model": "glm-5.3",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "France",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "deepseek-v4-1-flash-1017",
+          "model": "deepseek-v4.1-flash-1017",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "France",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "qwen3-8-27b",
+          "model": "qwen3.8-27b",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "France",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "gemma-4-26b",
+          "model": "gemma-4-26b-a4b-it",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "France",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "mistral-medium-3-5-128b",
+          "model": "mistral-medium-3.5-128b",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "France",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "llama-3-3-70b",
+          "model": "llama-3.3-70b-instruct",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "France",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "qwen3-235b",
+          "model": "qwen3-235b-a22b-instruct-2507",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "France",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "qwen3-6-35b",
+          "model": "qwen3.6-35b-a3b",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "France",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "qwen3-5-397b",
+          "model": "qwen3.5-397b-a17b",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "France",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "mistral-small-3-2-24b",
+          "model": "mistral-small-3.2-24b-instruct-2506",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "France",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "gpt-oss-120b",
+          "model": "gpt-oss-120b",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "France",
+              "unit": "category"
+            }
+          }
+        },
+        {
+          "id": "deepseek-v4-flash-0731",
+          "model": "deepseek-v4-flash-0731",
+          "source": "privacy-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "retention": "declared_zero",
+          "training": "prohibited",
+          "cache": "volatile_kv",
+          "automated_use": "unknown",
+          "attestation": "unknown",
+          "effective_until": null,
+          "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+          "metrics": {
+            "processing_region": {
+              "value": "France",
+              "unit": "category"
+            }
+          }
+        }
+      ],
       "offers": [],
       "observations": [
         {
@@ -10556,6 +11143,14 @@
           "observed_at": "2026-12-15",
           "review_after": "2026-12-22",
           "summary": "Serverless generative APIs hosted in Europe and dedicated deployment are separate offerings. Exact route price and privacy unresolved."
+        },
+        {
+          "id": "billing-dec19",
+          "source": "billing-dec19",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-19",
+          "review_after": "2026-12-26",
+          "summary": "Free tier covers first million tokens, allocated to most expensive tokens first and proportionally across projects. Batch API advertises 50% discount. Standard rates exclude both."
         }
       ],
       "decision_scope": "inference_candidate"
