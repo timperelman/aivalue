@@ -1,0 +1,22 @@
+{
+  "as_of": "2026-12-20",
+  "scope": "linked",
+  "provider_ids": [
+    "devpass"
+  ],
+  "require": [
+    {
+      "key": "route.model",
+      "op": "eq",
+      "value": "deepseek-v4.1-flash-1214",
+      "unit": "category"
+    }
+  ],
+  "objectives": [
+    {
+      "key": "plan.price",
+      "direction": "min",
+      "unit": "USD/month"
+    }
+  ]
+}

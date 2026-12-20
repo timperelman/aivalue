@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "as_of": "2026-12-19",
+  "as_of": "2026-12-20",
   "providers": [
     {
       "id": "aionui",
@@ -239,9 +239,16 @@
       "category": "subscription",
       "decision_scope": "inference_candidate",
       "path": "registry/providers/devpass.json",
-      "documentary_sources": 1,
-      "models": [],
-      "linked_plans": 0
+      "documentary_sources": 3,
+      "models": [
+        "deepseek-v4.1-flash-1214",
+        "gemini-helium",
+        "minimax-m4",
+        "mistral-5-flash",
+        "mistral-5-nano",
+        "muse-ember-1.1"
+      ],
+      "linked_plans": 3
     },
     {
       "id": "dl-new",

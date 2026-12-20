@@ -16,20 +16,34 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Plan table, daily pacing and premium fair-use"
+    },
+    {
+      "id": "pricing-dec20",
+      "url": "https://devpass.llmgateway.io/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-20",
+      "locator": "Compare plans; Included in every plan; usage allowance and premium fair-use"
+    },
+    {
+      "id": "models-dec20",
+      "url": "https://devpass.llmgateway.io/models",
+      "kind": "provider_document",
+      "observed_at": "2026-12-20",
+      "locator": "Coding models on DevPass; model directory, first page, Model ID and Provider columns"
     }
   ],
   "plans": [
     {
       "id": "lite",
-      "source": "pricing",
+      "source": "pricing-dec20",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-15",
-      "review_after": "2026-12-22",
+      "observed_at": "2026-12-20",
+      "review_after": "2026-12-27",
       "amount": "29",
       "currency": "USD",
       "period": "month",
       "mechanism": "subscription",
-      "details": "2x price usage at provider rates; rolling daily cap, premium weekly fair-use cap, unused rollover up to monthly price; exact routes and upstream policies unresolved.",
+      "details": "Monthly subscription with a shared model-usage balance worth twice the fee at provider list rates; rolling 24-hour pacing, weekly premium allowance and limited rollover. All three plans include the coding catalogue; listed links cover only the sampled exact model IDs. Optional funded overflow is a separate charge. No exact model-specific debit, account eligibility, upstream selection or privacy inferred.",
       "metrics": {
         "monthly_compute_budget": {
           "value": 58,
@@ -44,19 +58,27 @@
           "value": 0.1,
           "unit": "fraction"
         }
-      }
+      },
+      "route_ids": [
+        "minimax-m4",
+        "gemini-helium",
+        "mistral-5-nano",
+        "mistral-5-flash",
+        "muse-ember-1.1",
+        "deepseek-v4.1-flash-1214"
+      ]
     },
     {
       "id": "pro",
-      "source": "pricing",
+      "source": "pricing-dec20",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-15",
-      "review_after": "2026-12-22",
+      "observed_at": "2026-12-20",
+      "review_after": "2026-12-27",
       "amount": "79",
       "currency": "USD",
       "period": "month",
       "mechanism": "subscription",
-      "details": "2x price usage at provider rates; rolling daily cap, premium weekly fair-use cap, unused rollover up to monthly price; exact routes and upstream policies unresolved.",
+      "details": "Monthly subscription with a shared model-usage balance worth twice the fee at provider list rates; rolling 24-hour pacing, weekly premium allowance and limited rollover. All three plans include the coding catalogue; listed links cover only the sampled exact model IDs. Optional funded overflow is a separate charge. No exact model-specific debit, account eligibility, upstream selection or privacy inferred.",
       "metrics": {
         "monthly_compute_budget": {
           "value": 158,
@@ -71,19 +93,27 @@
           "value": 0.12,
           "unit": "fraction"
         }
-      }
+      },
+      "route_ids": [
+        "minimax-m4",
+        "gemini-helium",
+        "mistral-5-nano",
+        "mistral-5-flash",
+        "muse-ember-1.1",
+        "deepseek-v4.1-flash-1214"
+      ]
     },
     {
       "id": "max",
-      "source": "pricing",
+      "source": "pricing-dec20",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-15",
-      "review_after": "2026-12-22",
+      "observed_at": "2026-12-20",
+      "review_after": "2026-12-27",
       "amount": "179",
       "currency": "USD",
       "period": "month",
       "mechanism": "subscription",
-      "details": "2x price usage at provider rates; rolling daily cap, premium weekly fair-use cap, unused rollover up to monthly price; exact routes and upstream policies unresolved.",
+      "details": "Monthly subscription with a shared model-usage balance worth twice the fee at provider list rates; rolling 24-hour pacing, weekly premium allowance and limited rollover. All three plans include the coding catalogue; listed links cover only the sampled exact model IDs. Optional funded overflow is a separate charge. No exact model-specific debit, account eligibility, upstream selection or privacy inferred.",
       "metrics": {
         "monthly_compute_budget": {
           "value": 358,
@@ -98,11 +128,127 @@
           "value": 0.15,
           "unit": "fraction"
         }
-      }
+      },
+      "route_ids": [
+        "minimax-m4",
+        "gemini-helium",
+        "mistral-5-nano",
+        "mistral-5-flash",
+        "muse-ember-1.1",
+        "deepseek-v4.1-flash-1214"
+      ]
     }
   ],
-  "routes": [],
+  "routes": [
+    {
+      "id": "minimax-m4",
+      "source": "models-dec20",
+      "model": "minimax-m4",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Public DevPass coding catalogue lists this exact model ID; gateway may offer multiple upstreams. Availability, rate, upstream selection, account restrictions and privacy for a particular request remain unverified; no starting-from tariff used.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-20",
+      "review_after": "2026-12-27",
+      "effective_until": null
+    },
+    {
+      "id": "gemini-helium",
+      "source": "models-dec20",
+      "model": "gemini-helium",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Public DevPass coding catalogue lists this exact model ID; gateway may offer multiple upstreams. Availability, rate, upstream selection, account restrictions and privacy for a particular request remain unverified; no starting-from tariff used.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-20",
+      "review_after": "2026-12-27",
+      "effective_until": null
+    },
+    {
+      "id": "mistral-5-nano",
+      "source": "models-dec20",
+      "model": "mistral-5-nano",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Public DevPass coding catalogue lists this exact model ID; gateway may offer multiple upstreams. Availability, rate, upstream selection, account restrictions and privacy for a particular request remain unverified; no starting-from tariff used.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-20",
+      "review_after": "2026-12-27",
+      "effective_until": null
+    },
+    {
+      "id": "mistral-5-flash",
+      "source": "models-dec20",
+      "model": "mistral-5-flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Public DevPass coding catalogue lists this exact model ID; gateway may offer multiple upstreams. Availability, rate, upstream selection, account restrictions and privacy for a particular request remain unverified; no starting-from tariff used.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-20",
+      "review_after": "2026-12-27",
+      "effective_until": null
+    },
+    {
+      "id": "muse-ember-1.1",
+      "source": "models-dec20",
+      "model": "muse-ember-1.1",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Public DevPass coding catalogue lists this exact model ID; gateway may offer multiple upstreams. Availability, rate, upstream selection, account restrictions and privacy for a particular request remain unverified; no starting-from tariff used.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-20",
+      "review_after": "2026-12-27",
+      "effective_until": null
+    },
+    {
+      "id": "deepseek-v4.1-flash-1214",
+      "source": "models-dec20",
+      "model": "deepseek-v4.1-flash-1214",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Public DevPass coding catalogue lists this exact model ID; gateway may offer multiple upstreams. Availability, rate, upstream selection, account restrictions and privacy for a particular request remain unverified; no starting-from tariff used.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-20",
+      "review_after": "2026-12-27",
+      "effective_until": null
+    }
+  ],
   "offers": [],
-  "observations": [],
+  "observations": [
+    {
+      "id": "commercial-scope-dec20",
+      "source": "pricing-dec20",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-20",
+      "review_after": "2026-12-27",
+      "summary": "Provider documents identical coding catalogue across all three plans, 2x model-usage value, rolling 24h pacing, weekly premium allowance for models at or above USD 5/M input or USD 15/M output after public discounts, and rollover capped at the monthly fee. Optional overflow and premium reset purchases are extra. Exact account entitlements, provider choice and actual metered debit remain unresolved."
+    },
+    {
+      "id": "sampled-catalogue-dec20",
+      "source": "models-dec20",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-20",
+      "review_after": "2026-12-27",
+      "summary": "Directory displayed 181 models and 746 provider offers on retrieval; six non-virtual model identifiers from the first page were linked, not an exhaustive catalogue. Multiple provider rows for a model are not proof a subscription can pin or inherit those rows; no PAYG rates or privacy claims are transferred. Revisit remaining model identifiers, actual subscription routing/debit and rights when decision-critical."
+    }
+  ],
   "decision_scope": "inference_candidate"
 }
