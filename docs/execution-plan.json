@@ -178,7 +178,7 @@
       "priority": "P0",
       "depends": [],
       "title": "Define metric semantics and source/claim provenance",
-      "work": "Introduce small machine-readable metric dictionary with scope, value type, unit, direction if intrinsic, denominator, comparability key, definition, evidence type and conditions. Reuse current typed metrics; map existing keys. Add per-claim effective_from/observed_at/review_after/end and source locator, preserve historic claims via Git; support factual negatives, unknown and conflicts without inventing evidence.",
+      "work": "Introduce small machine-readable metric dictionary with scope, value type, unit, direction if intrinsic, denominator, comparability key, definition, evidence type and conditions. Reuse current typed metrics; map existing keys. Add per-claim effective_from/observed_at/review_after/end and source locator, preserve historic claims via Git; support factual negatives, unknown and conflicts without inventing evidence. For engineering consumers, reconcile existing metrics for exact model revision/configuration, hardware and network characteristics, latency distributions, sustained capacity, reliability, energy/resource measurement boundaries, and uncertainty. Add only material missing semantics with a concrete consumer; distinguish contradictory, unavailable, stale and independently measured evidence.",
       "outputs": [
         "registry/metrics.json",
         "schemas/",
@@ -197,7 +197,7 @@
         "AV-03"
       ],
       "title": "Qualify top subscription competitors",
-      "work": "Process in small provider batches: OpenCode, OpenKodo, Synthetic, OpenDesign Go, dl.new, NanoGPT, Standard Compute, Charm Hyper, Silk Compute, Ozore, Command Code, Inference.net, Phoenix Grove, AIReiter, DevPass; check exact current price/renewal, billing windows, quota, route-model identity, terms, region/payment, cache, retention, training and fallback. Reconcile existing mappings rather than replacing them indiscriminately.",
+      "work": "Process in small provider batches: OpenCode, OpenKodo, Synthetic, OpenDesign Go, dl.new, NanoGPT, Standard Compute, Charm Hyper, Silk Compute, Ozore, Command Code, Inference.net, Phoenix Grove, AIReiter, DevPass; check exact current price/renewal, billing windows, quota, route-model identity, terms, region/payment, cache, retention, training and fallback. Reconcile existing mappings rather than replacing them indiscriminately. Include Malibu and Metaphor subscription evidence where applicable: exact model and access channel, volume versus sustained speed, concurrency, fair use, throttling, renewal, overage, credits and sandbox allowances. Reconcile identities and preserve historical commercial terms.",
       "outputs": [
         "registry/providers/<id>.json",
         "generated comparisons/exports",
@@ -215,7 +215,7 @@
         "AV-03"
       ],
       "title": "Qualify metered and confidential alternatives",
-      "work": "Start CQL, Malibu, Vora, CheapestInference, Dahl, Sail, DeepInfra, OpenRouter, Vercel AI Gateway, Chutes, Tinfoil, Privatemode, Prem, NEAR AI. Verify exact model versions, meter rates/credits or reserved windows, price scope, capacity, cache and no-training separately from retention; document upstream, fallback, client attestation, restrictions, jurisdiction. Never infer confidential infrastructure from marketing.",
+      "work": "Start CQL, Malibu, Vora, CheapestInference, Dahl, Sail, DeepInfra, OpenRouter, Vercel AI Gateway, Chutes, Tinfoil, Privatemode, Prem, NEAR AI. Verify exact model versions, meter rates/credits or reserved windows, price scope, capacity, cache and no-training separately from retention; document upstream, fallback, client attestation, restrictions, jurisdiction. Never infer confidential infrastructure from marketing. For Malibu, distinguish standard Flash 1214, community, local and TEE routes; verify operator visibility, attestation and fallback independently of corporate domicile. Preserve historical weighted-quota evidence.",
       "outputs": [
         "registry/providers/<id>.json",
         "generated comparisons/exports",
@@ -269,7 +269,7 @@
         "AV-07"
       ],
       "title": "Normalize actual economic mechanisms",
-      "work": "Extend exact decimal/currency semantics and explicit workload inputs: input/output/cache read/write, request/tool/storage fees, minimum top-up, subscription period, included capacity and quota windows, tier/overage, reserved hours/concurrency, introductory/renewal cost. Model advertised credits as provider-specific units. Explicit FX rate/date only when user supplies or evidence supports it. Unsupported terms stay unknown; no speculative full cost.",
+      "work": "Extend exact decimal/currency semantics and explicit workload inputs: input/output/cache read/write, request/tool/storage fees, minimum top-up, subscription period, included capacity and quota windows, tier/overage, reserved hours/concurrency, introductory/renewal cost. Model advertised credits as provider-specific units. Explicit FX rate/date only when user supplies or evidence supports it. Unsupported terms stay unknown; no speculative full cost. Distinguish deposits, credits and consumed fees; for demonstrated engineering workloads account for infrastructure, integration, supervision, verification, rework and failures per accepted result. Qualify local/cloud economics and dated Argentina payment, tax and FX assumptions without hardcoding volatile values.",
       "outputs": [
         "scripts/decision.mjs",
         "schemas/",
@@ -289,7 +289,7 @@
         "AV-07"
       ],
       "title": "Expose decision-critical gaps rather than all missing fields",
-      "work": "Extend decide output with machine-readable gap objects: candidate/unknown predicate, required unit/basis, source locators, existing conflicting values, why material, cheapest next discriminant. Classify known failure, unresolved eligibility, missing objective, stale, unknown link; rank gap priority by whether resolving it could change eligibility/frontier, not by number of blanks. Use interval dominance only if valid bounds are available.",
+      "work": "Extend decide output with machine-readable gap objects: candidate/unknown predicate, required unit/basis, source locators, existing conflicting values, why material, cheapest next discriminant. Classify known failure, unresolved eligibility, missing objective, stale, unknown link; rank gap priority by whether resolving it could change eligibility/frontier, not by number of blanks. Use interval dominance only if valid bounds are available. Qualify legal counterparty, processing/storage/backup/admin jurisdictions, subprocessors, retention by data category, derived data (embeddings, memories, trajectories, credentials), secondary use, IP, publication/benchmark and automation rights, liability, termination and exit. For Metaphor distinguish interactive access from external API and unattended automation; do not infer rights from technical access. Treat subsidy motives as competing hypotheses, not facts.",
       "outputs": [
         "scripts/decision.mjs",
         "docs/decision.md",
@@ -420,7 +420,7 @@
         "AV-15"
       ],
       "title": "Run first genuinely comparable provider evaluation",
-      "work": "Use existing qualified public task corpus or create minimal public/synthetic tasks only if necessary; compare exact endpoints on same workload/acceptance. Prefer legitimate free allowances and existing authorized credentials; no purchase, no private source, no terms violations, no uncontrolled spend. Record actual receipts and failures. If no admissible endpoint, accept external contributor receipts and report measured comparison unavailable.",
+      "work": "Use existing qualified public task corpus or create minimal public/synthetic tasks only if necessary; compare exact endpoints on same workload/acceptance. Prefer legitimate free allowances and existing authorized credentials; no purchase, no private source, no terms violations, no uncontrolled spend. Record actual receipts and failures. If no admissible endpoint, accept external contributor receipts and report measured comparison unavailable. For engineering and research workloads preserve model/configuration, oracle, sample size, raw receipts, uncertainty, failures, human intervention and measurement boundaries; distinguish vendor performance claims from independent measurements. No paid or prohibited benchmark without authorization.",
       "outputs": [
         "evaluations/results/<real-run>.json",
         "evaluation decision example"
@@ -458,7 +458,7 @@
         "AV-17"
       ],
       "title": "Provide compact agent and software interfaces",
-      "work": "Improve llms.txt entrypoint with schema/version, as-of, how to inspect decision gaps, bounded retrieval of relevant records; derive compact provider/model index and selective JSON output from canonical data; preserve existing JSONL and CLI. Include complete usage example and clear read-only consumer contract.",
+      "work": "Improve llms.txt entrypoint with schema/version, as-of, how to inspect decision gaps, bounded retrieval of relevant records; derive compact provider/model index and selective JSON output from canonical data; preserve existing JSONL and CLI. Include complete usage example and clear read-only consumer contract. Use representative engineering criteria for confidential R&D, agent integration, capacity planning, procurement and accepted-task economics where a real consumer exists. UTN/FIUBA curricular leads are preliminary elicitation, not validated demand; prefer existing JSON/CLI and exports.",
       "outputs": [
         "llms.txt",
         "dist/",
