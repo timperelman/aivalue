@@ -26,15 +26,15 @@ Generated from `registry/infrastructure-leads.json`. Documentary evidence only; 
 | kaggle | compute | Unknown | None |
 | mega | storage | Unknown | None |
 | mongodb-atlas | database | Unknown | None |
-| neon | database | [2026-12-17](https://neon.com/pricing) | [contract](https://neon.com/platform-terms) (2026-12-17); [master-use](https://www.databricks.com/legal/mcsa) (2026-12-17); [region](https://neon.com/faqs) (2026-12-17); [keys](https://neon.com/security) (2026-12-17) |
-| netlify | hosting | [2026-12-17](https://www.netlify.com/pricing/) | [aup](https://www.netlify.com/legal/acceptable-use-policy/) (2026-12-17); [ordinary-commercial-free](https://www.netlify.com/solutions/web-applications/) (2026-12-17) |
+| neon | database | [2026-12-17](https://neon.com/pricing) | [contract](https://neon.com/platform-terms) (2026-12-17); [master-use](https://www.databricks.com/legal/mcsa) (2026-12-17); [region](https://neon.com/faqs) (2026-12-17); [keys](https://neon.com/security) (2026-12-17); [free-export-limits-20261223](https://neon.com/docs/introduction/plans) (2026-12-23); [free-pitr-monitoring-20261223](https://neon.com/docs/introduction/plans) (2026-12-23) |
+| netlify | hosting | [2026-12-17](https://www.netlify.com/pricing/) | [aup](https://www.netlify.com/legal/acceptable-use-policy/) (2026-12-17); [ordinary-commercial-free](https://www.netlify.com/solutions/web-applications/) (2026-12-17); [ordinary-commercial-free-20261223](https://www.netlify.com/solutions/web-applications/) (2026-12-23); [credit-hard-limit-20261223](https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/how-credits-work/) (2026-12-23); [credit-meter-rates-20261223](https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/how-credits-work/) (2026-12-23) |
 | oracle-cloud | compute | Unknown | None |
 | osf | archive | Unknown | None |
 | proton-drive | storage | Unknown | None |
 | supabase | database | [2026-12-17](https://supabase.com/pricing) | [aup](https://supabase.com/aup) (2026-12-17) |
 | turso | database | Unknown | None |
 | upstash | backend | Unknown | None |
-| vercel | hosting | [2026-12-17](https://vercel.com/legal/terms) | [aup](https://vercel.com/legal/acceptable-use-policy) (2026-12-17); [hobby](https://vercel.com/legal/terms) (2026-12-17) |
+| vercel | hosting | [2026-12-17](https://vercel.com/legal/terms) | [aup](https://vercel.com/legal/acceptable-use-policy) (2026-12-17); [hobby](https://vercel.com/legal/terms) (2026-12-17); [hobby-discretion-20261223](https://vercel.com/legal/terms) (2026-12-23) |
 | zenodo | archive | Unknown | None |
 
 ## Jurisdictional source observations

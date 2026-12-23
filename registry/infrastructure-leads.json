@@ -93,6 +93,35 @@
           "evidence": "provider_declaration",
           "observed_at": "2026-12-17",
           "review_after": "2027-01-17"
+        },
+        {
+          "key": "free-export-limits-20261223",
+          "topic": "portability",
+          "scope": "Free plan PostgreSQL export at storage, compute or transfer limits",
+          "source_url": "https://neon.com/docs/introduction/plans",
+          "locator": "FAQ: How do I restore or export a Free plan project that hit its limits?; What happens if I exceed my Free plan limits?",
+          "summary": "A storage-limit project remains readable and exportable; exhausting CU-hours or public network transfer suspends database connections, including pg_dump, until the monthly reset or a paid-plan upgrade. Export consumes network transfer. These are documented quota effects, not a tested recovery or guarantee.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-23",
+          "review_after": "2027-01-23",
+          "facts": [
+            {
+              "predicate": "export_available_after_compute_or_egress_exhaustion",
+              "scope": "free_plan_postgres_before_reset_without_upgrade",
+              "value": false
+            }
+          ]
+        },
+        {
+          "key": "free-pitr-monitoring-20261223",
+          "topic": "retention",
+          "scope": "Neon Free plan Postgres restore and monitoring",
+          "source_url": "https://neon.com/docs/introduction/plans",
+          "locator": "Monitoring; Instant restore; FAQ: limits and quotas for Free plan",
+          "summary": "Free monitoring history is one day; instant restore has up to six hours of history, subject to one GB of changes per project. The documented beta telemetry service separately retains 30 days of logs; this is not a general data-retention promise.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-23",
+          "review_after": "2027-01-23"
         }
       ]
     },
@@ -466,6 +495,29 @@
               "value": false
             }
           ]
+        },
+        {
+          "key": "hobby-discretion-20261223",
+          "topic": "termination",
+          "scope": "Free Hobby plan projects and deployments",
+          "source_url": "https://vercel.com/legal/terms",
+          "locator": "Section 4, Hobby Plan",
+          "summary": "Hobby remains personal/noncommercial only; the contract reserves discretion to disable deployments without notice. Section 3 separately describes applicable-law restrictions and a review channel for EEA users; this does not guarantee notice or a favorable outcome.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-23",
+          "review_after": "2027-01-23",
+          "facts": [
+            {
+              "predicate": "commercial_primary_site",
+              "scope": "free_plan",
+              "value": false
+            },
+            {
+              "predicate": "unconditional_advance_notice_before_disabling_project",
+              "scope": "hobby_plan_published_terms",
+              "value": false
+            }
+          ]
         }
       ]
     },
@@ -530,6 +582,107 @@
               "predicate": "commercial_primary_site",
               "scope": "free_plan",
               "value": true
+            }
+          ]
+        },
+        {
+          "key": "ordinary-commercial-free-20261223",
+          "topic": "commercial_use",
+          "scope": "Credit-based Free plan; ordinary lawful commercial product",
+          "source_url": "https://www.netlify.com/solutions/web-applications/",
+          "locator": "FAQ: Can I use Netlify’s Free plan for a commercial product?",
+          "summary": "The Free plan allows commercial products, within its credit limit and applicable terms; does not establish compatibility for any regulated workload.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-23",
+          "review_after": "2026-12-30",
+          "facts": [
+            {
+              "predicate": "commercial_primary_site",
+              "scope": "free_plan",
+              "value": true
+            }
+          ]
+        },
+        {
+          "key": "credit-hard-limit-20261223",
+          "topic": "billing",
+          "scope": "Standard credit-based Free plan and shared account scope",
+          "source_url": "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/how-credits-work/",
+          "locator": "Monthly credit allotment; Monthly plan credits; Buying more credits",
+          "summary": "Free includes 300 credits per month with a hard limit. Exhaustion pauses all team web projects; the included credit balance resets each billing cycle. Older legacy subscriptions are outside this schedule.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-23",
+          "review_after": "2026-12-30",
+          "facts": [
+            {
+              "predicate": "automatic_paid_overage_available",
+              "scope": "free_credit_based_plan",
+              "value": false
+            },
+            {
+              "predicate": "all_team_projects_pause_at_credit_exhaustion",
+              "scope": "free_credit_based_plan",
+              "value": true
+            }
+          ]
+        },
+        {
+          "key": "credit-meter-rates-20261223",
+          "topic": "billing",
+          "scope": "Standard credit-based metered service rate schedule; excludes enterprise and legacy accounts",
+          "source_url": "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/how-credits-work/",
+          "locator": "Monthly credit allotment (Free hard limit); Credits usage for metered billing, rate table; use-specific metering sections",
+          "summary": "Credits are consumed by production deploys (15 per success), ordinary metered compute (10 per GB-hour; Server 3), bandwidth (20 per GB), web traffic (2 per 10,000 requests), and AI inference (180 per USD spent on models). Preview/branch deployment events and forms submissions are uncharged, but distinct runtime metering still applies. Rates are documentary; no capacity or simultaneous workload claim.",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-23",
+          "review_after": "2026-12-30",
+          "metered_budgets": [
+            {
+              "pool": "team_monthly_credits",
+              "scope": "free_credit_based_plan",
+              "unit": "credit",
+              "capacity": 300,
+              "exhaustion_behavior": "pause_at_capacity",
+              "coverage": "complete_documented_credit_meters",
+              "usage_scope": "all_team_projects_billing_cycle",
+              "rates": [
+                {
+                  "metric": "production_deploys",
+                  "quantity_kind": "count",
+                  "credits_numerator": 15,
+                  "quantity_denominator": 1
+                },
+                {
+                  "metric": "non_server_compute_gb_hours",
+                  "quantity_kind": "decimal",
+                  "credits_numerator": 10,
+                  "quantity_denominator": 1
+                },
+                {
+                  "metric": "server_compute_gb_hours",
+                  "quantity_kind": "decimal",
+                  "credits_numerator": 3,
+                  "quantity_denominator": 1
+                },
+                {
+                  "metric": "bandwidth_gb",
+                  "quantity_kind": "decimal",
+                  "credits_numerator": 20,
+                  "quantity_denominator": 1
+                },
+                {
+                  "metric": "web_requests",
+                  "quantity_kind": "count",
+                  "credits_numerator": 2,
+                  "quantity_denominator": 10000
+                },
+                {
+                  "metric": "ai_model_usage_usd",
+                  "quantity_kind": "decimal",
+                  "credits_numerator": 180,
+                  "quantity_denominator": 1
+                }
+              ]
             }
           ]
         }

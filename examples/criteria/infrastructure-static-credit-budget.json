@@ -1,0 +1,31 @@
+{
+  "as_of": "2026-12-23",
+  "ids": [
+    "netlify",
+    "vercel",
+    "github-pages"
+  ],
+  "requirements": [
+    {
+      "kind": "fact",
+      "predicate": "commercial_primary_site",
+      "scope": "free_plan",
+      "value": true
+    },
+    {
+      "kind": "free_meter_pool_fit",
+      "pool": "team_monthly_credits",
+      "scope": "free_credit_based_plan",
+      "usage_scope": "all_team_projects_billing_cycle",
+      "usage": {
+        "production_deploys": "2",
+        "non_server_compute_gb_hours": "0",
+        "server_compute_gb_hours": "0",
+        "bandwidth_gb": "5",
+        "web_requests": "50000",
+        "ai_model_usage_usd": "0"
+      },
+      "min_remaining_credits": "60"
+    }
+  ]
+}
