@@ -631,11 +631,60 @@
           "topic": "billing",
           "scope": "Standard credit-based metered service rate schedule; excludes enterprise and legacy accounts",
           "source_url": "https://docs.netlify.com/manage/billing/billing-for-credit-based-plans/how-credits-work/",
-          "locator": "Credits usage for metered billing, rate table",
+          "locator": "Monthly credit allotment (Free hard limit); Credits usage for metered billing, rate table; use-specific metering sections",
           "summary": "Credits are consumed by production deploys (15 per success), ordinary metered compute (10 per GB-hour; Server 3), bandwidth (20 per GB), web traffic (2 per 10,000 requests), and AI inference (180 per USD spent on models). Preview/branch deployment events and forms submissions are uncharged, but distinct runtime metering still applies. Rates are documentary; no capacity or simultaneous workload claim.",
           "evidence": "provider_declaration",
           "observed_at": "2026-12-23",
-          "review_after": "2026-12-30"
+          "review_after": "2026-12-30",
+          "metered_budgets": [
+            {
+              "pool": "team_monthly_credits",
+              "scope": "free_credit_based_plan",
+              "unit": "credit",
+              "capacity": 300,
+              "exhaustion_behavior": "pause_at_capacity",
+              "coverage": "complete_documented_credit_meters",
+              "usage_scope": "all_team_projects_billing_cycle",
+              "rates": [
+                {
+                  "metric": "production_deploys",
+                  "quantity_kind": "count",
+                  "credits_numerator": 15,
+                  "quantity_denominator": 1
+                },
+                {
+                  "metric": "non_server_compute_gb_hours",
+                  "quantity_kind": "decimal",
+                  "credits_numerator": 10,
+                  "quantity_denominator": 1
+                },
+                {
+                  "metric": "server_compute_gb_hours",
+                  "quantity_kind": "decimal",
+                  "credits_numerator": 3,
+                  "quantity_denominator": 1
+                },
+                {
+                  "metric": "bandwidth_gb",
+                  "quantity_kind": "decimal",
+                  "credits_numerator": 20,
+                  "quantity_denominator": 1
+                },
+                {
+                  "metric": "web_requests",
+                  "quantity_kind": "count",
+                  "credits_numerator": 2,
+                  "quantity_denominator": 10000
+                },
+                {
+                  "metric": "ai_model_usage_usd",
+                  "quantity_kind": "decimal",
+                  "credits_numerator": 180,
+                  "quantity_denominator": 1
+                }
+              ]
+            }
+          ]
         }
       ]
     },
