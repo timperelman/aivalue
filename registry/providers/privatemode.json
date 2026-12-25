@@ -23,6 +23,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Confidential computing API overview"
+    },
+    {
+      "id": "review-dec25",
+      "url": "https://docs.privatemode.ai/pricing/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-25",
+      "locator": "Chat completions and prepaid credit expiry"
     }
   ],
   "plans": [
@@ -162,6 +169,15 @@
     }
   ],
   "offers": [],
-  "observations": [],
+  "observations": [
+    {
+      "id": "review-dec25",
+      "source": "review-dec25",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-25",
+      "review_after": "2027-01-01",
+      "summary": "Regular EUR/M input/cache/output: DeepSeek OCR2 .77/.08/1.27; DeepSeek V4.1 Flash .20/.01/.80; GLM5.3 1.55/.15/5.74; GLM5.3 Flash .20/.05/.65; gpt-oss-120b .20/.04/.65. VAT extra; prepaid purchases expire individually after one year; commitment credit expires at term."
+    }
+  ],
   "decision_scope": "inference_candidate"
 }
