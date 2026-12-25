@@ -37,6 +37,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-25",
       "locator": "Sections 2, 3(c), 7–8; December 22 policy"
+    },
+    {
+      "id": "unlimited-dec25",
+      "url": "https://malibu.tech/unlimited/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-25",
+      "locator": "What $29 buys; Standard; Optional Pro; Privacy"
     }
   ],
   "plans": [
@@ -179,6 +186,27 @@
           }
         }
       ]
+    },
+    {
+      "id": "unlimited-1214-monthly",
+      "source": "unlimited-dec25",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-25",
+      "review_after": "2027-01-01",
+      "amount": "29",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Two concurrent streams; 8M weighted units per rolling 24h, weights input .25/cache .005/output and reasoning 1. After allowance queued 200k–400k units/hour, retryable 429, no monthly hard cap or overage. Standard route only; TEE and modified models separately billed. Annual $290. Direct OpenAI/Anthropic/Responses API; 50 hosted searches/day.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1214"
+      ],
+      "metrics": {
+        "concurrency": {
+          "value": 2,
+          "unit": "request"
+        }
+      }
     }
   ],
   "routes": [
@@ -283,6 +311,14 @@
       "observed_at": "2026-12-25",
       "review_after": "2027-01-01",
       "summary": "New policy effective Dec22 for new accounts and Jan5 2027 for existing accounts. Confidential TEE routes declare ZDR and encrypted requests; standard router hosts apply their own retention. Community Apple Silicon is not hardware TEE. Blockchain settlement metadata can remain public indefinitely."
+    },
+    {
+      "id": "unlimited-pro-dec25",
+      "source": "unlimited-dec25",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-25",
+      "review_after": "2027-01-01",
+      "summary": "Regular $99/month Pro adds $300/month nominal Kimi K3.1 Pro allowance, $50/day, adaptive fallback to DeepSeek. Exact Kimi route privacy and tariff basis unresolved; no inferred route link. Standard Unlimited $29 is not TEE. At 30 days 240M full-speed weighted units, not a monthly cap."
     }
   ],
   "decision_scope": "inference_candidate"
