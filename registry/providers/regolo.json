@@ -30,6 +30,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "No storage, logging or reuse of prompts and outputs; certificate claim"
+    },
+    {
+      "id": "review-dec25",
+      "url": "https://regolo.ai/zero-data-retention/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-25",
+      "locator": "European jurisdiction; We Do Not Keep Your Data"
     }
   ],
   "plans": [
@@ -605,6 +612,14 @@
       "observed_at": "2026-12-19",
       "review_after": "2026-12-26",
       "summary": "Core/Boost/Pro/Scale include chat models with daily allowances and model-specific usage multipliers. Subscription fit cannot be established from headline token capacities alone; obtain complete multiplier and quota semantics. Trial 30 days, 1M tokens/day, stricter limits; eligibility unverified."
+    },
+    {
+      "id": "review-dec25",
+      "source": "review-dec25",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-25",
+      "review_after": "2027-01-01",
+      "summary": "Provider declares European processing, in-memory inference, no prompt/output storage, logging or secondary use including training. Independent certification advertised, certificate not independently inspected."
     }
   ],
   "decision_scope": "inference_candidate"
