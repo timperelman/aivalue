@@ -23,6 +23,20 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "Model prices, Compare plans, FAQ 1–10"
+    },
+    {
+      "id": "trust-dec25",
+      "url": "https://silkcompute.com/trust",
+      "kind": "provider_document",
+      "observed_at": "2026-12-25",
+      "locator": "Compliance, Resources, Data and privacy, Subprocessors, FAQ"
+    },
+    {
+      "id": "security-dec25",
+      "url": "https://silkcompute.com/docs/security",
+      "kind": "provider_document",
+      "observed_at": "2026-12-25",
+      "locator": "Data protection; Security assessments"
     }
   ],
   "plans": [
@@ -294,7 +308,7 @@
       "cache": "unknown",
       "automated_use": "unknown",
       "attestation": "unknown",
-      "details": "Listed model API ID with published text tariff. Provider statement only; end-to-end privacy, usage rights, upstream and operational admission not independently verified.",
+      "details": "Listed model API ID with published text tariff. Provider statement only; end-to-end privacy, usage rights, upstream and operational admission not independently verified. See gateway-privacy-dec25: service-level no-storage and no-training declaration; upstream scope unresolved, so route predicates remain unknown.",
       "effective_until": null
     },
     {
@@ -309,7 +323,7 @@
       "cache": "unknown",
       "automated_use": "unknown",
       "attestation": "unknown",
-      "details": "Listed model API ID with published text tariff. Provider statement only; end-to-end privacy, usage rights, upstream and operational admission not independently verified.",
+      "details": "Listed model API ID with published text tariff. Provider statement only; end-to-end privacy, usage rights, upstream and operational admission not independently verified. See gateway-privacy-dec25: service-level no-storage and no-training declaration; upstream scope unresolved, so route predicates remain unknown.",
       "effective_until": null
     },
     {
@@ -324,7 +338,7 @@
       "cache": "unknown",
       "automated_use": "unknown",
       "attestation": "unknown",
-      "details": "Listed model API ID with published text tariff. Provider statement only; end-to-end privacy, usage rights, upstream and operational admission not independently verified.",
+      "details": "Listed model API ID with published text tariff. Provider statement only; end-to-end privacy, usage rights, upstream and operational admission not independently verified. See gateway-privacy-dec25: service-level no-storage and no-training declaration; upstream scope unresolved, so route predicates remain unknown.",
       "effective_until": null
     },
     {
@@ -339,7 +353,7 @@
       "cache": "unknown",
       "automated_use": "unknown",
       "attestation": "unknown",
-      "details": "Listed model API ID with published text tariff. Provider statement only; end-to-end privacy, usage rights, upstream and operational admission not independently verified.",
+      "details": "Listed model API ID with published text tariff. Provider statement only; end-to-end privacy, usage rights, upstream and operational admission not independently verified. See gateway-privacy-dec25: service-level no-storage and no-training declaration; upstream scope unresolved, so route predicates remain unknown.",
       "effective_until": null
     },
     {
@@ -354,7 +368,7 @@
       "cache": "unknown",
       "automated_use": "unknown",
       "attestation": "unknown",
-      "details": "Listed model API ID with published text tariff. Provider statement only; end-to-end privacy, usage rights, upstream and operational admission not independently verified.",
+      "details": "Listed model API ID with published text tariff. Provider statement only; end-to-end privacy, usage rights, upstream and operational admission not independently verified. See gateway-privacy-dec25: service-level no-storage and no-training declaration; upstream scope unresolved, so route predicates remain unknown.",
       "effective_until": null
     },
     {
@@ -369,7 +383,7 @@
       "cache": "unknown",
       "automated_use": "unknown",
       "attestation": "unknown",
-      "details": "Listed model API ID with published text tariff. Provider statement only; end-to-end privacy, usage rights, upstream and operational admission not independently verified.",
+      "details": "Listed model API ID with published text tariff. Provider statement only; end-to-end privacy, usage rights, upstream and operational admission not independently verified. See gateway-privacy-dec25: service-level no-storage and no-training declaration; upstream scope unresolved, so route predicates remain unknown.",
       "effective_until": null
     }
   ],
@@ -390,6 +404,22 @@
       "observed_at": "2026-12-19",
       "review_after": "2026-12-26",
       "summary": "All four annual plans include all listed models via API and chat. Annual USD charges 100/200/500/2000; monthly usage allowances 12/25/70/300 USD expire monthly. Purchased credits minimum USD 5, no expiry; same model rates. Max and Ultra add 5% and 10% purchased credits respectively. Auto top-up can incur additional charges. Model IDs and USD/M input/cache/output: deepseek-v4.1-flash-1214-uncensored 0.24/0.038/0.90; kimi-k3.1-pro-uncensored 2.80/0.28/8; glm-5.3-uncensored 1.50/0.30/3; glm-5.3-flash-uncensored 0.24/0.06/1; qwen4-35b-a3b-uncensored 0.10/0.012/0.30; hy4-uncensored 1.60/0.30/3.20. Privacy, cache writes and operational qualification remain unknown."
+    },
+    {
+      "id": "gateway-privacy-dec25",
+      "source": "trust-dec25",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-25",
+      "review_after": "2027-01-25",
+      "summary": "Silk declares no storage of prompts or outputs and no customer-data training at its service. Billing and request metadata retained. Subprocessors include OVHcloud, Cloudflare, Stripe and unspecified AI inference infrastructure. DPA available on request; upstream route-specific retention, training, cache and attestation remain unresolved."
+    },
+    {
+      "id": "security-assurance-dec25",
+      "source": "security-dec25",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-25",
+      "review_after": "2027-01-25",
+      "summary": "Provider describes encrypted transport and backups, hashed credentials and administrator MFA. SOC 2 Type II, ISO 27001 and CSA STAR Level 1 are in progress, not completed certifications. Security documents available on request."
     }
   ],
   "decision_scope": "inference_candidate"
