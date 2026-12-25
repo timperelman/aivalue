@@ -30,6 +30,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "Published model rates in USD, language models"
+    },
+    {
+      "id": "dpa-dec25",
+      "url": "https://chutes.ai/dpa/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-25",
+      "locator": "Sections 2–3, 6, 10–11 and Annexes II–III"
     }
   ],
   "plans": [
@@ -222,7 +229,7 @@
       "cache": "unknown",
       "automated_use": "unknown",
       "attestation": "provider_claimed",
-      "details": "Client encrypts supported TEE requests, serving enclave decrypts and encrypts response. Exact retention, training, cache and client verification not established.",
+      "details": "Client encrypts supported TEE requests, serving enclave decrypts and encrypts response. Exact retention, training, cache and client verification not established. Published DPA scope and exceptions: dpa-scope-dec25; no blanket route-level ZDR inferred.",
       "effective_until": null
     },
     {
@@ -238,7 +245,7 @@
       "automated_use": "unknown",
       "attestation": "provider_claimed",
       "effective_until": null,
-      "details": "Pricing labels this model TEE; exact client verification and encryption flow remain unverified."
+      "details": "Pricing labels this model TEE; exact client verification and encryption flow remain unverified. Published DPA scope and exceptions: dpa-scope-dec25; no blanket route-level ZDR inferred."
     },
     {
       "id": "gemma-4-31b-heretic-tee",
@@ -253,7 +260,7 @@
       "automated_use": "unknown",
       "attestation": "provider_claimed",
       "effective_until": null,
-      "details": "Pricing labels this model TEE; exact client verification and encryption flow remain unverified."
+      "details": "Pricing labels this model TEE; exact client verification and encryption flow remain unverified. Published DPA scope and exceptions: dpa-scope-dec25; no blanket route-level ZDR inferred."
     },
     {
       "id": "deepseek-v4-1-flash-1214-uncensored-tee",
@@ -268,7 +275,7 @@
       "automated_use": "unknown",
       "attestation": "provider_claimed",
       "effective_until": null,
-      "details": "Pricing labels this model TEE; exact client verification and encryption flow remain unverified."
+      "details": "Pricing labels this model TEE; exact client verification and encryption flow remain unverified. Published DPA scope and exceptions: dpa-scope-dec25; no blanket route-level ZDR inferred."
     },
     {
       "id": "glm-5-3-flash-tee",
@@ -283,7 +290,7 @@
       "automated_use": "unknown",
       "attestation": "provider_claimed",
       "effective_until": null,
-      "details": "Pricing labels this model TEE; exact client verification and encryption flow remain unverified."
+      "details": "Pricing labels this model TEE; exact client verification and encryption flow remain unverified. Published DPA scope and exceptions: dpa-scope-dec25; no blanket route-level ZDR inferred."
     },
     {
       "id": "deepseek-v4-pro-0813",
@@ -298,7 +305,7 @@
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "Pricing labels this model without a TEE label; privacy and execution conditions unverified."
+      "details": "Pricing labels this model without a TEE label; privacy and execution conditions unverified. Published DPA scope and exceptions: dpa-scope-dec25; no blanket route-level ZDR inferred."
     },
     {
       "id": "deepseek-v4-1-flash-1017",
@@ -313,7 +320,7 @@
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "Pricing labels this model without a TEE label; privacy and execution conditions unverified."
+      "details": "Pricing labels this model without a TEE label; privacy and execution conditions unverified. Published DPA scope and exceptions: dpa-scope-dec25; no blanket route-level ZDR inferred."
     },
     {
       "id": "deepseek-v4-1-flash-1214",
@@ -328,7 +335,7 @@
       "automated_use": "unknown",
       "attestation": "provider_claimed",
       "effective_until": null,
-      "details": "Pricing labels this model TEE; exact client verification and encryption flow remain unverified."
+      "details": "Pricing labels this model TEE; exact client verification and encryption flow remain unverified. Published DPA scope and exceptions: dpa-scope-dec25; no blanket route-level ZDR inferred."
     }
   ],
   "offers": [],
@@ -340,6 +347,14 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "summary": "Current pricing page describes prepaid metered credits; subscription availability and exact live model rates unresolved."
+    },
+    {
+      "id": "dpa-scope-dec25",
+      "source": "dpa-dec25",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-25",
+      "review_after": "2027-01-25",
+      "summary": "Published DPA restricts training on covered personal data and distinguishes standard and confidential processing. Upstream retention exceptions and international transfers prevent blanket zero-retention inference. Exact endpoint, upstream, account scope and attestation remain unresolved."
     }
   ],
   "decision_scope": "inference_candidate"
