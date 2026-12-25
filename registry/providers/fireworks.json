@@ -37,6 +37,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Serverless MiniMax M3.1 Flash listing"
+    },
+    {
+      "id": "policy-dec25",
+      "url": "https://fireworks.ai/blog/what-zero-data-retention-means-at-fireworks",
+      "kind": "provider_document",
+      "observed_at": "2026-12-25",
+      "locator": "Inference; Nexus; Customer-managed retention"
     }
   ],
   "plans": [
@@ -84,6 +91,15 @@
     }
   ],
   "offers": [],
-  "observations": [],
+  "observations": [
+    {
+      "id": "policy-scope-dec25",
+      "source": "policy-dec25",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-25",
+      "review_after": "2027-01-01",
+      "summary": "Default inference ZDR with account-isolated hashed prefix/KV cache expiring within 24h. General foundational model training excluded; speculator adaptation controlled by account setting. Responses API storage defaults on; store:false disables it; stored conversations expire after 30 days. Nexus third-party routes follow upstream terms."
+    }
+  ],
   "decision_scope": "inference_candidate"
 }
