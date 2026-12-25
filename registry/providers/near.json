@@ -30,6 +30,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "Attestation, response signatures and gateway binding"
+    },
+    {
+      "id": "review-dec25",
+      "url": "https://docs.near.ai/cloud/private-inference",
+      "kind": "provider_document",
+      "observed_at": "2026-12-25",
+      "locator": "TEE architecture and cryptographic verification"
     }
   ],
   "plans": [
@@ -645,6 +652,14 @@
       "observed_at": "2026-12-19",
       "review_after": "2026-12-26",
       "summary": "Generic TEE lead superseded by model-specific prices. Private TEE and Private 3P TEE are distinct; no client attestation performed."
+    },
+    {
+      "id": "review-dec25",
+      "source": "review-dec25",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-25",
+      "review_after": "2027-01-01",
+      "summary": "Intel TDX or AMD SEV-SNP CPU isolation and NVIDIA confidential GPU isolation; attestation binds runtime and request path, response signatures when available. Provider claims content inaccessible to infrastructure and model operators. Retention/cache/training not independently established."
     }
   ],
   "decision_scope": "inference_candidate"
