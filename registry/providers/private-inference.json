@@ -44,6 +44,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "X-PI-Privacy levels, provider routing and ZDR commitments"
+    },
+    {
+      "id": "review-dec25",
+      "url": "https://docs.privateinference.gg/privacy",
+      "kind": "provider_document",
+      "observed_at": "2026-12-25",
+      "locator": "Who sees what; Standard, ZDR, Private"
     }
   ],
   "plans": [
@@ -2401,6 +2408,14 @@
       "observed_at": "2026-12-19",
       "review_after": "2026-12-26",
       "summary": "All models and available privacy levels in public tariff t2_9283daa1ac06. Long-context thresholds apply to the whole request. Optional extras and dearer fallbacks excluded. No inference or client attestation performed. Supersedes the two unpriced December 15 model aliases with exact API IDs."
+    },
+    {
+      "id": "review-dec25",
+      "source": "review-dec25",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-25",
+      "review_after": "2027-01-01",
+      "summary": "API defaults ZDR, app defaults standard. Gateway and proxies can read standard/ZDR content in transit; gateway declares no database/log storage. ZDR fallback remains within eligible endpoints, web search disabled. Private opt-in encrypts to NEAR enclave with browser verification; provider pin available."
     }
   ],
   "decision_scope": "inference_candidate"
