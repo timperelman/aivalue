@@ -23,6 +23,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "AI Endpoints LLM table, lines 3358–3385; USD per million tokens excluding VAT"
+    },
+    {
+      "id": "review-dec25",
+      "url": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-25",
+      "locator": "AI Endpoints product page"
     }
   ],
   "plans": [
@@ -238,6 +245,14 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "summary": "Serverless inference product advertises zero content retention apart from billing data. Route-specific policy, cache, training and rates need checking."
+    },
+    {
+      "id": "review-dec25",
+      "source": "review-dec25",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-25",
+      "review_after": "2027-01-01",
+      "summary": "Product remains listed; retain prior zero-content-retention lead without refreshing its policy timestamp until exact clause is recovered. Route-specific training/cache unknown."
     }
   ],
   "decision_scope": "inference_candidate"
