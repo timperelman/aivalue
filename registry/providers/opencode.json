@@ -23,6 +23,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Included models, monthly limit, Go and Go Plus columns"
+    },
+    {
+      "id": "policy-dec25",
+      "url": "https://opencode.ai/docs/console/go/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-25",
+      "locator": "Billing cycles; Where can I use it; Enable restricted models"
     }
   ],
   "plans": [
@@ -1425,6 +1432,14 @@
       "evidence": "provider_declaration",
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22"
+    },
+    {
+      "id": "policy-scope-dec25",
+      "source": "policy-dec25",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-25",
+      "review_after": "2027-01-01",
+      "summary": "Regular Go monthly/3/6/12-month charges USD 10/28.50/55.50/108; Plus 40/114/222/432; Teams 20 per member monthly. Monthly quota resets unchanged. Coding traffic must identify client and stable session; decision and embedding requests exempt from session header. Default blocks training-enabled paid endpoints; region controls apply. DeepSeek V4.1 Flash1214/V4 Pro and LongCat 2.5 require Global; Beam Contributor requires training opt-in."
     }
   ],
   "decision_scope": "inference_candidate"
