@@ -16,9 +16,56 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "AI coding product"
+    },
+    {
+      "id": "refresh-dec25",
+      "url": "https://www.nodion.com/en/ai-coding/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-25",
+      "locator": "Pricing, privacy controls, FAQ"
     }
   ],
-  "plans": [],
+  "plans": [
+    {
+      "id": "go",
+      "source": "refresh-dec25",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-25",
+      "review_after": "2027-01-01",
+      "amount": "20",
+      "currency": "EUR",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Excluding VAT; 40 EUR net API usage allowance, shared 5h/week/month windows; optional wallet overflow. Exact route links unresolved.",
+      "route_ids": []
+    },
+    {
+      "id": "pro",
+      "source": "refresh-dec25",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-25",
+      "review_after": "2027-01-01",
+      "amount": "100",
+      "currency": "EUR",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Excluding VAT; 200 EUR net API usage allowance, shared 5h/week/month windows; optional wallet overflow. Exact route links unresolved.",
+      "route_ids": []
+    },
+    {
+      "id": "max",
+      "source": "refresh-dec25",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-25",
+      "review_after": "2027-01-01",
+      "amount": "200",
+      "currency": "EUR",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Excluding VAT; 400 EUR net API usage allowance, shared 5h/week/month windows; optional wallet overflow. Exact route links unresolved.",
+      "route_ids": []
+    }
+  ],
   "routes": [],
   "offers": [],
   "observations": [
@@ -29,6 +76,14 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "summary": "EU inference gateway and coding plans offered; tool billing and exact endpoint terms require verification."
+    },
+    {
+      "id": "refresh-dec25",
+      "source": "refresh-dec25",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-25",
+      "review_after": "2027-01-01",
+      "summary": "Regular individual Go EUR20, Pro EUR100, Max EUR200 monthly excluding VAT; each includes twice monthly price in net API usage. 5h, weekly and monthly caps; optional wallet overflow. EU coding routes, project Require ZDR, training routes blocked by default. Exact model-specific links and cap sizes unresolved."
     }
   ],
   "decision_scope": "inference_candidate"
