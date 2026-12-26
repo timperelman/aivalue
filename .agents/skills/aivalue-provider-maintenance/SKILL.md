@@ -31,3 +31,7 @@ Before any write, confirm actual retrieved source text supports each new value; 
 ChatGPT or Dots with repository access: read this file explicitly via GitHub and execute it. Codex or another compatible skill loader: discover this repository-local skill if supported, otherwise read it explicitly. No account installation, scheduling or background execution is implied.
 
 Example: "Update AIValue now; select the highest-value eligible provider and execute a verified maintenance increment." A named provider narrows scope. An unspecified request does not authorize purchases or a full market sweep.
+
+## Correction of unsupported evidence
+
+If a prior claim cannot be substantiated and its original retrieval receipt is missing, remove it from current decision evidence (Git history preserves it), or explicitly quarantine it outside eligible claims. Do not label a search request as a retrieved document. Compare checkout UI with binding terms: prepaid balance is not necessarily a hard spend cap; inspect automatic refill and negative balances separately. Verify readback at the returned commit SHA and reconcile current main independently.
