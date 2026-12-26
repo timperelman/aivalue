@@ -37,15 +37,43 @@
       "kind": "provider_document",
       "observed_at": "2026-12-25",
       "locator": "European jurisdiction; We Do Not Keep Your Data"
+    },
+    {
+      "id": "dec26-price",
+      "url": "https://regolo.ai/pricing/",
+      "locator": "Subscription table, chat model multipliers, PAYG table",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "dec26-faq",
+      "url": "https://regolo.ai/faq/",
+      "locator": "Pricing, caps, compliance, fallback and SLA",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "dec26-terms",
+      "url": "https://regolo.ai/terms-and-conditions/",
+      "locator": "Sections 4.1–4.3",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "dec26-models",
+      "url": "https://regolo.ai/models/",
+      "locator": "Model catalogue",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
     }
   ],
   "plans": [
     {
       "id": "apertus-70b-payg",
-      "source": "pricing-dec19",
+      "source": "dec26-price",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -67,10 +95,10 @@
     },
     {
       "id": "brick-v1-beta-payg",
-      "source": "pricing-dec19",
+      "source": "dec26-price",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -92,10 +120,10 @@
     },
     {
       "id": "deepseek-v4-1-flash-payg",
-      "source": "pricing-dec19",
+      "source": "dec26-price",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -117,10 +145,10 @@
     },
     {
       "id": "gemma4-31b-payg",
-      "source": "pricing-dec19",
+      "source": "dec26-price",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -167,10 +195,10 @@
     },
     {
       "id": "glm5-3-payg",
-      "source": "pricing-dec19",
+      "source": "dec26-price",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -192,10 +220,10 @@
     },
     {
       "id": "gpt-oss-120b-payg",
-      "source": "pricing-dec19",
+      "source": "dec26-price",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -217,10 +245,10 @@
     },
     {
       "id": "gpt-oss-20b-payg",
-      "source": "pricing-dec19",
+      "source": "dec26-price",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -242,10 +270,10 @@
     },
     {
       "id": "mistral-small-4-119b-payg",
-      "source": "pricing-dec19",
+      "source": "dec26-price",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -267,10 +295,10 @@
     },
     {
       "id": "qwen3-5-122b-payg",
-      "source": "pricing-dec19",
+      "source": "dec26-price",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -292,10 +320,10 @@
     },
     {
       "id": "qwen3-5-9b-payg",
-      "source": "pricing-dec19",
+      "source": "dec26-price",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -317,10 +345,10 @@
     },
     {
       "id": "qwen3-8-27b-payg",
-      "source": "pricing-dec19",
+      "source": "dec26-price",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -339,6 +367,603 @@
           "unit": "EUR/Mtoken"
         }
       }
+    },
+    {
+      "id": "boost",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": "89",
+      "currency": "EUR",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Shared daily weighted allowance 50M; model multipliers apply to total tokens; reset timezone, overflow, cache and rollover unresolved. Excludes VAT.",
+      "route_ids": [
+        "brick-v1-beta",
+        "gpt-oss-20b",
+        "qwen3-5-9b",
+        "gemma4-31b",
+        "gpt-oss-120b",
+        "mistral-small-4-119b",
+        "apertus-70b",
+        "qwen3-8-27b",
+        "deepseek-v4-1-flash",
+        "qwen3-5-122b",
+        "glm5-3"
+      ],
+      "metrics": {
+        "daily_weighted_tokens": {
+          "value": 50000000,
+          "unit": "token",
+          "basis": "regolo_daily_weighted"
+        }
+      },
+      "route_metrics": [
+        {
+          "id": "boost-brick-v1-beta",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "brick-v1-beta",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 0.5,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "boost-gpt-oss-20b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "gpt-oss-20b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 0.5,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "boost-qwen3-5-9b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "qwen3-5-9b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 0.5,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "boost-gemma4-31b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "gemma4-31b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 1,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "boost-gpt-oss-120b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "gpt-oss-120b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 1,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "boost-mistral-small-4-119b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "mistral-small-4-119b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 1,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "boost-apertus-70b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "apertus-70b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 2,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "boost-qwen3-8-27b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "qwen3-8-27b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 2,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "boost-deepseek-v4-1-flash",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "deepseek-v4-1-flash",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 3,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "boost-qwen3-5-122b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "qwen3-5-122b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 3,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "boost-glm5-3",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "glm5-3",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 5,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "pro",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": "169",
+      "currency": "EUR",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Shared daily weighted allowance 100M; model multipliers apply to total tokens; reset timezone, overflow, cache and rollover unresolved. Excludes VAT.",
+      "route_ids": [
+        "brick-v1-beta",
+        "gpt-oss-20b",
+        "qwen3-5-9b",
+        "gemma4-31b",
+        "gpt-oss-120b",
+        "mistral-small-4-119b",
+        "apertus-70b",
+        "qwen3-8-27b",
+        "deepseek-v4-1-flash",
+        "qwen3-5-122b",
+        "glm5-3"
+      ],
+      "metrics": {
+        "daily_weighted_tokens": {
+          "value": 100000000,
+          "unit": "token",
+          "basis": "regolo_daily_weighted"
+        }
+      },
+      "route_metrics": [
+        {
+          "id": "pro-brick-v1-beta",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "brick-v1-beta",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 0.5,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "pro-gpt-oss-20b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "gpt-oss-20b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 0.5,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "pro-qwen3-5-9b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "qwen3-5-9b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 0.5,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "pro-gemma4-31b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "gemma4-31b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 1,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "pro-gpt-oss-120b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "gpt-oss-120b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 1,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "pro-mistral-small-4-119b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "mistral-small-4-119b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 1,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "pro-apertus-70b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "apertus-70b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 2,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "pro-qwen3-8-27b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "qwen3-8-27b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 2,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "pro-deepseek-v4-1-flash",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "deepseek-v4-1-flash",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 3,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "pro-qwen3-5-122b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "qwen3-5-122b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 3,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "pro-glm5-3",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "glm5-3",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 5,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "scale",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": "319",
+      "currency": "EUR",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Shared daily weighted allowance 200M; model multipliers apply to total tokens; reset timezone, overflow, cache and rollover unresolved. Excludes VAT.",
+      "route_ids": [
+        "brick-v1-beta",
+        "gpt-oss-20b",
+        "qwen3-5-9b",
+        "gemma4-31b",
+        "gpt-oss-120b",
+        "mistral-small-4-119b",
+        "apertus-70b",
+        "qwen3-8-27b",
+        "deepseek-v4-1-flash",
+        "qwen3-5-122b",
+        "glm5-3"
+      ],
+      "metrics": {
+        "daily_weighted_tokens": {
+          "value": 200000000,
+          "unit": "token",
+          "basis": "regolo_daily_weighted"
+        }
+      },
+      "route_metrics": [
+        {
+          "id": "scale-brick-v1-beta",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "brick-v1-beta",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 0.5,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "scale-gpt-oss-20b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "gpt-oss-20b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 0.5,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "scale-qwen3-5-9b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "qwen3-5-9b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 0.5,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "scale-gemma4-31b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "gemma4-31b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 1,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "scale-gpt-oss-120b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "gpt-oss-120b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 1,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "scale-mistral-small-4-119b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "mistral-small-4-119b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 1,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "scale-apertus-70b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "apertus-70b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 2,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "scale-qwen3-8-27b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "qwen3-8-27b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 2,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "scale-deepseek-v4-1-flash",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "deepseek-v4-1-flash",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 3,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "scale-qwen3-5-122b",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "qwen3-5-122b",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 3,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        },
+        {
+          "id": "scale-glm5-3",
+          "source": "dec26-price",
+          "evidence": "provider_declaration",
+          "observed_at": "2026-12-26",
+          "review_after": "2027-01-02",
+          "route_id": "glm5-3",
+          "metrics": {
+            "usage_multiplier": {
+              "value": 5,
+              "unit": "ratio",
+              "basis": "regolo_daily_weighted"
+            }
+          }
+        }
+      ]
     }
   ],
   "routes": [
@@ -620,6 +1245,30 @@
       "observed_at": "2026-12-25",
       "review_after": "2027-01-01",
       "summary": "Provider declares European processing, in-memory inference, no prompt/output storage, logging or secondary use including training. Independent certification advertised, certificate not independently inspected."
+    },
+    {
+      "id": "dec26-core",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Core displayed EUR39/month with 70% first-three-month discount; regular fee ambiguous, not inferred. Daily 20M weighted tokens. Trial 1M/day for 30 days once per subscriber, stricter rate limits."
+    },
+    {
+      "id": "dec26-fallback",
+      "source": "dec26-faq",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Default fallback to compatible alternative model when unavailable. Exact disable control and upstream identity unresolved; no route-level privacy refresh. Account and API key daily token caps, key budget reset daily/weekly/monthly advertised. No contractual SLA for standard subscriptions."
+    },
+    {
+      "id": "dec26-contract-conflict",
+      "source": "dec26-terms",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "FAQ says no long-term commitment; terms 4.1–4.3 describe annual PAYG term, automatic renewal and prepaid nonrefundable fees. Resolve before purchase. GLM5.2 absent from current pricing but still listed in model catalogue; old tariff evidence not refreshed."
     }
   ],
   "decision_scope": "inference_candidate"
