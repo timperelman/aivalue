@@ -30,15 +30,36 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "Data Handling: prompts, processing, request metadata and sub-processors"
+    },
+    {
+      "id": "dec26-product",
+      "url": "https://cloud.ionos.com/managed/ai-model-hub",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Fair pricing based on usage, large language models"
+    },
+    {
+      "id": "dec26-training",
+      "url": "https://learn.cloud.ionos.de/foundations/products/AI/ai-model-hub.html",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Quick Facts; Language and Coding Models; Rate Limits"
+    },
+    {
+      "id": "dec26-data",
+      "url": "https://docs.ionos.com/cloud/ai/ai-model-hub/governance-and-compliance/data-handling",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Data collection, usage and storage; data security"
     }
   ],
   "plans": [
     {
       "id": "qwen3-5-9b-payg",
-      "source": "pricing-dec19",
+      "source": "dec26-product",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "USD",
       "period": "usage",
@@ -60,10 +81,10 @@
     },
     {
       "id": "qwen3-8-27b-payg",
-      "source": "pricing-dec19",
+      "source": "dec26-product",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "USD",
       "period": "usage",
@@ -85,10 +106,10 @@
     },
     {
       "id": "qwen3-5-397b-payg",
-      "source": "pricing-dec19",
+      "source": "dec26-product",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "USD",
       "period": "usage",
@@ -110,10 +131,10 @@
     },
     {
       "id": "mistral-small-24b-payg",
-      "source": "pricing-dec19",
+      "source": "dec26-product",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "USD",
       "period": "usage",
@@ -135,10 +156,10 @@
     },
     {
       "id": "gpt-oss-120b-payg",
-      "source": "pricing-dec19",
+      "source": "dec26-product",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "USD",
       "period": "usage",
@@ -160,10 +181,10 @@
     },
     {
       "id": "llama-3-3-70b-payg",
-      "source": "pricing-dec19",
+      "source": "dec26-product",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "USD",
       "period": "usage",
@@ -188,9 +209,9 @@
     {
       "id": "qwen3-5-9b",
       "model": "Qwen3.5-9B",
-      "source": "privacy-dec19",
+      "source": "dec26-data",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
+      "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
       "retention": "declared_zero",
       "training": "prohibited",
@@ -198,7 +219,7 @@
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "AI Model Hub policy states inference in Germany, no persistent prompt/output storage or training; operational metadata retained. Cache behavior and account rights unverified.",
+      "details": "AI Model Hub policy states inference in Germany, no persistent prompt/output storage or training; operational metadata retained. Cache behavior and account rights unverified. Official cloud training catalogue: API ID Qwen/Qwen3.5-9B, context 262000 tokens, reasoning supported, tool calling and streaming supported. Per-model base 5 requests/s, burst 10 requests/s. No exact checkpoint or cache tariff verified.",
       "metrics": {
         "processing_region": {
           "value": "Germany",
@@ -209,9 +230,9 @@
     {
       "id": "qwen3-8-27b",
       "model": "Qwen3.8-27B",
-      "source": "privacy-dec19",
+      "source": "dec26-data",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
+      "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
       "retention": "declared_zero",
       "training": "prohibited",
@@ -219,7 +240,7 @@
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "AI Model Hub policy states inference in Germany, no persistent prompt/output storage or training; operational metadata retained. Cache behavior and account rights unverified.",
+      "details": "AI Model Hub policy states inference in Germany, no persistent prompt/output storage or training; operational metadata retained. Cache behavior and account rights unverified. Official cloud training catalogue: API ID Qwen/Qwen3.8-27B, context 262000 tokens, reasoning supported, tool calling and streaming supported. Per-model base 5 requests/s, burst 10 requests/s. No exact checkpoint or cache tariff verified.",
       "metrics": {
         "processing_region": {
           "value": "Germany",
@@ -230,9 +251,9 @@
     {
       "id": "qwen3-5-397b",
       "model": "Qwen3.5-397B-A17B",
-      "source": "privacy-dec19",
+      "source": "dec26-data",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
+      "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
       "retention": "declared_zero",
       "training": "prohibited",
@@ -240,7 +261,7 @@
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "AI Model Hub policy states inference in Germany, no persistent prompt/output storage or training; operational metadata retained. Cache behavior and account rights unverified.",
+      "details": "AI Model Hub policy states inference in Germany, no persistent prompt/output storage or training; operational metadata retained. Cache behavior and account rights unverified. Official cloud training catalogue: API ID Qwen/Qwen3.5-397B-A17B, context 262000 tokens, reasoning supported, tool calling and streaming supported. Per-model base 5 requests/s, burst 10 requests/s. No exact checkpoint or cache tariff verified.",
       "metrics": {
         "processing_region": {
           "value": "Germany",
@@ -251,9 +272,9 @@
     {
       "id": "mistral-small-24b",
       "model": "Mistral Small 24B Instruct",
-      "source": "privacy-dec19",
+      "source": "dec26-data",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
+      "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
       "retention": "declared_zero",
       "training": "prohibited",
@@ -261,7 +282,7 @@
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "AI Model Hub policy states inference in Germany, no persistent prompt/output storage or training; operational metadata retained. Cache behavior and account rights unverified.",
+      "details": "AI Model Hub policy states inference in Germany, no persistent prompt/output storage or training; operational metadata retained. Cache behavior and account rights unverified. Official cloud training catalogue: API ID mistralai/Mistral-Small-24B-Instruct, context 128000 tokens, reasoning not listed as supported, tool calling and streaming supported. Per-model base 5 requests/s, burst 10 requests/s. No exact checkpoint or cache tariff verified.",
       "metrics": {
         "processing_region": {
           "value": "Germany",
@@ -272,9 +293,9 @@
     {
       "id": "gpt-oss-120b",
       "model": "gpt-oss-120b",
-      "source": "privacy-dec19",
+      "source": "dec26-data",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
+      "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
       "retention": "declared_zero",
       "training": "prohibited",
@@ -282,7 +303,7 @@
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "AI Model Hub policy states inference in Germany, no persistent prompt/output storage or training; operational metadata retained. Cache behavior and account rights unverified.",
+      "details": "AI Model Hub policy states inference in Germany, no persistent prompt/output storage or training; operational metadata retained. Cache behavior and account rights unverified. Official cloud training catalogue: API ID openai/gpt-oss-120b, context 128000 tokens, reasoning supported, tool calling and streaming supported. Per-model base 5 requests/s, burst 10 requests/s. No exact checkpoint or cache tariff verified.",
       "metrics": {
         "processing_region": {
           "value": "Germany",
@@ -293,9 +314,9 @@
     {
       "id": "llama-3-3-70b",
       "model": "Llama 3.3 70B Instruct",
-      "source": "privacy-dec19",
+      "source": "dec26-data",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
+      "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
       "retention": "declared_zero",
       "training": "prohibited",
@@ -303,7 +324,27 @@
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "AI Model Hub policy states inference in Germany, no persistent prompt/output storage or training; operational metadata retained. Cache behavior and account rights unverified.",
+      "details": "AI Model Hub policy states inference in Germany, no persistent prompt/output storage or training; operational metadata retained. Cache behavior and account rights unverified. Official cloud training catalogue: API ID meta-llama/Llama-3.3-70B-Instruct, context 128000 tokens, reasoning not listed as supported, tool calling and streaming supported. Per-model base 5 requests/s, burst 10 requests/s. No exact checkpoint or cache tariff verified.",
+      "metrics": {
+        "processing_region": {
+          "value": "Germany",
+          "unit": "category"
+        }
+      }
+    },
+    {
+      "id": "qwen3-coder-next",
+      "source": "dec26-training",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "Qwen3-Coder-Next 80B",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Official cloud training catalogue lists Qwen/Qwen3-Coder-Next, text, 256000 context, streaming and tool calling, reasoning not supported; stateless German inference policy. No matching public tariff in product table; no linked plan.",
       "metrics": {
         "processing_region": {
           "value": "Germany",
@@ -321,6 +362,30 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "summary": "Managed inference API with token-based metering; model-specific rates, region and privacy remain unresolved."
+    },
+    {
+      "id": "dec26-integration",
+      "source": "dec26-training",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "OpenAI-compatible https://openai.inference.de-txl.ionos.com/v1; chat, responses, embeddings, rerank, images; JWT bearer lifetime 1 hour–365 days, group privilege Access and manage AI Model Hub. API endpoints reachable globally; Berlin processing. Per-model 5 requests/s base, 10 burst, not concurrency or token throughput. Provider training guide states 99.9% monthly endpoint SLA, not model availability; ISO27001 data centers, BSI C5 scope, no third-party subprocessors. Contract itself not independently inspected."
+    },
+    {
+      "id": "dec26-scope",
+      "source": "dec26-data",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Stateless prompt/output disposal and no training; operational logs retained, customer-uploaded vector collections persist in Berlin. Do not extend inference ZDR to stored collections. No TEE, cache pricing/isolation or automation contract established."
+    },
+    {
+      "id": "dec26-other-tariffs",
+      "source": "dec26-product",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "All six existing LLM rates unchanged. LightOnOCR 2 USD .17/.33 per M input/output; embeddings bge-m3 .02/M, Qwen3-VL Embedding-8B .11/M, reranker .045/M; FLUX.2 klein .014 first megapixel, .001 additional and input megapixel. Separate modalities, not chat substitutes."
     }
   ],
   "decision_scope": "inference_candidate"
