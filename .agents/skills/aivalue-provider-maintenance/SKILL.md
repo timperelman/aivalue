@@ -35,3 +35,5 @@ Example: "Update AIValue now; select the highest-value eligible provider and exe
 ## Correction of unsupported evidence
 
 If a prior claim cannot be substantiated and its original retrieval receipt is missing, remove it from current decision evidence (Git history preserves it), or explicitly quarantine it outside eligible claims. Do not label a search request as a retrieved document. Compare checkout UI with binding terms: prepaid balance is not necessarily a hard spend cap; inspect automatic refill and negative balances separately. Verify readback at the returned commit SHA and reconcile current main independently.
+
+When refund policy or API compatibility is decision-critical, retrieve the separate policy and protocol documentation, not just the pricing page. Distinguish text from persisted media, protocol translation from tested client compatibility, and purchase-age refund windows from credit expiry. Record actual retrieved source locators before promotion.
