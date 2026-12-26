@@ -18,6 +18,10 @@ Read root AGENTS.md, README.md, docs/methodology.md and the current schemas/prov
 7. Run native validate, test, generate, check and a relevant actual decision/fields consumer. Inspect generated diff and commit authorized changes to main under AGENTS.md. Use existing scripts/verify-native.sh on the adopted commit with an approved scratch root; it checks tracked generated output before regenerating. Do not claim acceptance from JSON parsing or exact readback alone. Recover exact pinned source through the authorized connector if shell access fails; no hosted CI, spending, inference activation or secret access without approval.
 8. Verify adopted HEAD and changed blobs, report actual changes, sources, test receipts and remaining decision-critical gaps. If native execution is genuinely unavailable, distinguish documentary source commit from incomplete integration, preserve exact pending verification in existing issue #5 when necessary, and continue independent eligible work. Do not silently refresh global snapshot or declare frontier qualification. Stop when requested bounded increment is accepted or valuable authorized work is exhausted.
 
+## Consumer compatibility checks
+
+Read registry/metrics.json before adding metric keys; schema validity alone is insufficient. Check exact native metric names, units, bases and supported mechanisms. Do not refresh a compound claim's date unless every retained material predicate is supported by the new evidence. Split evidence by scope or leave stale predicates unresolved. Check conditional prices and access restrictions explicitly; do not expose a misleading unconditional linked tariff. For broad market discovery or frontier qualification use the sibling aivalue-frontier-discovery skill, then return here for writes and verification.
+
 ## Invocation
 
 ChatGPT or Dots with repository access: read this file explicitly via GitHub and execute it. Codex or another compatible skill loader: discover this repository-local skill if supported, otherwise read it explicitly. No account installation, scheduling or background execution is implied.
