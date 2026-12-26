@@ -44,20 +44,48 @@
       "kind": "provider_document",
       "observed_at": "2026-12-25",
       "locator": "Inference; Nexus; Customer-managed retention"
+    },
+    {
+      "id": "dec26-price",
+      "url": "https://fireworks.ai/pricing",
+      "locator": "Standard, Spot, Flex, Flex Spot and Ultra-fast rate tables",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "dec26-mini",
+      "url": "https://fireworks.ai/models/fireworks/minimax-m3p1-flash",
+      "locator": "Available Serverless rate and model path",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "dec26-catalogue",
+      "url": "https://fireworks.ai/models?modelTypes=Serverless&serverless=true",
+      "locator": "Serverless catalogue",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "dec26-evals",
+      "url": "https://fireworks.ai/blog/open-models-are-rapidly-changing-the-economics-of-building-ai-agents",
+      "locator": "13 SII benchmarks; December 24 article",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
     }
   ],
   "plans": [
     {
       "id": "minimax-m3-1-flash-payg",
-      "source": "rate",
+      "source": "dec26-mini",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-15",
-      "review_after": "2026-12-22",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "USD",
       "period": "usage",
       "mechanism": "payg",
-      "details": "Serverless model; cache rate not established from listing.",
+      "details": "Published serverless rates; cache rate now documented.",
       "route_ids": [
         "minimax-m3-1-flash"
       ],
@@ -68,6 +96,996 @@
         },
         "output_rate": {
           "value": 0.6,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.015,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-standard-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "standard serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1214-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.003,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.6,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-spot-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "spot serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1214-spot"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.075,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.0015,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.3,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017-standard-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "standard serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1017-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.3,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.006,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.2,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017-spot-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "spot serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1017-spot"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.003,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.6,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "glm-5-3-standard-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "standard serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "glm-5-3-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 1.4,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.26,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 4.4,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "glm-5-3-spot-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "spot serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "glm-5-3-spot"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.7,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.13,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 2.2,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "glm-5-3-flash-standard-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "standard serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "glm-5-3-flash-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.03,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.5,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "glm-5-3-flash-spot-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "spot serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "glm-5-3-flash-spot"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.075,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.015,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.25,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "kimi-k3-standard-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "standard serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "kimi-k3-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 3,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.3,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 15,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "kimi-k3-spot-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "spot serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "kimi-k3-spot"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 1.5,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 7.5,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "kimi-k3-1-pro-standard-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "standard serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "kimi-k3-1-pro-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 2,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.2,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 10,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "kimi-k3-1-pro-spot-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "spot serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "kimi-k3-1-pro-spot"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 1,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.1,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 5,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-standard-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "standard serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "deepseek-v4-1-flash-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.3,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.006,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.2,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-spot-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "spot serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "deepseek-v4-1-flash-spot"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.003,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.6,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "hy4-flash-standard-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "standard serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "hy4-flash-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.07,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.003,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.281,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "hy4-flash-spot-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "spot serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "hy4-flash-spot"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.035,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.0015,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.1405,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "inkling-2-mini-standard-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "standard serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "inkling-2-mini-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.015,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.5,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "inkling-2-mini-spot-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "spot serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "inkling-2-mini-spot"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.075,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.0075,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.25,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "muse-spark-open-standard-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "standard serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "muse-spark-open-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 1.25,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 4.25,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "muse-spark-open-spot-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "spot serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "muse-spark-open-spot"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.625,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.075,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 2.125,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "nemotron-3-ultra-standard-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "standard serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "nemotron-3-ultra-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.6,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.12,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 2.4,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "nemotron-3-ultra-spot-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "spot serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "nemotron-3-ultra-spot"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.3,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.06,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.2,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "nemotron-3-5-lightning-30b-a3b-standard-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "standard serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "nemotron-3-5-lightning-30b-a3b-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.05,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.01,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.2,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "nemotron-3-5-lightning-30b-a3b-spot-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "spot serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "nemotron-3-5-lightning-30b-a3b-spot"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.025,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.005,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.1,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "qwen-4-max-standard-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "standard serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "qwen-4-max-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 1.5,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.075,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 4.5,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "qwen-4-max-spot-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "spot serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "qwen-4-max-spot"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.75,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.0375,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 2.25,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "ember-1-standard-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "standard serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "ember-1-standard"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 3,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.3,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 15,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "ember-1-spot-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "spot serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "ember-1-spot"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 1.5,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 7.5,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017-flex-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "flex serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1017-flex"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.003,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.6,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-flex-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "flex serverless; account admission and availability unresolved.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1214-flex"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.075,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.6,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017-flex-spot-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "flex-spot serverless; Tier 3+ or Enterprise, spare capacity; account admission and availability unresolved.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1017-flex-spot"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.075,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.0015,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.3,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-flex-spot-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "flex-spot serverless; Tier 3+ or Enterprise, spare capacity; account admission and availability unresolved.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1214-flex-spot"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.0375,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.3,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "glm-5-3-flex-spot-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "flex-spot serverless; Tier 3+ or Enterprise, spare capacity; account admission and availability unresolved.",
+      "route_ids": [
+        "glm-5-3-flex-spot"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.35,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.065,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.1,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "glm-5-3-flash-flex-spot-payg",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "flex-spot serverless; Tier 3+ or Enterprise, spare capacity; account admission and availability unresolved.",
+      "route_ids": [
+        "glm-5-3-flash-flex-spot"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.0375,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.0075,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.125,
           "unit": "USD/Mtoken"
         }
       }
@@ -88,6 +1106,482 @@
       "attestation": "unknown",
       "details": "Default serverless inference ZDR with account-only hashed prefix/KV cache up to 24h; cache persistence unspecified. Opt-in stored conversations and third-party routes excluded. No shared-model training by default.",
       "effective_until": null
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-standard",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "deepseek-v4-1-flash-1214",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published standard serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-spot",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "deepseek-v4-1-flash-1214",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published spot serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017-standard",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "deepseek-v4-1-flash-1017",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published standard serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017-spot",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "deepseek-v4-1-flash-1017",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published spot serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "glm-5-3-standard",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "glm-5-3",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published standard serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "glm-5-3-spot",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "glm-5-3",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published spot serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "glm-5-3-flash-standard",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "glm-5-3-flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published standard serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "glm-5-3-flash-spot",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "glm-5-3-flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published spot serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "kimi-k3-standard",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "kimi-k3",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published standard serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "kimi-k3-spot",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "kimi-k3",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published spot serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "kimi-k3-1-pro-standard",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "kimi-k3-1-pro",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published standard serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "kimi-k3-1-pro-spot",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "kimi-k3-1-pro",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published spot serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "deepseek-v4-1-flash-standard",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "deepseek-v4-1-flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published standard serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "deepseek-v4-1-flash-spot",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "deepseek-v4-1-flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published spot serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "hy4-flash-standard",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "hy4-flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published standard serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "hy4-flash-spot",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "hy4-flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published spot serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "inkling-2-mini-standard",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "inkling-2-mini",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published standard serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "inkling-2-mini-spot",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "inkling-2-mini",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published spot serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "muse-spark-open-standard",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "muse-spark-open",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published standard serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "muse-spark-open-spot",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "muse-spark-open",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published spot serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "nemotron-3-ultra-standard",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "nemotron-3-ultra",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published standard serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "nemotron-3-ultra-spot",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "nemotron-3-ultra",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published spot serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "nemotron-3-5-lightning-30b-a3b-standard",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "nemotron-3-5-lightning-30b-a3b",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published standard serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "nemotron-3-5-lightning-30b-a3b-spot",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "nemotron-3-5-lightning-30b-a3b",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published spot serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "qwen-4-max-standard",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "qwen-4-max",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published standard serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "qwen-4-max-spot",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "qwen-4-max",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published spot serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "ember-1-standard",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "ember-1",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published standard serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "ember-1-spot",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "ember-1",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published spot serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017-flex",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "deepseek-v4-1-flash-1017",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published flex serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-flex",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "deepseek-v4-1-flash-1214",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published flex serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017-flex-spot",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "deepseek-v4-1-flash-1017",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published flex-spot serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-flex-spot",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "deepseek-v4-1-flash-1214",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published flex-spot serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "glm-5-3-flex-spot",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "glm-5-3",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published flex-spot serving tier; exact endpoint and tier-specific privacy not independently established."
+    },
+    {
+      "id": "glm-5-3-flash-flex-spot",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "glm-5-3-flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Published flex-spot serving tier; exact endpoint and tier-specific privacy not independently established."
     }
   ],
   "offers": [],
@@ -99,6 +1593,22 @@
       "observed_at": "2026-12-25",
       "review_after": "2027-01-01",
       "summary": "Default inference ZDR with account-isolated hashed prefix/KV cache expiring within 24h. General foundational model training excluded; speculator adaptation controlled by account setting. Responses API storage defaults on; store:false disables it; stored conversations expire after 30 days. Nexus third-party routes follow upstream terms."
+    },
+    {
+      "id": "dec26-eval-lead",
+      "source": "dec26-evals",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Provider reports 13 Specialized Intelligence Index benchmarks and thousands of runs comparing DeepSeek 1017 and 1214; reports up to 98% lower cost than frontier models on some tasks. Recover matched task receipts, effort, harness and denominators before using in frontier."
+    },
+    {
+      "id": "dec26-tier-boundary",
+      "source": "dec26-price",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Flex Spot Tier 3+ and Enterprise, spare capacity for delay-tolerant work. Standard/Spot/Flex/Flex Spot distinct routes; no privacy inheritance. Ultra-fast preview and specialized LoRA rates excluded from this increment. No write fee advertised. Prepaid credits; no commitment for serverless."
     }
   ],
   "decision_scope": "inference_candidate"
