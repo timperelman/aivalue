@@ -37,15 +37,43 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "Free tier allocation, billing units and batch discounts"
+    },
+    {
+      "id": "pricing-dec26",
+      "url": "https://www.scaleway.com/en/pricing/model-as-a-service/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Serverless Paris table lines 274–306; dedicated 309–327"
+    },
+    {
+      "id": "privacy-dec26",
+      "url": "https://www.scaleway.com/en/docs/generative-apis/security/data-privacy/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Sections 2–6"
+    },
+    {
+      "id": "faq-dec26",
+      "url": "https://www.scaleway.com/en/docs/generative-apis/faq/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Batch processing, pricing and billing, specifications"
+    },
+    {
+      "id": "security-dec26",
+      "url": "https://www.scaleway.com/en/docs/generative-apis/security/security-and-reliability/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Batch durability and data protection"
     }
   ],
   "plans": [
     {
       "id": "glm-5-3-payg",
-      "source": "pricing-dec19",
+      "source": "pricing-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -96,10 +124,10 @@
     },
     {
       "id": "qwen3-8-27b-payg",
-      "source": "pricing-dec19",
+      "source": "pricing-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -125,10 +153,10 @@
     },
     {
       "id": "gemma-4-26b-payg",
-      "source": "pricing-dec19",
+      "source": "pricing-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -150,10 +178,10 @@
     },
     {
       "id": "mistral-medium-3-5-128b-payg",
-      "source": "pricing-dec19",
+      "source": "pricing-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -175,10 +203,10 @@
     },
     {
       "id": "llama-3-3-70b-payg",
-      "source": "pricing-dec19",
+      "source": "pricing-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -200,10 +228,10 @@
     },
     {
       "id": "qwen3-235b-payg",
-      "source": "pricing-dec19",
+      "source": "pricing-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -225,10 +253,10 @@
     },
     {
       "id": "qwen3-6-35b-payg",
-      "source": "pricing-dec19",
+      "source": "pricing-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -250,10 +278,10 @@
     },
     {
       "id": "qwen3-5-397b-payg",
-      "source": "pricing-dec19",
+      "source": "pricing-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -275,10 +303,10 @@
     },
     {
       "id": "mistral-small-3-2-24b-payg",
-      "source": "pricing-dec19",
+      "source": "pricing-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -300,10 +328,10 @@
     },
     {
       "id": "gpt-oss-120b-payg",
-      "source": "pricing-dec19",
+      "source": "pricing-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -325,10 +353,10 @@
     },
     {
       "id": "deepseek-v4-flash-0731-payg",
-      "source": "pricing-dec19",
+      "source": "pricing-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -351,23 +379,52 @@
           "unit": "EUR/Mtoken"
         }
       }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-payg",
+      "source": "pricing-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "EUR",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Serverless Paris list prices before tax. Free tier and batch discount excluded from standard rates.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1214"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.6,
+          "unit": "EUR/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.8,
+          "unit": "EUR/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.12,
+          "unit": "EUR/Mtoken"
+        }
+      }
     }
   ],
   "routes": [
     {
       "id": "glm-5-3",
       "model": "glm-5.3",
-      "source": "privacy-dec19",
+      "source": "privacy-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "retention": "declared_zero",
       "training": "prohibited",
       "cache": "volatile_kv",
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified. Cache automatic and cannot be disabled; anonymized usage data retained up to six months. Default ZDR is not unconditional; batch excluded.",
       "metrics": {
         "processing_region": {
           "value": "France",
@@ -399,17 +456,17 @@
     {
       "id": "qwen3-8-27b",
       "model": "qwen3.8-27b",
-      "source": "privacy-dec19",
+      "source": "privacy-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "retention": "declared_zero",
       "training": "prohibited",
       "cache": "volatile_kv",
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified. Cache automatic and cannot be disabled; anonymized usage data retained up to six months. Default ZDR is not unconditional; batch excluded.",
       "metrics": {
         "processing_region": {
           "value": "France",
@@ -420,17 +477,17 @@
     {
       "id": "gemma-4-26b",
       "model": "gemma-4-26b-a4b-it",
-      "source": "privacy-dec19",
+      "source": "privacy-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "retention": "declared_zero",
       "training": "prohibited",
       "cache": "volatile_kv",
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified. Cache automatic and cannot be disabled; anonymized usage data retained up to six months. Default ZDR is not unconditional; batch excluded.",
       "metrics": {
         "processing_region": {
           "value": "France",
@@ -441,17 +498,17 @@
     {
       "id": "mistral-medium-3-5-128b",
       "model": "mistral-medium-3.5-128b",
-      "source": "privacy-dec19",
+      "source": "privacy-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "retention": "declared_zero",
       "training": "prohibited",
       "cache": "volatile_kv",
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified. Cache automatic and cannot be disabled; anonymized usage data retained up to six months. Default ZDR is not unconditional; batch excluded.",
       "metrics": {
         "processing_region": {
           "value": "France",
@@ -462,17 +519,17 @@
     {
       "id": "llama-3-3-70b",
       "model": "llama-3.3-70b-instruct",
-      "source": "privacy-dec19",
+      "source": "privacy-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "retention": "declared_zero",
       "training": "prohibited",
       "cache": "volatile_kv",
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified. Cache automatic and cannot be disabled; anonymized usage data retained up to six months. Default ZDR is not unconditional; batch excluded.",
       "metrics": {
         "processing_region": {
           "value": "France",
@@ -483,17 +540,17 @@
     {
       "id": "qwen3-235b",
       "model": "qwen3-235b-a22b-instruct-2507",
-      "source": "privacy-dec19",
+      "source": "privacy-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "retention": "declared_zero",
       "training": "prohibited",
       "cache": "volatile_kv",
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified. Cache automatic and cannot be disabled; anonymized usage data retained up to six months. Default ZDR is not unconditional; batch excluded.",
       "metrics": {
         "processing_region": {
           "value": "France",
@@ -504,17 +561,17 @@
     {
       "id": "qwen3-6-35b",
       "model": "qwen3.6-35b-a3b",
-      "source": "privacy-dec19",
+      "source": "privacy-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "retention": "declared_zero",
       "training": "prohibited",
       "cache": "volatile_kv",
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified. Cache automatic and cannot be disabled; anonymized usage data retained up to six months. Default ZDR is not unconditional; batch excluded.",
       "metrics": {
         "processing_region": {
           "value": "France",
@@ -525,17 +582,17 @@
     {
       "id": "qwen3-5-397b",
       "model": "qwen3.5-397b-a17b",
-      "source": "privacy-dec19",
+      "source": "privacy-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "retention": "declared_zero",
       "training": "prohibited",
       "cache": "volatile_kv",
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified. Cache automatic and cannot be disabled; anonymized usage data retained up to six months. Default ZDR is not unconditional; batch excluded.",
       "metrics": {
         "processing_region": {
           "value": "France",
@@ -546,17 +603,17 @@
     {
       "id": "mistral-small-3-2-24b",
       "model": "mistral-small-3.2-24b-instruct-2506",
-      "source": "privacy-dec19",
+      "source": "privacy-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "retention": "declared_zero",
       "training": "prohibited",
       "cache": "volatile_kv",
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified. Cache automatic and cannot be disabled; anonymized usage data retained up to six months. Default ZDR is not unconditional; batch excluded.",
       "metrics": {
         "processing_region": {
           "value": "France",
@@ -567,17 +624,17 @@
     {
       "id": "gpt-oss-120b",
       "model": "gpt-oss-120b",
-      "source": "privacy-dec19",
+      "source": "privacy-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "retention": "declared_zero",
       "training": "prohibited",
       "cache": "volatile_kv",
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified. Cache automatic and cannot be disabled; anonymized usage data retained up to six months. Default ZDR is not unconditional; batch excluded.",
       "metrics": {
         "processing_region": {
           "value": "France",
@@ -588,17 +645,38 @@
     {
       "id": "deepseek-v4-flash-0731",
       "model": "deepseek-v4-flash-0731",
-      "source": "privacy-dec19",
+      "source": "privacy-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "retention": "declared_zero",
       "training": "prohibited",
       "cache": "volatile_kv",
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified.",
+      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified. Cache automatic and cannot be disabled; anonymized usage data retained up to six months. Default ZDR is not unconditional; batch excluded.",
+      "metrics": {
+        "processing_region": {
+          "value": "France",
+          "unit": "category"
+        }
+      }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214",
+      "model": "deepseek-v4.1-flash-1214",
+      "source": "privacy-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "volatile_kv",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Default ZDR; serverless misuse or abnormal errors may cause temporary request storage for up to two weeks. Volatile per-project KV cache; no training. Automation rights unverified. Current pricing lists 1214; 1017 no longer listed, actual retirement date unknown. Cache automatic and cannot be disabled; batch excluded.",
       "metrics": {
         "processing_region": {
           "value": "France",
@@ -624,6 +702,30 @@
       "observed_at": "2026-12-19",
       "review_after": "2026-12-26",
       "summary": "Free tier covers first million tokens, allocated to most expensive tokens first and proportionally across projects. Batch API advertises 50% discount. Standard rates exclude both."
+    },
+    {
+      "id": "dec26-revision",
+      "source": "pricing-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Current pricing lists 1214 in place of 1017 at unchanged EUR .60/.12/1.80 per million input/cache/output. Other eleven chat tariffs unchanged. Prior 1017 records retained with expired review, not asserted discontinued."
+    },
+    {
+      "id": "dec26-batch",
+      "source": "faq-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Batch discount 50% per pricing page; asynchronous input/output files in Object Storage, 24h processing deadline, unfinished requests canceled without billing. Security documentation states input retained during processing and output durability follows target storage. Not synchronous ZDR; no linked batch tariff until exact supported model and storage costs established."
+    },
+    {
+      "id": "dec26-privacy",
+      "source": "privacy-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Default synchronous ZDR with full HTTP content retention exception up to two weeks for abnormal errors or misuse. Automatic project-isolated ephemeral KV cannot be disabled; anonymized usage retained up to six months. No model training or access by model creators. Dedicated deployment exempt from stated temporary request retention exception; no TEE claim."
     }
   ],
   "decision_scope": "inference_candidate"
