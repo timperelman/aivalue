@@ -16,10 +16,281 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "AI Model Serving product navigation"
+    },
+    {
+      "id": "dec26-pricing",
+      "url": "https://stackit.com/en/products/data-ai/stackit-ai-model-serving",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "EU01 price table"
+    },
+    {
+      "id": "dec26-models",
+      "url": "https://docs.stackit.cloud/products/data-and-ai/ai-model-serving/basics/available-shared-models/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Supported shared text models, updated Dec 14"
+    },
+    {
+      "id": "dec26-certificate",
+      "url": "https://stackit.com/en/asset/download/61500/file/Service_Certificate_STACKIT_AI_Model_Serving_1-4.pdf?version=10",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Version 1.4 valid Nov 6, pages 3–4"
+    },
+    {
+      "id": "dec26-faq",
+      "url": "https://docs.stackit.cloud/products/data-and-ai/ai-model-serving/faq/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Where does my data go?"
+    },
+    {
+      "id": "dec26-release",
+      "url": "https://docs.stackit.cloud/products/data-and-ai/ai-model-serving/release-notes/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Sep 8, Dec 1 and Dec 7 releases"
     }
   ],
-  "plans": [],
-  "routes": [],
+  "plans": [
+    {
+      "id": "payg-gpt-oss-20b",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "EUR",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "EU01 shared chat token list rates, net taxes extra; no separate cache rate established.",
+      "route_ids": [
+        "gpt-oss-20b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "EUR/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.25,
+          "unit": "EUR/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-gpt-oss-120b",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "EUR",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "EU01 shared chat token list rates, net taxes extra; no separate cache rate established.",
+      "route_ids": [
+        "gpt-oss-120b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.45,
+          "unit": "EUR/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.65,
+          "unit": "EUR/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-gemma-4-31b",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "EUR",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "EU01 shared chat token list rates, net taxes extra; no separate cache rate established.",
+      "route_ids": [
+        "gemma-4-31b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.45,
+          "unit": "EUR/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.65,
+          "unit": "EUR/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-qwen38-27b",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "EUR",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "EU01 shared chat token list rates, net taxes extra; no separate cache rate established.",
+      "route_ids": [
+        "qwen38-27b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.45,
+          "unit": "EUR/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.65,
+          "unit": "EUR/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-llama33-70b-fp8",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "EUR",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "EU01 shared chat token list rates, net taxes extra; no separate cache rate established.",
+      "route_ids": [
+        "llama33-70b-fp8"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.45,
+          "unit": "EUR/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.65,
+          "unit": "EUR/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-qwen3-vl-235b-fp8",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "EUR",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "EU01 shared chat token list rates, net taxes extra; no separate cache rate established.",
+      "route_ids": [
+        "qwen3-vl-235b-fp8"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 1.5,
+          "unit": "EUR/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.75,
+          "unit": "EUR/Mtoken"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "gpt-oss-20b",
+      "source": "dec26-models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "GPT-OSS 20B",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Supported shared chat model EU01; service certificate v1.4 pp3–4 limits customer data collection to billing data; FAQ declares no request storage or training. No cache isolation, TEE, exact weight revision or contractual automation clearance established. Generation watermarking enforced."
+    },
+    {
+      "id": "gpt-oss-120b",
+      "source": "dec26-models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "GPT-OSS 120B",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Supported shared chat model EU01; service certificate v1.4 pp3–4 limits customer data collection to billing data; FAQ declares no request storage or training. No cache isolation, TEE, exact weight revision or contractual automation clearance established. Generation watermarking enforced."
+    },
+    {
+      "id": "gemma-4-31b",
+      "source": "dec26-models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "Gemma 4 31B",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Supported shared chat model EU01; service certificate v1.4 pp3–4 limits customer data collection to billing data; FAQ declares no request storage or training. No cache isolation, TEE, exact weight revision or contractual automation clearance established. Generation watermarking enforced."
+    },
+    {
+      "id": "qwen38-27b",
+      "source": "dec26-models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "Qwen/Qwen3.8-27B",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Supported shared chat model EU01; service certificate v1.4 pp3–4 limits customer data collection to billing data; FAQ declares no request storage or training. No cache isolation, TEE, exact weight revision or contractual automation clearance established. Generation watermarking enforced."
+    },
+    {
+      "id": "llama33-70b-fp8",
+      "source": "dec26-models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "Llama 3.3 70B Instruct FP8",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Supported shared chat model EU01; service certificate v1.4 pp3–4 limits customer data collection to billing data; FAQ declares no request storage or training. No cache isolation, TEE, exact weight revision or contractual automation clearance established. Generation watermarking enforced."
+    },
+    {
+      "id": "qwen3-vl-235b-fp8",
+      "source": "dec26-models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "Qwen/Qwen3-VL-235B-A22B-Instruct-FP8",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Supported shared chat model EU01; service certificate v1.4 pp3–4 limits customer data collection to billing data; FAQ declares no request storage or training. No cache isolation, TEE, exact weight revision or contractual automation clearance established. Generation watermarking enforced."
+    }
+  ],
   "offers": [],
   "observations": [
     {
@@ -29,6 +300,30 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "summary": "Managed AI Model Serving listed in cloud product catalogue. Endpoint-specific terms and price unresolved."
+    },
+    {
+      "id": "dec26-contract",
+      "source": "dec26-certificate",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Service certificate v1.4 effective Nov 6: shared OpenAI-compatible API, billing-relevant data only, no request backups, monthly API availability 99.5% excluding previews; individual model availability best effort. Model licenses apply; GPU service certificate also applies. Six-month termination notice or three months for direct successor; previews may change without notice."
+    },
+    {
+      "id": "dec26-catalogue",
+      "source": "dec26-release",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Pricing still lists Qwen3.6 27B, migration deadline Dec 8; current supported catalogue lists Qwen3.8 27B. Kolibri renamed Bienenelfe 1.1 public preview Dec 7, old name usable until Dec 11; do not create duplicate or assume preview tariff. All shared chat models watermark generation from Dec 1."
+    },
+    {
+      "id": "dec26-api",
+      "source": "dec26-models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Base URL https://api.openai-compat.model-serving.eu01.onstackit.cloud/v1. Qwen3-VL 235B FP8: 200K context, 16384 max generation, 350000 TPM, 30 RPM; Llama 3.3 70B FP8: 128K context, 4096 max generation, 200000 TPM, 80 RPM. Embeddings E5 Mistral 7B EUR .02/M input and Qwen3 VL Embedding 8B EUR .08/M input listed separately, not chat substitutes. No live API test."
     }
   ],
   "decision_scope": "inference_candidate"
