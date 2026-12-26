@@ -13,3 +13,5 @@ Read AGENTS.md, docs/decision.md, registry/metrics.json and relevant quota/portf
 - Verify arithmetic against stored evidence, boundary cases at exact cap and above cap, and missing component cases. Reuse existing tests and native consumer; do not create a parallel calculator unless a material missing capability is authorized.
 
 For key-bound prepaid balances, inspect transferability, credential replacement cost, lost-key recovery, ordinary refund conditions and shutdown refunds separately. Do not assume unused balance remains usable after rotation or treat a conditional refund as cash.
+
+Check payment-dispute suspension separately from balance expiry and refund eligibility. A positive balance is not necessarily accessible during a dispute. Cite the actual refund-policy section; do not infer uninterrupted service from nonexpiring credits.
