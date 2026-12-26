@@ -118,6 +118,14 @@
       "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
       "summary": "Advertised direct-host USD/M uncached input/cache read/output: GLM 5.3 Flash modified .11/.045/.45; DeepSeek V4.1 Flash 1214 modified .33/.015/1.32; Qwen 3.8 27B modified .25/.04/1.20. Exact host pinning and fallback price bounds not established; no unconditional linked tariff. Qwen 1M context and 248–303 output tokens/s provider reported, not independently measured. Minimum prepaid key $5 per FAQ."
+    },
+    {
+      "id": "key-switching-cost",
+      "source": "terms-dec23",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Terms sections 2, 3 and 10, directly inspected December 26: compromised key replacement requires purchasing credit for a new key; balances cannot transfer. Unused credits refunded on provider shutdown other than breach. Refund policy separately governs ordinary refunds. Do not assume existing balance survives credential rotation."
     }
   ],
   "decision_scope": "inference_candidate"
