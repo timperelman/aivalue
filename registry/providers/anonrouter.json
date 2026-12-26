@@ -1,0 +1,122 @@
+{
+  "schema_version": "1.0.0",
+  "id": "anonrouter",
+  "name": "AnonRouter",
+  "website": "https://anonrouter.ai/",
+  "category": "aggregator",
+  "discovery": {
+    "date": "2026-12-26",
+    "status": "unverified_lead",
+    "summary": "Public inference router; route-level qualification pending."
+  },
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://anonrouter.ai/pricing",
+      "locator": "Subscription cards and service fee FAQ",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "home",
+      "url": "https://anonrouter.ai/",
+      "locator": "Pricing FAQ and account options",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "api",
+      "url": "https://docs.anonrouter.ai/api-reference",
+      "locator": "Inference endpoint table and control/API origins",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    }
+  ],
+  "plans": [
+    {
+      "id": "free",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": "0",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Free routes require verified email or credited purchase."
+    },
+    {
+      "id": "chat",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": "8",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Paid catalogue and private routes; exact allowance not established."
+    },
+    {
+      "id": "plus",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": "20",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "USD20 monthly usage allowance; no rollover."
+    },
+    {
+      "id": "max",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": "100",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "USD100 monthly usage allowance; no rollover."
+    }
+  ],
+  "routes": [],
+  "offers": [],
+  "observations": [
+    {
+      "id": "purchase-fee",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Regular credit purchase fee 8%, minimum USD1; launch promotion 5%, minimum USD0.75. Separate from model rates."
+    },
+    {
+      "id": "payg",
+      "source": "home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "No subscription required for PAYG; individual credit purchases start at USD5."
+    },
+    {
+      "id": "privacy",
+      "source": "home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Gateway declares no prompt or response storage; usage metadata retained. Upstream retention and attestation must be qualified per route."
+    },
+    {
+      "id": "protocol",
+      "source": "api",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Documented Chat Completions, stateless Responses and Messages endpoints; distinct control and inference origins for ticketed requests. Client compatibility not tested."
+    }
+  ],
+  "decision_scope": "inference_candidate"
+}
