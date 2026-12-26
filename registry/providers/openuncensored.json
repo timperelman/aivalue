@@ -37,6 +37,27 @@
       "kind": "provider_document",
       "observed_at": "2026-12-26",
       "locator": "GPU infrastructure comparison and direct serving discussion"
+    },
+    {
+      "id": "refund-nov6",
+      "url": "https://openuncensored.com/refunds",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "November 6 policy sections 1–3"
+    },
+    {
+      "id": "docs-dec26",
+      "url": "https://openuncensored.com/docs",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Responses API, Anthropic Messages API, catalogue, credits and routing notes"
+    },
+    {
+      "id": "checkout-card-dec26",
+      "url": "https://openuncensored.com/credits",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Checkout payment methods and crypto minimum"
     }
   ],
   "plans": [
@@ -50,7 +71,7 @@
       "currency": "USD",
       "period": "usage",
       "mechanism": "payg",
-      "details": "USD prepaid balance; no purchase fee per December 23 terms; tax where required. Checkout custom card amount USD5–1000, optional automatic refill displayed; crypto minimum not established. Refund policy governs ordinary refunds; expiry and refund window require separate confirmation."
+      "details": "USD prepaid, no subscription or purchase fee; tax where required. Card custom USD5–1000; crypto minimum USD15 advertised on checkout. Optional automatic refill limits unknown. Nonexpiring credits; unused purchase balance refundable within 14 days per refund policy."
     }
   ],
   "routes": [],
@@ -119,6 +140,30 @@
       "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
       "summary": "Checkout displays USD5–1000 custom amount and optional automatic refill; trigger and cap not established. Stripe card and wallet payments; no crypto minimum confirmed. Terms permit slight negative balance, so prepaid balance is not a strict spend cap."
+    },
+    {
+      "id": "refund-policy",
+      "source": "refund-nov6",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Oldest purchase spent first; unused credits refundable within 14 days to original payment method, typically 5–10 business days. Older credits nonrefundable but do not expire. Qualifying failed requests credited back regardless of purchase age."
+    },
+    {
+      "id": "api-compatibility",
+      "source": "docs-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Documented Chat Completions, Responses and Anthropic Messages translations with streaming and client tools; hosted tools ignored. Responses stateless, previous_response_id and store unsupported. Actual client compatibility untested. Video outputs retained seven days; do not extend text non-retention to media."
+    },
+    {
+      "id": "crypto-minimum",
+      "source": "checkout-card-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Checkout advertises USD15 minimum cryptocurrency payment; no crypto transaction executed."
     }
   ],
   "decision_scope": "inference_candidate"
