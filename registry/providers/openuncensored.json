@@ -30,6 +30,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-26",
       "locator": "Updated December 23, 2026; sections 2–10"
+    },
+    {
+      "id": "terms-www-nov1",
+      "url": "https://www.openuncensored.com/terms",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "November 1 version, section 3: 5.5% markup; search index copy"
     }
   ],
   "plans": [
@@ -88,6 +95,14 @@
       "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
       "summary": "Sections 5, 7–10: adults only, lawful use, prohibited abuse, suspension/revocation; evaluation previews placeholders, no availability warranty, liability generally capped at preceding three months payments. Automation-specific rights unresolved."
+    },
+    {
+      "id": "hostname-version-conflict",
+      "source": "terms-www-nov1",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Retrieved indexed www terms dated November 1 specify 5.5% markup; non-www terms dated December 23 section 3 and current homepage specify zero markup. Older indexed version is historical evidence, not proof of current www behavior. Confirm checkout and applicable contract before purchase; no unconditional effective tariff inferred."
     }
   ],
   "decision_scope": "inference_candidate"
