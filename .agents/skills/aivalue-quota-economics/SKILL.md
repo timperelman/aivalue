@@ -15,3 +15,5 @@ Read AGENTS.md, docs/decision.md, registry/metrics.json and relevant quota/portf
 For key-bound prepaid balances, inspect transferability, credential replacement cost, lost-key recovery, ordinary refund conditions and shutdown refunds separately. Do not assume unused balance remains usable after rotation or treat a conditional refund as cash.
 
 Check payment-dispute suspension separately from balance expiry and refund eligibility. A positive balance is not necessarily accessible during a dispute. Cite the actual refund-policy section; do not infer uninterrupted service from nonexpiring credits.
+
+For context-dependent tariffs, identify the threshold input definition and whether the higher rate applies to the whole request or only excess tokens. Preserve separate cache-write durations and account-shared free daily allowances. Test exactly at and immediately above the threshold; aggregate monthly token counts alone cannot determine per-request tier costs. Keep conditional launch rates outside unconditional regular-price decisions when the native consumer cannot express these predicates.
