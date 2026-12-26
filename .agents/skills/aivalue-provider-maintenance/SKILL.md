@@ -22,6 +22,10 @@ Read root AGENTS.md, README.md, docs/methodology.md and the current schemas/prov
 
 Read registry/metrics.json before adding metric keys; schema validity alone is insufficient. Check exact native metric names, units, bases and supported mechanisms. Do not refresh a compound claim's date unless every retained material predicate is supported by the new evidence. Split evidence by scope or leave stale predicates unresolved. Check conditional prices and access restrictions explicitly; do not expose a misleading unconditional linked tariff. For broad market discovery or frontier qualification use the sibling aivalue-frontier-discovery skill, then return here for writes and verification.
 
+## Evidence and integration stop checks
+
+Before any write, confirm actual retrieved source text supports each new value; a search query, remembered snippet or URL alone is not retrieval. If only a billing policy is established, record it without inventing a linked tariff. For subscription or prepaid economics use the sibling aivalue-quota-economics skill. Do not add unregistered metric keys; preserve unsupported quantities in sourced observations until native support is implemented. When previous source-only commits left generated views stale, prioritize restoring native integration rather than indefinitely accumulating refreshes.
+
 ## Invocation
 
 ChatGPT or Dots with repository access: read this file explicitly via GitHub and execute it. Codex or another compatible skill loader: discover this repository-local skill if supported, otherwise read it explicitly. No account installation, scheduling or background execution is implied.
