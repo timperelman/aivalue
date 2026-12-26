@@ -23,22 +23,202 @@
       "kind": "provider_document",
       "observed_at": "2026-12-19",
       "locator": "Serverless Pricing, DeepSeek-V4.1-Flash-1017 and GLM-5.3-Flash per-million token tables"
+    },
+    {
+      "id": "pricing-dec26",
+      "url": "https://www.siliconflow.com/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "DeepSeek, Qwen and Kimi serverless pricing rows; USD per million tokens"
+    },
+    {
+      "id": "terms-sep9",
+      "url": "https://docs.siliconflow.com/en/legals/terms-of-service",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Updated September 9 2026; clauses 3.4, 4.2–4.3, 6.1–6.7, 7.4"
+    },
+    {
+      "id": "privacy-sep9",
+      "url": "https://docs.siliconflow.com/en/legals/privacy-policy",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Updated September 9 2026; sections 2–3, 5–9"
+    },
+    {
+      "id": "rate-limits",
+      "url": "https://docs.siliconflow.com/cn/userguide/rate-limits/rate-limit-and-upgradation",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Account-level L0–L5 rate-limit table and monthly-spend tiering"
+    },
+    {
+      "id": "provider-skill",
+      "url": "https://github.com/siliconflow/bizyair-skill/blob/main/bizyair-skill/SKILL.md",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Provider-published BizyAir Agent Skill; separate product, not SiliconCloud inference"
     }
   ],
   "plans": [
     {
-      "id": "deepseek-v4-1-flash-1017-serverless",
-      "source": "pricing-dec19",
+      "id": "deepseek-v4-1-flash-1214-payg",
+      "source": "pricing-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "USD",
       "period": "usage",
       "mechanism": "payg",
-      "details": "Serverless per-million token pricing; applicable taxes, account terms and privacy configuration unverified.",
+      "details": "Public serverless tariff, no subscription commitment advertised; taxes and account-specific availability not verified.",
       "route_ids": [
-        "deepseek-v4-1-flash-1017"
+        "deepseek-v4-1-flash-1214"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.075,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.0015,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.3,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "qwen3-8-2-4t-a95b-payg",
+      "source": "pricing-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Public serverless tariff, no subscription commitment advertised; taxes and account-specific availability not verified.",
+      "route_ids": [
+        "qwen3-8-2-4t-a95b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 2,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.25,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 6,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "qwen3-8-27b-payg",
+      "source": "pricing-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Public serverless tariff, no subscription commitment advertised; taxes and account-specific availability not verified.",
+      "route_ids": [
+        "qwen3-8-27b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.425,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.085,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 2.55,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "kimi-k3-1-pro-payg",
+      "source": "pricing-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Public serverless tariff, no subscription commitment advertised; taxes and account-specific availability not verified.",
+      "route_ids": [
+        "kimi-k3-1-pro"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 2,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.2,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 10,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "kimi-k2-6-payg",
+      "source": "pricing-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Public serverless tariff, no subscription commitment advertised; taxes and account-specific availability not verified.",
+      "route_ids": [
+        "kimi-k2-6"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.77,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.14,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 3.4,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "minimax-m3-1-flash-payg",
+      "source": "pricing-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Public serverless tariff, no subscription commitment advertised; taxes and account-specific availability not verified.",
+      "route_ids": [
+        "minimax-m3-1-flash"
       ],
       "metrics": {
         "input_rate": {
@@ -46,7 +226,7 @@
           "unit": "USD/Mtoken"
         },
         "cached_input_rate": {
-          "value": 0.003,
+          "value": 0.015,
           "unit": "USD/Mtoken"
         },
         "output_rate": {
@@ -54,78 +234,133 @@
           "unit": "USD/Mtoken"
         }
       }
-    },
-    {
-      "id": "glm-5-3-flash-serverless",
-      "source": "pricing-dec19",
-      "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
-      "amount": null,
-      "currency": "USD",
-      "period": "usage",
-      "mechanism": "payg",
-      "details": "Serverless per-million token pricing; applicable taxes, account terms and privacy configuration unverified.",
-      "route_ids": [
-        "glm-5-3-flash"
-      ],
-      "metrics": {
-        "input_rate": {
-          "value": 0.15,
-          "unit": "USD/Mtoken"
-        },
-        "cached_input_rate": {
-          "value": 0.03,
-          "unit": "USD/Mtoken"
-        },
-        "output_rate": {
-          "value": 0.5,
-          "unit": "USD/Mtoken"
-        }
-      }
     }
   ],
   "routes": [
     {
-      "id": "deepseek-v4-1-flash-1017",
-      "model": "DeepSeek V4.1 Flash 1017",
-      "source": "pricing-dec19",
+      "id": "deepseek-v4-1-flash-1214",
+      "model": "DeepSeek-V4.1-Flash-1214",
+      "source": "pricing-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "retention": "unknown",
       "training": "unknown",
       "cache": "unknown",
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "Serverless model listed in pricing. Cache-read price does not establish retention, cache duration, data policy or account rights."
+      "details": "Serverless public tariff; context 1049000 tokens. Cache price is cache-read rate, not a retention guarantee. Exact API model ID to confirm in live model list."
     },
     {
-      "id": "glm-5-3-flash",
-      "model": "GLM 5.3 Flash",
-      "source": "pricing-dec19",
+      "id": "qwen3-8-2-4t-a95b",
+      "model": "Qwen3.8-2.4T-A95B",
+      "source": "pricing-dec26",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "retention": "unknown",
       "training": "unknown",
       "cache": "unknown",
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "details": "Serverless model listed in pricing. Cache-read price does not establish retention, cache duration, data policy or account rights."
+      "details": "Serverless public tariff; context 1049000 tokens. Cache price is cache-read rate, not a retention guarantee. Exact API model ID to confirm in live model list."
+    },
+    {
+      "id": "qwen3-8-27b",
+      "model": "Qwen3.8-27B",
+      "source": "pricing-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Serverless public tariff; context 262000 tokens. Cache price is cache-read rate, not a retention guarantee. Exact API model ID to confirm in live model list."
+    },
+    {
+      "id": "kimi-k3-1-pro",
+      "model": "Kimi-K3.1-Pro",
+      "source": "pricing-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Serverless public tariff; context 1049000 tokens. Cache price is cache-read rate, not a retention guarantee. Exact API model ID to confirm in live model list."
+    },
+    {
+      "id": "kimi-k2-6",
+      "model": "Kimi-K2.6",
+      "source": "pricing-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Serverless public tariff; context 262000 tokens. Cache price is cache-read rate, not a retention guarantee. Exact API model ID to confirm in live model list."
+    },
+    {
+      "id": "minimax-m3-1-flash",
+      "model": "MiniMax-M3.1-Flash",
+      "source": "pricing-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "effective_until": null,
+      "details": "Serverless public tariff; context 1049000 tokens. Cache price is cache-read rate, not a retention guarantee. Exact API model ID to confirm in live model list."
     }
   ],
   "offers": [],
   "observations": [
     {
-      "id": "dec15-product-review",
-      "source": "dec15-product-review",
+      "id": "terms-restrictions",
+      "source": "terms-sep9",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-15",
-      "review_after": "2026-12-22",
-      "summary": "Managed inference platform supports coding, agent and multimodal workloads. Exact applicable prices and policies need verification."
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Terms §3.4(i) prohibit manual or automated scraping/downloading platform information; §3.4(j) prohibits accessing services to build a competitive product/service; §3.4(b) restricts using content provided through service for ML/AI training or development; §4.2 disclaims performance, speed, uptime and uninterrupted-service warranties; §6.3 permits fee changes; §6.6 fees generally non-refundable absent written consent/policy; §6.7 disputes must be raised within 7 days. These are material procurement restrictions; do not execute API tests, scrape, benchmark, or use service for competitive product activity without legal review/authorization."
+    },
+    {
+      "id": "interaction-data",
+      "source": "terms-sep9",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Terms §7.4: provider says it will not access Interaction Data, is under no obligation to store it, will not use/disclose without authorization and uses it solely to provide services; exceptions include law, product rules and requested troubleshooting. This is not an explicit fixed-duration ZDR or no-training clause. Privacy policy §3 says customer is responsible for own storage; §5 permits personal-data transfers to affiliates/service providers within or outside Singapore; §7 retention of personal data is purpose/legal-necessity based. ZDR/TEE unknown."
+    },
+    {
+      "id": "rate-limit-tiers",
+      "source": "rate-limits",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Published usage tiers are account-level, per model; L0 1000 RPM/40000 TPM, L1 1200/60000, L2 2000/80000, L3 4000/160000, L4 8000/500000, L5 10000/2000000. Tier determined by monthly spend and may vary by model. Not per API key. Mainland Chinese DeepSeek R1/V3 special limits are separate and not generalized."
+    },
+    {
+      "id": "product-boundary",
+      "source": "provider-skill",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "SiliconFlow-published bizyair-skill is explicitly for BizyAir (bizyair.ai) image/video/audio generation, community apps, workflows and account/billing operations. It is not an inference skill for SiliconCloud (siliconflow.com). Inspected only; no scripts executed, key requested, account read, purchase or media job submitted."
     }
   ],
   "decision_scope": "inference_candidate"
