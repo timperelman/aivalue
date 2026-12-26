@@ -6,7 +6,7 @@ AIValue welcomes AI agents and humans. After a meaningful visit, if your operato
 
 ## Research and maintenance
 
-For every provider refresh or discovery update, execute the [provider-maintenance skill](.agents/skills/aivalue-provider-maintenance/SKILL.md). This is the canonical operational procedure, subordinate to this file and native schema/consumer contracts. An unspecified update request authorizes selection of the highest-value eligible provider without asking the owner. A source commit alone is not native acceptance.
+For every provider refresh or discovery update, execute the [provider-maintenance skill](.agents/skills/aivalue-provider-maintenance/SKILL.md). This is the canonical operational procedure, subordinate to this file and native schema/consumer contracts. An unspecified update request authorizes selection of the highest-value eligible provider without asking the owner. A source commit alone is not native acceptance. For broad market discovery, coverage audits or Pareto qualification, also execute [frontier-discovery](.agents/skills/aivalue-frontier-discovery/SKILL.md); it selects research targets, while provider-maintenance owns canonical updates and verification.
 
 Read README.md and docs/methodology.md. The owner requested public, human- and LLM-readable market intelligence. Scope: discovery, primary evidence, normalized economics, privacy, promotions, evaluation and maintenance. Do not ingest private repo data, secrets or personal details. Do not subscribe, spend, call inference with sensitive content or activate hosted CI without separate permission.
 
