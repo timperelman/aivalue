@@ -30,6 +30,20 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Subscription API inclusion, concurrency, request limit and logging exceptions"
+    },
+    {
+      "id": "directory-dec26",
+      "url": "https://nano-gpt.com/provider",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Provider directory, reported count and individual rows"
+    },
+    {
+      "id": "pricing-dec26",
+      "url": "https://nano-gpt.com/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Pro plan and double-weight model list"
     }
   ],
   "plans": [
@@ -223,6 +237,22 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "summary": "Subscription API requests: 16 concurrent, 60/minute. Provider selection and overflow charge separately; text error logging exceptions exist outside scrubbed ZDR requests."
+    },
+    {
+      "id": "directory-leads",
+      "source": "directory-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Directory reports 126 entries, not fully reconciled. Gateway minima USD/M input/output: Greenference .00945/.0473, Gonka24 .0189/.0756, Darkbloom .021/.105, Creekside Compute .0234/.156, Relace .0249/.12, Kitani .0289/.0466. Minima may be different models; no direct tariff inferred."
+    },
+    {
+      "id": "pro-refresh",
+      "source": "pricing-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Pro $12/month, 60M weighted input/week, cached inputs count fully, included outputs free, reset Monday 00:00 UTC. MiniMax M4, GLM 5.4 and DeepSeek V4 Pro 0813 listed at 2x. Specific provider selection excluded. 5% discount on eligible paid text models. No privacy inference."
     }
   ],
   "decision_scope": "inference_candidate"
