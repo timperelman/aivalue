@@ -37,6 +37,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-26",
       "locator": "November 1 version, section 3: 5.5% markup; search index copy"
+    },
+    {
+      "id": "pricing-dec25",
+      "url": "https://openuncensored.com/cheapest-uncensored-llm-api",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Updated December 25; direct hosting introductory paragraph and same-model price table"
     }
   ],
   "plans": [
@@ -50,7 +57,7 @@
       "currency": "USD",
       "period": "usage",
       "mechanism": "payg",
-      "details": "Face-value prepaid balance, no subscription or expiry per homepage. Tax added where required. Card minimum unresolved; crypto minimum USD15. Unspent credit refundable within 14 days per homepage; full terms not retrieved."
+      "details": "Face-value prepaid balance, no subscription or expiry per homepage. Tax added where required. Card minimum unresolved; crypto minimum USD15. Unspent credit refundable within 14 days per homepage; December 23 terms retrieved; see contract-billing and contract-rights observations."
     }
   ],
   "routes": [],
@@ -103,6 +110,14 @@
       "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
       "summary": "Retrieved indexed www terms dated November 1 specify 5.5% markup; non-www terms dated December 23 section 3 and current homepage specify zero markup. Older indexed version is historical evidence, not proof of current www behavior. Confirm checkout and applicable contract before purchase; no unconditional effective tariff inferred."
+    },
+    {
+      "id": "direct-tariffs-dec25",
+      "source": "pricing-dec25",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Advertised direct-host USD/M uncached input/cache read/output: GLM 5.3 Flash modified .11/.045/.45; DeepSeek V4.1 Flash 1214 modified .33/.015/1.32; Qwen 3.8 27B modified .25/.04/1.20. Exact host pinning and fallback price bounds not established; no unconditional linked tariff. Qwen 1M context and 248–303 output tokens/s provider reported, not independently measured. Minimum prepaid key $5 per FAQ."
     }
   ],
   "decision_scope": "inference_candidate"
