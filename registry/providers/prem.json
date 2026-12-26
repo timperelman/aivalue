@@ -16,10 +16,551 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Enclave encrypted inference product"
+    },
+    {
+      "id": "dec26-pricing",
+      "url": "https://docs.prem.io/models-and-pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Confidential and ZDR model tables; API IDs and price_config"
+    },
+    {
+      "id": "dec26-retention",
+      "url": "https://docs.prem.io/data-retention",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Inference content, uploaded files, metadata and error traces"
+    },
+    {
+      "id": "dec26-zdr",
+      "url": "https://docs.prem.io/zdr/overview",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Trusted partner agreements and security boundary"
+    },
+    {
+      "id": "dec26-platform",
+      "url": "https://docs.prem.io/platform-status",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Released November 14 2026; SDK and attestation"
+    },
+    {
+      "id": "dec26-cache",
+      "url": "https://www.premai.io/blog/prem-vs-tinfoil/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Prompt cache scope and client verification"
     }
   ],
-  "plans": [],
-  "routes": [],
+  "plans": [
+    {
+      "id": "payg-zdr-qwen38-24t",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published usage rates; confirm account-specific price_config. ",
+      "route_ids": [
+        "zdr-qwen38-24t"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 2.5,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 6,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.25,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-zdr-deepseek-v4-pro",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published usage rates; confirm account-specific price_config. ",
+      "route_ids": [
+        "zdr-deepseek-v4-pro"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 1.75,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 3.5,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.058,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-zdr-deepseek-v4-1-flash",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published usage rates; confirm account-specific price_config. ",
+      "route_ids": [
+        "zdr-deepseek-v4-1-flash"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.3,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.2,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.01,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-zdr-deepseek-v4-1-flash-1017",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published usage rates; confirm account-specific price_config. ",
+      "route_ids": [
+        "zdr-deepseek-v4-1-flash-1017"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.3,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.2,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.01,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-zdr-glm-5-2",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published usage rates; confirm account-specific price_config. ",
+      "route_ids": [
+        "zdr-glm-5-2"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 1.5,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 4.5,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.28,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-zdr-kimi-k3-1-pro",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published usage rates; confirm account-specific price_config. ",
+      "route_ids": [
+        "zdr-kimi-k3-1-pro"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 2.2,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 11,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.22,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-zdr-deepseek-v4-flash",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published usage rates; confirm account-specific price_config. ",
+      "route_ids": [
+        "zdr-deepseek-v4-flash"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.25,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.3,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.005,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-zdr-glm-5-3-flash",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published usage rates; confirm account-specific price_config. ",
+      "route_ids": [
+        "zdr-glm-5-3-flash"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.22,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.52,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.044,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-zdr-qwen38-flash-next",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published usage rates; confirm account-specific price_config. ",
+      "route_ids": [
+        "zdr-qwen38-flash-next"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.22,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.52,
+          "unit": "USD/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.022,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-zdr-dgemma",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published usage rates; confirm account-specific price_config. ",
+      "route_ids": [
+        "zdr-dgemma"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.04,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-confidential-qwen38-27b",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published usage rates; confirm account-specific price_config. Regular cached rate unknown; temporary free cache excluded.",
+      "route_ids": [
+        "confidential-qwen38-27b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.3,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 2.4,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-confidential-deepseek-v4-1-flash-1017",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published usage rates; confirm account-specific price_config. Regular cached rate unknown; temporary free cache excluded.",
+      "route_ids": [
+        "confidential-deepseek-v4-1-flash-1017"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.35,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.4,
+          "unit": "USD/Mtoken"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "zdr-qwen38-24t",
+      "source": "dec26-zdr",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "Qwen 3.8 2.4T A95B",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "API ID qwen38-24t; standard compute, explicitly no TEE or attestation; unnamed contracted upstream; plaintext at gateway and partner; region eu; account catalog varies.  Exact weights/revision and rights not independently verified."
+    },
+    {
+      "id": "zdr-deepseek-v4-pro",
+      "source": "dec26-zdr",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "DeepSeek V4 Pro",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "API ID deepseek-v4-pro; standard compute, explicitly no TEE or attestation; unnamed contracted upstream; plaintext at gateway and partner; region eu, uk; account catalog varies.  Exact weights/revision and rights not independently verified."
+    },
+    {
+      "id": "zdr-deepseek-v4-1-flash",
+      "source": "dec26-zdr",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "DeepSeek V4.1 Flash",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "API ID deepseek-v4.1-flash; standard compute, explicitly no TEE or attestation; unnamed contracted upstream; plaintext at gateway and partner; region eu; account catalog varies.  Exact weights/revision and rights not independently verified."
+    },
+    {
+      "id": "zdr-deepseek-v4-1-flash-1017",
+      "source": "dec26-zdr",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "API ID deepseek-v4.1-flash-1017; standard compute, explicitly no TEE or attestation; unnamed contracted upstream; plaintext at gateway and partner; region eu; account catalog varies.  Exact weights/revision and rights not independently verified."
+    },
+    {
+      "id": "zdr-glm-5-2",
+      "source": "dec26-zdr",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "GLM 5.2",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "API ID glm-5.2; standard compute, explicitly no TEE or attestation; unnamed contracted upstream; plaintext at gateway and partner; region eu, uk; account catalog varies.  Exact weights/revision and rights not independently verified."
+    },
+    {
+      "id": "zdr-kimi-k3-1-pro",
+      "source": "dec26-zdr",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "Kimi K3.1 Pro",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "API ID kimi-k3.1-pro; standard compute, explicitly no TEE or attestation; unnamed contracted upstream; plaintext at gateway and partner; region eu; account catalog varies.  Exact weights/revision and rights not independently verified."
+    },
+    {
+      "id": "zdr-deepseek-v4-flash",
+      "source": "dec26-zdr",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "DeepSeek V4 Flash",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "API ID deepseek-v4-flash; standard compute, explicitly no TEE or attestation; unnamed contracted upstream; plaintext at gateway and partner; region eu; account catalog varies.  Exact weights/revision and rights not independently verified."
+    },
+    {
+      "id": "zdr-glm-5-3-flash",
+      "source": "dec26-zdr",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "GLM 5.3 Flash",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "API ID glm-5.3-flash; standard compute, explicitly no TEE or attestation; unnamed contracted upstream; plaintext at gateway and partner; region eu; account catalog varies.  Exact weights/revision and rights not independently verified."
+    },
+    {
+      "id": "zdr-qwen38-flash-next",
+      "source": "dec26-zdr",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "Qwen3.8 Flash Next",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "API ID qwen38-flash-next; standard compute, explicitly no TEE or attestation; unnamed contracted upstream; plaintext at gateway and partner; region eu; account catalog varies.  Exact weights/revision and rights not independently verified."
+    },
+    {
+      "id": "zdr-dgemma",
+      "source": "dec26-zdr",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "DiffusionGemma 26B A4B",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "API ID dgemma; standard compute, explicitly no TEE or attestation; unnamed contracted upstream; plaintext at gateway and partner; region uk; account catalog varies. Decisions endpoint, not chat; do not compare as equivalent chat workload. Exact weights/revision and rights not independently verified."
+    },
+    {
+      "id": "confidential-qwen38-27b",
+      "source": "dec26-retention",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "Qwen 3.8 27B",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "API ID qwen38-27b; RVENC confidential mode, client proxy/SDK and optional attestation gate; cache shared within sealed VM, lifetime unresolved; region unresolved; account catalog varies.  Exact weights/revision and rights not independently verified."
+    },
+    {
+      "id": "confidential-deepseek-v4-1-flash-1017",
+      "source": "dec26-retention",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "retention": "declared_zero",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "API ID deepseek-v4.1-flash-1017; RVENC confidential mode, client proxy/SDK and optional attestation gate; cache shared within sealed VM, lifetime unresolved; region unresolved; account catalog varies.  Exact weights/revision and rights not independently verified."
+    }
+  ],
   "offers": [],
   "observations": [
     {
@@ -29,6 +570,22 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "summary": "Enclave product for encrypted inference is advertised; model, price, policy and verification scope unresolved."
+    },
+    {
+      "id": "dec26-boundary",
+      "source": "dec26-retention",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Both modes declare no inference content retained after response. Uploaded encrypted files persist until deleted; request metadata retained; error traces up to one week. ZDR partners unnamed; agreement prohibits content storage, training and human review. Confidential cache is per sealed VM, not per user/key; exact lifetime and isolation unresolved."
+    },
+    {
+      "id": "dec26-integration",
+      "source": "dec26-platform",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Confidential SDK 2.2.0 and Reticle 0.6.2 documented; local OpenAI/Anthropic proxy, optional attestation gate with session ID. Standard ZDR gateway https://gateway.prem.io; catalogs GET /rvenc/models and /openai/models vary by key. No account or runtime test. Confidential free cache until Jan 1 2027 excluded from regular tariffs."
     }
   ],
   "decision_scope": "inference_candidate"
