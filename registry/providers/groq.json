@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0.0",
+  "id": "groq",
+  "name": "Groq",
+  "website": "https://groq.com/",
+  "category": "inference_provider",
+  "discovery": {
+    "date": "2026-12-26",
+    "status": "unverified_lead",
+    "summary": "GroqCloud direct inference; candidate from prior discovery queue, independently identified in official model documentation."
+  },
+  "sources": [
+    {
+      "id": "models",
+      "url": "https://console.groq.com/docs/models",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Production Models and Preview Models tables, current search retrieval"
+    },
+    {
+      "id": "batch",
+      "url": "https://console.groq.com/docs/batch",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Overview; Model Availability and Pricing"
+    }
+  ],
+  "plans": [
+    {
+      "id": "gpt-oss-20b-payg",
+      "source": "models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published synchronous Developer model rates; cache price and account conditions unresolved.",
+      "route_ids": [
+        "gpt-oss-20b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.17,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.36,
+          "unit": "USD/Mtoken"
+        },
+        "context_tokens": {
+          "value": 131072,
+          "unit": "token"
+        }
+      }
+    },
+    {
+      "id": "gpt-oss-120b-payg",
+      "source": "models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Published synchronous Developer model rates; cache price and account conditions unresolved.",
+      "route_ids": [
+        "gpt-oss-120b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.33,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.71,
+          "unit": "USD/Mtoken"
+        },
+        "context_tokens": {
+          "value": 131072,
+          "unit": "token"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "gpt-oss-20b",
+      "source": "models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "openai/gpt-oss-20b",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Direct GroqCloud model ID; Production; advertised 1000 token/s; maximum completion 65536. Developer limits 250000 TPM and 1000 RPM; not measured."
+    },
+    {
+      "id": "gpt-oss-120b",
+      "source": "models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "openai/gpt-oss-120b",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "unknown",
+      "details": "Direct GroqCloud model ID; Production; advertised 500 token/s; maximum completion 65536. Developer limits 250000 TPM and 1000 RPM; not measured."
+    }
+  ],
+  "offers": [],
+  "observations": [
+    {
+      "id": "preview",
+      "source": "models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "qwen/qwen3.8-27b preview: USD/M .80 input, 4 output; advertised 450 token/s, context 131072, completion 16384; Developer 250000 TPM and 1000 RPM. Evaluation only; not promoted to production decision plans."
+    },
+    {
+      "id": "enterprise",
+      "source": "models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Llama 3.1 8B and Llama 3.3 70B listed enterprise quote only. No numeric tariff inferred."
+    },
+    {
+      "id": "batch",
+      "source": "batch",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "GPT-OSS 20B and 120B listed for asynchronous batch at half synchronous rates, 24h–7d processing, separate limits, no stacking with cache discount. Batch retention and account eligibility unresolved; not linked to synchronous routes."
+    }
+  ],
+  "decision_scope": "inference_candidate"
+}
