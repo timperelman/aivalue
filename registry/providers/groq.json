@@ -18,11 +18,11 @@
       "locator": "Production Models and Preview Models tables, current search retrieval"
     },
     {
-      "id": "batch",
-      "url": "https://console.groq.com/docs/batch",
+      "id": "older-models",
+      "url": "https://console.groq.com/docs/models?source=post_page-----09e2d46f3ce7--------------------------------",
       "kind": "provider_document",
       "observed_at": "2026-12-26",
-      "locator": "Overview; Model Availability and Pricing"
+      "locator": "Older indexed copy, crawled last month; Production Models GPT OSS rows"
     }
   ],
   "plans": [
@@ -134,12 +134,12 @@
       "summary": "Llama 3.1 8B and Llama 3.3 70B listed enterprise quote only. No numeric tariff inferred."
     },
     {
-      "id": "batch",
-      "source": "batch",
+      "id": "historical-price-comparison",
+      "source": "older-models",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
-      "summary": "GPT-OSS 20B and 120B listed for asynchronous batch at half synchronous rates, 24h–7d processing, separate limits, no stacking with cache discount. Batch retention and account eligibility unresolved; not linked to synchronous routes."
+      "summary": "Older indexed copy lists GPT OSS 20B USD/M .075 input/.30 output and 120B .15/.60; current models source lists .17/.36 and .33/.71 respectively. Historical only; exact effective date not established by primary source. Secondary tracker https://pricetape.co/pricing/groq/ reports Dec 1 change. Batch claim withdrawn pending actual primary retrieval."
     }
   ],
   "decision_scope": "inference_candidate"
