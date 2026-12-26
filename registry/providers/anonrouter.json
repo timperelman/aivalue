@@ -51,6 +51,13 @@
       "locator": "December 25 catalogue, Z.AI and Xiaomi rows; cheapest serving route",
       "kind": "provider_document",
       "observed_at": "2026-12-26"
+    },
+    {
+      "id": "provider-directory-dec26",
+      "url": "https://anonrouter.ai/providers",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Providers table, all 23 rows; privacy filter counts"
     }
   ],
   "plans": [
@@ -153,6 +160,14 @@
       "evidence": "provider_declaration",
       "observed_at": "2026-12-26",
       "review_after": "2027-01-02"
+    },
+    {
+      "id": "directory-coverage",
+      "source": "provider-directory-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Retrieved all 23 directory entries. Directory labels overlap: Anon 9, Private 16, TEE 3, E2EE 1. Claimed supply relationships only; no direct tariffs, exact serving routes or end-to-end privacy inferred. Existing registry name/path matches (operator identity not independently verified): Venice → venice; DeepInfra → deepinfra; NEAR AI → near; Baseten → baseten; Sail → sail; Tinfoil → tinfoil; Silk Compute → silk-compute; AnonRouter → anonrouter; Phala AI → phala; Fireworks AI → fireworks; Z.ai → zai. No direct canonical filename match, alias reconciliation pending: Amazon Bedrock, Refuseless, Entrim, OpenScale, Munito, Relace, abliteration.ai, Cloudflare Workers AI, Pareto Inference, Groq, Kitani, Sable. AnonAPI is not listed and its separate site retrieval failed."
     }
   ],
   "decision_scope": "inference_candidate"
