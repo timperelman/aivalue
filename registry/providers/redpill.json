@@ -16,10 +16,441 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Gateway and confidential infrastructure"
+    },
+    {
+      "id": "dec26-pricing",
+      "url": "https://redpill.ai/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Plans, estimated weekly requests, model prices and FAQ"
+    },
+    {
+      "id": "dec26-subscriptions",
+      "url": "https://docs.redpill.ai/get-started/subscriptions",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Plans and models; subscription keys"
+    },
+    {
+      "id": "dec26-home",
+      "url": "https://redpill.ai/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Gateway and provider FAQ"
+    },
+    {
+      "id": "dec26-providers",
+      "url": "https://redpill.ai/providers",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Six upstream providers and verification checks"
+    },
+    {
+      "id": "dec26-models-api",
+      "url": "https://docs.redpill.ai/api-reference/models/list-models",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Catalog and zdr filter"
+    },
+    {
+      "id": "dec26-privacy",
+      "url": "https://redpill.ai/privacy",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Sections 2,4,7; updated April 7 2025"
     }
   ],
-  "plans": [],
-  "routes": [],
+  "plans": [
+    {
+      "id": "payg-deepseek-flash-1214",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Advertised input/output rates; cache rate unknown; no minimum spend, tax extra. Exact model ID and account availability unresolved.",
+      "route_ids": [
+        "deepseek-flash-1214"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.3,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.2,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-glm-53-flash",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Advertised input/output rates; cache rate unknown; no minimum spend, tax extra. Exact model ID and account availability unresolved.",
+      "route_ids": [
+        "glm-53-flash"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.5,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-kimi-k31-pro",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Advertised input/output rates; cache rate unknown; no minimum spend, tax extra. Exact model ID and account availability unresolved.",
+      "route_ids": [
+        "kimi-k31-pro"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 2,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 10,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-glm-53",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Advertised input/output rates; cache rate unknown; no minimum spend, tax extra. Exact model ID and account availability unresolved.",
+      "route_ids": [
+        "glm-53"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 1.4,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 4.4,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-qwen4-35b-a3b",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Advertised input/output rates; cache rate unknown; no minimum spend, tax extra. Exact model ID and account availability unresolved.",
+      "route_ids": [
+        "qwen4-35b-a3b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.06,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.36,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-gemma4-31b",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Advertised input/output rates; cache rate unknown; no minimum spend, tax extra. Exact model ID and account availability unresolved.",
+      "route_ids": [
+        "gemma4-31b"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.15,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.46,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-glm-54",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Advertised input/output rates; cache rate unknown; no minimum spend, tax extra. Exact model ID and account availability unresolved.",
+      "route_ids": [
+        "glm-54"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 1.4,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 4.4,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "payg-deepseek-flash-1017",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Advertised input/output rates; cache rate unknown; no minimum spend, tax extra. Exact model ID and account availability unresolved.",
+      "route_ids": [
+        "deepseek-flash-1017"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.3,
+          "unit": "USD/Mtoken"
+        },
+        "output_rate": {
+          "value": 1.2,
+          "unit": "USD/Mtoken"
+        }
+      }
+    },
+    {
+      "id": "lite",
+      "source": "dec26-subscriptions",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": "10",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Personal organization, card, 1x Lite weekly allowance; 5 shared concurrent requests, five keys, optional balance overflow; absolute base allowance not contractually established. Pricing page estimates are launch pricing subject to change; no stack assumption.",
+      "route_ids": [
+        "deepseek-flash-1214",
+        "glm-53-flash",
+        "kimi-k31-pro",
+        "glm-53",
+        "qwen4-35b-a3b"
+      ],
+      "metrics": {
+        "concurrency": {
+          "value": 5,
+          "unit": "request"
+        }
+      }
+    },
+    {
+      "id": "pro",
+      "source": "dec26-subscriptions",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": "40",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Personal organization, card, 4x Lite weekly allowance; 10 shared concurrent requests, five keys, optional balance overflow; absolute base allowance not contractually established. Pricing page estimates are launch pricing subject to change; no stack assumption.",
+      "route_ids": [
+        "deepseek-flash-1214",
+        "glm-53-flash",
+        "kimi-k31-pro",
+        "glm-53",
+        "qwen4-35b-a3b"
+      ],
+      "metrics": {
+        "concurrency": {
+          "value": 10,
+          "unit": "request"
+        }
+      }
+    },
+    {
+      "id": "max",
+      "source": "dec26-subscriptions",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": "100",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Personal organization, card, 10x Lite weekly allowance; 20 shared concurrent requests, five keys, optional balance overflow; absolute base allowance not contractually established. Pricing page estimates are launch pricing subject to change; no stack assumption.",
+      "route_ids": [
+        "deepseek-flash-1214",
+        "glm-53-flash",
+        "kimi-k31-pro",
+        "glm-53",
+        "qwen4-35b-a3b"
+      ],
+      "metrics": {
+        "concurrency": {
+          "value": 20,
+          "unit": "request"
+        }
+      }
+    }
+  ],
+  "routes": [
+    {
+      "id": "deepseek-flash-1214",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "DeepSeek V4.1 Flash 1214",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Advertised TEE gateway model; upstream retention varies, ZDR requires explicit filter and exact route verification. Model API ID/checkpoint and cache terms not verified; gateway no content storage is not end-to-end ZDR."
+    },
+    {
+      "id": "glm-53-flash",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "GLM 5.3 Flash",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Advertised TEE gateway model; upstream retention varies, ZDR requires explicit filter and exact route verification. Model API ID/checkpoint and cache terms not verified; gateway no content storage is not end-to-end ZDR."
+    },
+    {
+      "id": "kimi-k31-pro",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "Kimi K3.1 Pro",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Advertised TEE gateway model; upstream retention varies, ZDR requires explicit filter and exact route verification. Model API ID/checkpoint and cache terms not verified; gateway no content storage is not end-to-end ZDR."
+    },
+    {
+      "id": "glm-53",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "GLM 5.3",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Advertised TEE gateway model; upstream retention varies, ZDR requires explicit filter and exact route verification. Model API ID/checkpoint and cache terms not verified; gateway no content storage is not end-to-end ZDR."
+    },
+    {
+      "id": "qwen4-35b-a3b",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "Qwen4 35B A3B",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Advertised TEE gateway model; upstream retention varies, ZDR requires explicit filter and exact route verification. Model API ID/checkpoint and cache terms not verified; gateway no content storage is not end-to-end ZDR."
+    },
+    {
+      "id": "gemma4-31b",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "Gemma 4 31B",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Advertised TEE gateway model; upstream retention varies, ZDR requires explicit filter and exact route verification. Model API ID/checkpoint and cache terms not verified; gateway no content storage is not end-to-end ZDR."
+    },
+    {
+      "id": "glm-54",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "GLM 5.4",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Advertised TEE gateway model; upstream retention varies, ZDR requires explicit filter and exact route verification. Model API ID/checkpoint and cache terms not verified; gateway no content storage is not end-to-end ZDR."
+    },
+    {
+      "id": "deepseek-flash-1017",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "DeepSeek V4.1 Flash 1017",
+      "retention": "unknown",
+      "training": "unknown",
+      "cache": "unknown",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "Advertised TEE gateway model; upstream retention varies, ZDR requires explicit filter and exact route verification. Model API ID/checkpoint and cache terms not verified; gateway no content storage is not end-to-end ZDR."
+    }
+  ],
   "offers": [],
   "observations": [
     {
@@ -29,6 +460,38 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "summary": "Provider advertises gateway, TEE and model hosting capabilities. Exact per-route policy, attestation and fees need verification."
+    },
+    {
+      "id": "dec26-allowance",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Estimated full-week PAYG equivalent Lite/Pro/Max: DeepSeek Flash and Kimi Pro and Qwen4 35B $10/40/100 each (5x boost); GLM 5.3 $4/16/40 (2x); implies illustrative base $2/8/20 weekly, not contractual cash or additive model quotas. Request estimates assume 10k uncached input and 1k output. Qwen3.8 27B scheduled deprecation Dec 28; GLM5.1, GLM-OCR, Qwen3.6 27B Jan 5. No free plan; renew monthly; tax extra."
+    },
+    {
+      "id": "dec26-upstreams",
+      "source": "dec26-providers",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Gateway reports six upstreams: Phala, NEAR AI, Privatemode, Tinfoil, Chutes zero retention; 0G Private Computer limited retention. All six listed no training. Chutes GPU check failed in 6 of 42 live sessions on page. Gateway declarations not independent verification. ZDR catalog filter means at least one eligible upstream, not default route guarantee."
+    },
+    {
+      "id": "dec26-api",
+      "source": "dec26-models-api",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "OpenAI-compatible https://api.redpill.ai/v1; public GET /models documented with ZDR filter; attempted retrieval unavailable in web tool. Subscription key catalog can omit pricing and varies with overflow setting. Exact model IDs, cache rates, provider mapping and signed receipt verification remain pending."
+    },
+    {
+      "id": "dec26-privacy-scope",
+      "source": "dec26-privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Gateway declares no prompt/output retention in TEE production mode; upstream terms separate; IP logs up to six months, account/billing metadata retained. Optional encryption and attestation advertised; no client verification or contract review of automation rights."
     }
   ],
   "decision_scope": "inference_candidate"
