@@ -164,6 +164,14 @@
       "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
       "summary": "Checkout advertises USD15 minimum cryptocurrency payment; no crypto transaction executed."
+    },
+    {
+      "id": "payment-dispute",
+      "source": "refund-nov6",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Refund policy section 5: disputed payment disables its funded key until dispute closes. Remaining balance accessibility during dispute is therefore restricted. Sections 4 and 6 describe support and EU/UK withdrawal treatment."
     }
   ],
   "decision_scope": "inference_candidate"
