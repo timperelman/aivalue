@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0.0",
+  "id": "anonapi",
+  "name": "AnonAPI",
+  "website": "https://anonapi.lol/",
+  "category": "aggregator",
+  "discovery": {
+    "date": "2026-12-26",
+    "status": "unverified_lead",
+    "summary": "Secondary token-listing reference links anonapi.lol and describes inference service; direct homepage retrieval failed 2026-12-26. Identity, service availability, pricing, terms and privacy unverified. Distinct from AnonRouter pending identity evidence. Secondary source: https://www.geckoterminal.com/solana/pools/EsJfJuBCRGgwA1zhgSpafnbVUSBTWbqJ1XkMhCcUpZ1W . No token investment or service activation evaluated."
+  },
+  "sources": [],
+  "plans": [],
+  "routes": [],
+  "offers": [],
+  "observations": [],
+  "decision_scope": "inference_candidate"
+}
