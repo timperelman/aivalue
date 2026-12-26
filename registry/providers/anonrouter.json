@@ -30,6 +30,27 @@
       "locator": "Inference endpoint table and control/API origins",
       "kind": "provider_document",
       "observed_at": "2026-12-26"
+    },
+    {
+      "id": "subscriptions",
+      "url": "https://docs.anonrouter.ai/subscriptions",
+      "locator": "Plan table, limits and what does not change",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "credits",
+      "url": "https://docs.anonrouter.ai/credits",
+      "locator": "Usage settlement, service fee and rate grandfathering",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "model-prices",
+      "url": "https://anonrouter.ai/pricing/models",
+      "locator": "December 25 catalogue, Z.AI and Xiaomi rows; cheapest serving route",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
     }
   ],
   "plans": [
@@ -47,7 +68,7 @@
     },
     {
       "id": "chat",
-      "source": "pricing",
+      "source": "subscriptions",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
@@ -55,11 +76,11 @@
       "currency": "USD",
       "period": "month",
       "mechanism": "subscription",
-      "details": "Paid catalogue and private routes; exact allowance not established."
+      "details": "USD8 monthly allowance; concurrent rolling 5h USD3, rolling 7d USD5; reservation counts until settlement; no rollover. Route-specific discount up to 15% per pricing page, not universal. Separate purchased credits used on limit only if enabled."
     },
     {
       "id": "plus",
-      "source": "pricing",
+      "source": "subscriptions",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
@@ -67,11 +88,11 @@
       "currency": "USD",
       "period": "month",
       "mechanism": "subscription",
-      "details": "USD20 monthly usage allowance; no rollover."
+      "details": "USD20 monthly allowance; concurrent rolling 5h USD8, rolling 7d USD10; reservation counts until settlement; no rollover. Route-specific discount up to 22% per pricing page, not universal. Separate purchased credits used on limit only if enabled."
     },
     {
       "id": "max",
-      "source": "pricing",
+      "source": "subscriptions",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
@@ -79,7 +100,7 @@
       "currency": "USD",
       "period": "month",
       "mechanism": "subscription",
-      "details": "USD100 monthly usage allowance; no rollover."
+      "details": "USD100 monthly allowance; concurrent rolling 5h USD40, rolling 7d USD50; reservation counts until settlement; no rollover. Route-specific discount up to 27% per pricing page, not universal. Separate purchased credits used on limit only if enabled."
     }
   ],
   "routes": [],
@@ -110,12 +131,28 @@
       "summary": "Gateway declares no prompt or response storage; usage metadata retained. Upstream retention and attestation must be qualified per route."
     },
     {
-      "id": "protocol",
-      "source": "api",
+      "id": "catalogue-minima",
+      "source": "model-prices",
+      "summary": "USD/M input/cache read/output advertised cheapest serving route: GLM 5.3 Flash .051/.0125/.20 (Private); GLM 5.3 Flash Uncensored .072/.0093/.31 (Anonymous); MiMo V2.6 Flash .161/.00322/.322 (Private); GLM 5.3 .58/.173/2.30 (Private); GLM 5.4 Uncensored 1.40/.184/2.55 (Private); GLM 5.4 1.61/.21/5.075 (Private). All advertised 1M context. Labels do not establish ZDR or TEE; exact upstream and route discounts unresolved.",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-26",
-      "review_after": "2027-01-02",
-      "summary": "Documented Chat Completions, stateless Responses and Messages endpoints; distinct control and inference origins for ticketed requests. Client compatibility not tested."
+      "review_after": "2027-01-02"
+    },
+    {
+      "id": "settlement",
+      "source": "credits",
+      "summary": "Reservations cap individual inference charge; estimates may be billed if usage missing, interrupted requests may cost. Long-context thresholds may reprice entire request. Existing credits may retain old rates until next top-up or subscription. Live billing catalog exposes fees and payment availability.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02"
+    },
+    {
+      "id": "plan-overflow",
+      "source": "subscriptions",
+      "summary": "Subscription does not change account rate limits; free model limits rise. Successful web search USD .006; separate prepaid overflow optional. Monthly card renewal; cancellation stops next renewal.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02"
     }
   ],
   "decision_scope": "inference_candidate"
