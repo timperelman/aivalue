@@ -1,0 +1,112 @@
+{
+  "schema_version": "1.0.0",
+  "id": "featherless",
+  "name": "Featherless AI",
+  "website": "https://featherless.ai/",
+  "category": "inference",
+  "discovery": {
+    "date": "2026-12-26",
+    "status": "unverified_lead",
+    "summary": "Broad open-model hosting; distinguish interactive flat rate from metered automation."
+  },
+  "sources": [
+    {
+      "id": "pricing",
+      "url": "https://featherless.ai/pricing",
+      "locator": "Plan comparison, permitted uses and credit FAQ",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "billing",
+      "url": "https://featherless.ai/docs/billing",
+      "locator": "Billing, credits, cancellation and upgrades",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "privacy",
+      "url": "https://featherless.ai/legal/privacy-policy",
+      "locator": "Sections 1–3, 6, 8; June 10 2024",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "logging",
+      "url": "https://featherless.ai/docs/privacy-and-logging",
+      "locator": "API usage",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "home",
+      "url": "https://featherless.ai/",
+      "locator": "Catalogue and API integration",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    }
+  ],
+  "plans": [
+    {
+      "id": "chat",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": "25",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "subscription",
+      "details": "Unlimited interactive human chat only; 32K context, four weighted concurrent units. Coding agents, production traffic, background automation, benchmarking and resale excluded. No exact model links verified."
+    },
+    {
+      "id": "developer",
+      "source": "billing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": "50",
+      "currency": "USD",
+      "period": "month",
+      "mechanism": "prepaid_credit",
+      "details": "Minimum monthly credit amount; metered per-model input/output, successful requests only, nonexpiring balance, optional topups, blocked at zero. Up to 256K context and 100 weighted concurrent units per pricing page; automation and production advertised, resale excluded. No exact model tariff verified."
+    }
+  ],
+  "routes": [],
+  "offers": [],
+  "observations": [
+    {
+      "id": "privacy-scope",
+      "source": "privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "No collection or storage of prompts or completions; usage counts, token counts, sampler settings and account/payment data may be retained. Analytics service providers disclosed. Training prohibition, cache retention, upstream boundaries and TEE not established."
+    },
+    {
+      "id": "business",
+      "source": "pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Custom dedicated GPU capacity, named engineers and SLA; billing documentation describes annual contracts. No public tariff."
+    },
+    {
+      "id": "catalogue",
+      "source": "home",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Homepage advertises 50,000+ models versus pricing page 40,000+; counts not verified or unique checkpoints. OpenAI-compatible https://api.featherless.ai/v1; exact Hugging Face model IDs, availability, tool calling and rates require per-model evidence."
+    },
+    {
+      "id": "billing-conditions",
+      "source": "billing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Monthly Stripe billing, unused credits roll over; cancellation effective end of paid period. Switching flat plan to Developer starts new cycle without unused-time credit per billing docs, whereas pricing FAQ advertises prorating; resolve before purchase. Refund terms not inspected."
+    }
+  ],
+  "decision_scope": "inference_candidate"
+}
