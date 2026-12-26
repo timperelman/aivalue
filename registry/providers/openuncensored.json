@@ -19,7 +19,7 @@
     },
     {
       "id": "credits-dec26",
-      "url": "https://openuncensored.com/credits",
+      "url": "https://openuncensored.com/credits?variant=crypto",
       "kind": "provider_document",
       "observed_at": "2026-12-26",
       "locator": "Checkout, tax, payment and key custody"
@@ -30,20 +30,6 @@
       "kind": "provider_document",
       "observed_at": "2026-12-26",
       "locator": "Updated December 23, 2026; sections 2–10"
-    },
-    {
-      "id": "terms-www-nov1",
-      "url": "https://www.openuncensored.com/terms",
-      "kind": "provider_document",
-      "observed_at": "2026-12-26",
-      "locator": "November 1 version, section 3: 5.5% markup; search index copy"
-    },
-    {
-      "id": "pricing-dec25",
-      "url": "https://openuncensored.com/cheapest-uncensored-llm-api",
-      "kind": "provider_document",
-      "observed_at": "2026-12-26",
-      "locator": "Updated December 25; direct hosting introductory paragraph and same-model price table"
     },
     {
       "id": "infra-dec26",
@@ -64,7 +50,7 @@
       "currency": "USD",
       "period": "usage",
       "mechanism": "payg",
-      "details": "Face-value prepaid balance, no subscription or expiry per homepage. Tax added where required. Card minimum unresolved; crypto minimum USD15. Unspent credit refundable within 14 days per homepage; December 23 terms retrieved; see contract-billing and contract-rights observations."
+      "details": "USD prepaid balance; no purchase fee per December 23 terms; tax where required. Checkout custom card amount USD5–1000, optional automatic refill displayed; crypto minimum not established. Refund policy governs ordinary refunds; expiry and refund window require separate confirmation."
     }
   ],
   "routes": [],
@@ -111,22 +97,6 @@
       "summary": "Sections 5, 7–10: adults only, lawful use, prohibited abuse, suspension/revocation; evaluation previews placeholders, no availability warranty, liability generally capped at preceding three months payments. Automation-specific rights unresolved."
     },
     {
-      "id": "hostname-version-conflict",
-      "source": "terms-www-nov1",
-      "evidence": "provider_declaration",
-      "observed_at": "2026-12-26",
-      "review_after": "2027-01-02",
-      "summary": "Retrieved indexed www terms dated November 1 specify 5.5% markup; non-www terms dated December 23 section 3 and current homepage specify zero markup. Older indexed version is historical evidence, not proof of current www behavior. Confirm checkout and applicable contract before purchase; no unconditional effective tariff inferred."
-    },
-    {
-      "id": "direct-tariffs-dec25",
-      "source": "pricing-dec25",
-      "evidence": "provider_declaration",
-      "observed_at": "2026-12-26",
-      "review_after": "2027-01-02",
-      "summary": "Advertised direct-host USD/M uncached input/cache read/output: GLM 5.3 Flash modified .11/.045/.45; DeepSeek V4.1 Flash 1214 modified .33/.015/1.32; Qwen 3.8 27B modified .25/.04/1.20. Exact host pinning and fallback price bounds not established; no unconditional linked tariff. Qwen 1M context and 248–303 output tokens/s provider reported, not independently measured. Minimum prepaid key $5 per FAQ."
-    },
-    {
       "id": "key-switching-cost",
       "source": "terms-dec23",
       "evidence": "provider_declaration",
@@ -143,12 +113,12 @@
       "summary": "Provider identifies PrimeFlops as GPU infrastructure supplier. Physical location, tenancy, data access, subcontractor terms and attestation remain unresolved; direct serving does not establish physical ownership or ZDR."
     },
     {
-      "id": "dispute-terms",
-      "source": "terms-dec23",
+      "id": "checkout-boundaries",
+      "source": "credits-dec26",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
-      "summary": "Section 11: Delaware law, 30-day informal resolution, AAA individual arbitration with exceptions and 30-day opt-out from first acceptance; mandatory local consumer rights preserved. Applicability to particular customers unresolved."
+      "summary": "Checkout displays USD5–1000 custom amount and optional automatic refill; trigger and cap not established. Stripe card and wallet payments; no crypto minimum confirmed. Terms permit slight negative balance, so prepaid balance is not a strict spend cap."
     }
   ],
   "decision_scope": "inference_candidate"
