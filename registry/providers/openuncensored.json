@@ -23,6 +23,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-26",
       "locator": "Checkout, tax, payment and key custody"
+    },
+    {
+      "id": "terms-dec23",
+      "url": "https://openuncensored.com/terms",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Updated December 23, 2026; sections 2–10"
     }
   ],
   "plans": [
@@ -57,6 +64,30 @@
       "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
       "summary": "Stripe checkout, emailed receipt, API key displayed once and hash retained; top-up existing key. Recovery and rotation terms unresolved. No account password."
+    },
+    {
+      "id": "contract-billing",
+      "source": "terms-dec23",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Sections 2–4: USD prepaid, no platform fee; upstream cached rate and reported actual charge; slight negative balance recovered next purchase. Nontransferable credits, request-specific refunds; lost key unrecoverable. Tax where required."
+    },
+    {
+      "id": "contract-privacy",
+      "source": "terms-dec23",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Section 6: gateway does not store prompt/completion text; request metadata retained for billing, abuse prevention and aggregate performance. Upstream logging outside gateway control; end-to-end retention, training, cache and attestation unresolved."
+    },
+    {
+      "id": "contract-rights",
+      "source": "terms-dec23",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Sections 5, 7–10: adults only, lawful use, prohibited abuse, suspension/revocation; evaluation previews placeholders, no availability warranty, liability generally capped at preceding three months payments. Automation-specific rights unresolved."
     }
   ],
   "decision_scope": "inference_candidate"
