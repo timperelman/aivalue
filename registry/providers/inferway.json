@@ -7,22 +7,15 @@
   "discovery": {
     "date": "2026-12-26",
     "status": "unverified_lead",
-    "summary": "Hybrid self-hosted and externally routed inference; launch pricing not qualified as regular tariff."
+    "summary": "Provider-published llms.txt identifies GWMM LLC as operator and distinguishes list prices, launch discounts and China-account CNY settlement. Prior unsupported observations withdrawn pending source reconciliation."
   },
   "sources": [
     {
-      "id": "catalog",
-      "url": "https://inferway.ai/models",
-      "locator": "Model rows, launch offer, billing FAQ",
+      "id": "llms-dec26",
+      "url": "https://inferway.ai/llms.txt",
       "kind": "provider_document",
-      "observed_at": "2026-12-26"
-    },
-    {
-      "id": "home",
-      "url": "https://inferway.ai/",
-      "locator": "Privacy and billing FAQ",
-      "kind": "provider_document",
-      "observed_at": "2026-12-26"
+      "observed_at": "2026-12-26",
+      "locator": "Lines 2–7, 13–15, 26–29; retrieved machine-readable index"
     }
   ],
   "plans": [],
@@ -30,76 +23,20 @@
   "offers": [],
   "observations": [
     {
-      "id": "launch-rates",
-      "source": "catalog",
+      "id": "list-pricing",
+      "source": "llms-dec26",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
-      "summary": "Advertised launch USD/M input/cache/output: Qwen4 35B-A3B .03/.0045/.18; DeepSeek V4.1 Flash 1214 .07/.003/.15, ZDR variant .09/.004/.30; GLM5.3 Flash .11/.021/.35; MiMo V2.6 Flash .12/.0028/.24. Modified variants: Qwen4 .048/.0045/.288, Qwen3.8 27B .35/.07/2.10, Kimi K3.1 Pro 2/.20/4, GLM5.3 1.20/.28/2.20, DeepSeek Flash .17/.03/.55, GLM5.3 Flash .15/.045/.50. Regular rates unresolved."
+      "summary": "USD list input/cache/output per M: DeepSeek V4.1 Flash 1214 .07/.003/.15; separately labelled ZDR .09/.004/.30; Qwen4 35B-A3B .03/.0015/.18; MiMo V2.6 Flash .12/.0028/.24. China accounts settle at separately published CNY rates. Launch discounts may apply; exact billed rates and route conditions unresolved."
     },
     {
-      "id": "privacy",
-      "source": "home",
+      "id": "retention",
+      "source": "llms-dec26",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
-      "summary": "Ordinary self-hosted text processed in memory; fallback external provider with declared ZDR commitment. Metadata up to 90 days. Media results 7 days, uploads up to 48h, H3 encrypted prompt records up to 7 days and backups rotate within 30 days. No independent assurance."
-    },
-    {
-      "id": "billing",
-      "source": "catalog",
-      "evidence": "provider_declaration",
-      "observed_at": "2026-12-26",
-      "review_after": "2027-01-02",
-      "summary": "Cross-account shared engine cache; actual cache hits only. Reasoning billed as output. Cancelled streams bill input and delivered output; self-hosted exception after 30 seconds without output. Launch bonus up to 20%; terms unresolved."
-    },
-    {
-      "id": "catalogue",
-      "source": "catalog",
-      "evidence": "provider_declaration",
-      "observed_at": "2026-12-26",
-      "review_after": "2027-01-02",
-      "summary": "39 entries, nine labelled ZDR. Qwen4 conventional and modified, Qwen3.8 modified, GLM5.3 Flash conventional and modified, GLM5.3 modified and DeepSeek Flash ZDR and modified explicitly labelled. No TEE evidence."
-    },
-    {
-      "id": "media",
-      "source": "catalog",
-      "evidence": "provider_declaration",
-      "observed_at": "2026-12-26",
-      "review_after": "2027-01-02",
-      "summary": "Image 2.1 modified .012 USD/image; MiniMax H3 modified 768p .06 USD/second; conventional H3 768p .034 and 2K .056 USD/second. Separate modality and retention scope."
-    },
-    {
-      "id": "protocol",
-      "source": "home",
-      "summary": "OpenAI chat completions endpoint https://api.inferway.ai/v1/chat/completions advertised; Anthropic Messages compatibility not established in retrieved pages.",
-      "evidence": "provider_declaration",
-      "observed_at": "2026-12-26",
-      "review_after": "2027-01-02"
-    },
-    {
-      "id": "threshold-pricing",
-      "source": "catalog",
-      "summary": "GPT-6.2 Sol launch USD/M input/read/write(30min)/output: at <=272K input .80/.08/2.50/4; above 272K 1.60/.16/5/6, applied to whole request. GPT-6.3 Astra and GPT-6.2 Astra 3.20/.32/10/16 versus 6.40/.64/20/24. Conditional launch rates, not regular plans.",
-      "evidence": "provider_declaration",
-      "observed_at": "2026-12-26",
-      "review_after": "2027-01-02"
-    },
-    {
-      "id": "cache-write",
-      "source": "catalog",
-      "summary": "Claude Sonnet 5.6 and 5.5 launch USD/M input/read/write(5min)/write(1h)/output .60/.08/2/3.20/3; separate cache-write durations.",
-      "evidence": "provider_declaration",
-      "observed_at": "2026-12-26",
-      "review_after": "2027-01-02"
-    },
-    {
-      "id": "promotion-policy",
-      "source": "catalog",
-      "summary": "Qualifying top-ups advertise up to 20% bonus with $10000 calculation limit; no separate award cap. Some free daily quotas shared across account keys. Price increases announced at least three days ahead, decreases immediate, listing corrections excepted; exact offer terms not retrieved.",
-      "evidence": "provider_declaration",
-      "observed_at": "2026-12-26",
-      "review_after": "2027-01-02"
+      "summary": "Ordinary self-hosted text processed in memory; metadata up to 90 days, generated video and text-to-image results 7 days, uploaded media up to 48 hours. No upstream or independent assurance inferred."
     }
   ],
   "decision_scope": "inference_candidate"
