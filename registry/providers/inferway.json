@@ -23,20 +23,6 @@
       "locator": "Privacy and billing FAQ",
       "kind": "provider_document",
       "observed_at": "2026-12-26"
-    },
-    {
-      "id": "aup",
-      "url": "https://inferway.ai/aup",
-      "locator": "Section 4",
-      "kind": "provider_document",
-      "observed_at": "2026-12-26"
-    },
-    {
-      "id": "hf",
-      "url": "https://huggingface.co/inferway",
-      "locator": "Company profile and API endpoints",
-      "kind": "provider_document",
-      "observed_at": "2026-12-26"
     }
   ],
   "plans": [],
@@ -76,20 +62,44 @@
       "summary": "39 entries, nine labelled ZDR. Qwen4 conventional and modified, Qwen3.8 modified, GLM5.3 Flash conventional and modified, GLM5.3 modified and DeepSeek Flash ZDR and modified explicitly labelled. No TEE evidence."
     },
     {
-      "id": "protocol",
-      "source": "hf",
-      "evidence": "provider_declaration",
-      "observed_at": "2026-12-26",
-      "review_after": "2027-01-02",
-      "summary": "Provider profile declares OpenAI chat completions and Anthropic messages compatibility; not tested."
-    },
-    {
       "id": "media",
       "source": "catalog",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
       "summary": "Image 2.1 modified .012 USD/image; MiniMax H3 modified 768p .06 USD/second; conventional H3 768p .034 and 2K .056 USD/second. Separate modality and retention scope."
+    },
+    {
+      "id": "protocol",
+      "source": "home",
+      "summary": "OpenAI chat completions endpoint https://api.inferway.ai/v1/chat/completions advertised; Anthropic Messages compatibility not established in retrieved pages.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02"
+    },
+    {
+      "id": "threshold-pricing",
+      "source": "catalog",
+      "summary": "GPT-6.2 Sol launch USD/M input/read/write(30min)/output: at <=272K input .80/.08/2.50/4; above 272K 1.60/.16/5/6, applied to whole request. GPT-6.3 Astra and GPT-6.2 Astra 3.20/.32/10/16 versus 6.40/.64/20/24. Conditional launch rates, not regular plans.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02"
+    },
+    {
+      "id": "cache-write",
+      "source": "catalog",
+      "summary": "Claude Sonnet 5.6 and 5.5 launch USD/M input/read/write(5min)/write(1h)/output .60/.08/2/3.20/3; separate cache-write durations.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02"
+    },
+    {
+      "id": "promotion-policy",
+      "source": "catalog",
+      "summary": "Qualifying top-ups advertise up to 20% bonus with $10000 calculation limit; no separate award cap. Some free daily quotas shared across account keys. Price increases announced at least three days ahead, decreases immediate, listing corrections excepted; exact offer terms not retrieved.",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02"
     }
   ],
   "decision_scope": "inference_candidate"
