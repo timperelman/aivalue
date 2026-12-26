@@ -44,6 +44,13 @@
       "kind": "provider_document",
       "observed_at": "2026-12-26",
       "locator": "Updated December 25; direct hosting introductory paragraph and same-model price table"
+    },
+    {
+      "id": "infra-dec26",
+      "url": "https://openuncensored.com/blog/how-we-keep-uncensored-models-cheap",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "GPU infrastructure comparison and direct serving discussion"
     }
   ],
   "plans": [
@@ -126,6 +133,22 @@
       "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
       "summary": "Terms sections 2, 3 and 10, directly inspected December 26: compromised key replacement requires purchasing credit for a new key; balances cannot transfer. Unused credits refunded on provider shutdown other than breach. Refund policy separately governs ordinary refunds. Do not assume existing balance survives credential rotation."
+    },
+    {
+      "id": "infra-supplier",
+      "source": "infra-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Provider identifies PrimeFlops as GPU infrastructure supplier. Physical location, tenancy, data access, subcontractor terms and attestation remain unresolved; direct serving does not establish physical ownership or ZDR."
+    },
+    {
+      "id": "dispute-terms",
+      "source": "terms-dec23",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Section 11: Delaware law, 30-day informal resolution, AAA individual arbitration with exceptions and 30-day opt-out from first acceptance; mandatory local consumer rights preserved. Applicability to particular customers unresolved."
     }
   ],
   "decision_scope": "inference_candidate"
