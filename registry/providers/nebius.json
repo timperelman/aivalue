@@ -51,15 +51,50 @@
       "kind": "provider_document",
       "observed_at": "2026-12-25",
       "locator": "Enterprise inference; speed or economy"
+    },
+    {
+      "id": "dec26-glm",
+      "url": "https://nebius.com/models/zai-org/GLM-5.3-Flash",
+      "locator": "Public and dedicated endpoint tables",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "dec26-ds",
+      "url": "https://nebius.com/models/deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "locator": "Public and dedicated endpoint tables",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "dec26-service",
+      "url": "https://nebius.com/services/token-factory/inference-service",
+      "locator": "Security FAQ and dedicated SLA",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "dec26-batch",
+      "url": "https://nebius.com/solutions/inference",
+      "locator": "Managed inference batch pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "dec26-release",
+      "url": "https://nebius.com/release-notes/posts/q3-2026",
+      "locator": "Managed inference custom speculator training",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
     }
   ],
   "plans": [
     {
       "id": "glm-5-3-flash-public",
-      "source": "glm-flash-dec19",
+      "source": "dec26-glm",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "USD",
       "period": "usage",
@@ -114,10 +149,10 @@
     },
     {
       "id": "deepseek-v4-1-flash-1017-public",
-      "source": "deepseek-dec19",
+      "source": "dec26-ds",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "USD",
       "period": "usage",
@@ -145,17 +180,17 @@
   "routes": [
     {
       "id": "glm-5-3-flash",
-      "source": "glm-flash-dec19",
+      "source": "dec26-glm",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "model": "GLM 5.3 Flash",
       "retention": "unknown",
       "training": "unknown",
       "cache": "unknown",
       "automated_use": "unknown",
       "attestation": "unknown",
-      "details": "Public shared Token Factory endpoint. Zero-retention mode is advertised separately; model/account activation, region, caching and fallback not established.",
+      "details": "Public shared Token Factory endpoint. Zero-retention mode is advertised separately; model/account activation, region, caching and fallback not established. FP4, 1M context, advertised Base 349 tok/s; text/image input, text output, tools, reasoning, structured output, Responses API and streaming listed. Global public region; no account-specific verification.",
       "effective_until": null
     },
     {
@@ -182,11 +217,11 @@
       "automated_use": "unknown",
       "attestation": "unknown",
       "effective_until": null,
-      "source": "deepseek-dec19",
+      "source": "dec26-ds",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-19",
-      "review_after": "2026-12-26",
-      "details": "Public shared Token Factory endpoint. Zero-retention mode is advertised separately; model/account activation, region, caching and fallback not established."
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "details": "Public shared Token Factory endpoint. Zero-retention mode is advertised separately; model/account activation, region, caching and fallback not established. FP8, 1048K context, advertised Base 738 tok/s; text/image input, text output, tools, reasoning, structured output, Responses API and streaming listed. Global public region; no account-specific verification."
     }
   ],
   "offers": [],
@@ -206,6 +241,46 @@
       "observed_at": "2026-12-25",
       "review_after": "2027-01-01",
       "summary": "Advertises zero-retention security, dedicated endpoints, Fast and Base flavors and multi-region routing. Shared endpoint account activation, exact region, cache and fallback remain unresolved."
+    },
+    {
+      "id": "glm-5-3-flash-dedicated",
+      "source": "dec26-glm",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Dedicated replica starts at USD 0.162/minute; selectable region and replica range. Separate from shared token billing; utilization and minimum commitment unresolved."
+    },
+    {
+      "id": "deepseek-v4-1-flash-1017-dedicated",
+      "source": "dec26-ds",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Dedicated replica starts at USD 0.647/minute; selectable region and replica range. Separate from shared token billing; utilization and minimum commitment unresolved."
+    },
+    {
+      "id": "dec26-service-scope",
+      "source": "dec26-service",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Zero-retention mode advertised; no training in that mode. Contracted reserved dedicated endpoint SLA 99.5%; no shared SLA inferred."
+    },
+    {
+      "id": "dec26-batch-scope",
+      "source": "dec26-batch",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Batch advertised at half real-time price; exact supported models, retention and billing details unresolved; no linked batch plans."
+    },
+    {
+      "id": "dec26-speculator",
+      "source": "dec26-release",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Optional workload-specific draft model training; distinct from default inference. Do not infer ZDR or training prohibition for opt-in training."
     }
   ],
   "decision_scope": "inference_candidate"
