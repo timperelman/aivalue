@@ -36,3 +36,29 @@ Chutes/Malibu DeepSeek comparison conditional on identical checkpoint: input/out
 OpenCode for diverse strong models with applicable ZDR; OpenKodo for low-budget parallel DeepSeek; Malibu Unlimited for sustained nonsensitive DeepSeek; confidential Chutes/Malibu for modified inference after verification; Silk for modified flagship discovery. Keep Kimi K3.1 Pro, DeepSeek V4.1 Flash 1214, DeepSeek V4 Pro, GLM-5.4 and Kimi K3.2 Flash as intelligence evaluation targets. Other providers are not proven dominated; absence from shortlist is not a dominance certificate. No holiday offer included. No purchase or runtime test performed.
 
 Remaining: native generated exports and validation, full catalogue comparable intelligence evidence, exact privacy and usage rights, current tariffs for modified routes. 
+
+## Owner-endorsed preference-sensitive decision direction (2026-12-25)
+
+Provenance: owner asked whether choices should be driven by changes in the value function, then explicitly requested preservation of the proposed formulation. This records a design direction, not implementation acceptance or permission to purchase, dispatch inference, expand infrastructure, or activate agents. Reuse the existing decision engine and execution-plan AV-08/09/10/14/15/16/18/20; reconcile live issue #5 before implementing. No second live queue.
+
+### Decision contract
+
+Let x be a feasible purchasing configuration (including no purchase, single plans, PAYG and compatible portfolios), theta the explicit user preferences, workload and constraints, and F(theta) the feasible set. Select argmax over x in F(theta) of V(x;theta). First enforce hard eligibility (including separate ZDR, TEE, training, rights and budget predicates), then eliminate demonstrably dominated configurations, then optimize preferences. Unknown is not a pass or proof of dominance. Report eligible, excluded, undetermined, nondominated and coverage separately. Never silently substitute a provider ranking for a purchasing decision.
+
+Candidate dimensions: task-specific intelligence/accepted-task probability; useful capacity; privacy/assurance; autonomy (rights, concurrency, temporal quotas); legitimate-task refusal behavior; total expenditure. Latency and diversity enter through actual incremental value rather than double counting. Keep modified and conventional checkpoints distinct. No universal intelligence scalar, invented weights, or automatic equivalence between nominal credits and tokens. Explicitly distinguish cash outlay, consumed credit, commitment and marginal cost. Exclude Christmas promotions from regular-price comparisons.
+
+### Preserved implementation increments and observable acceptance
+
+| ID | Increment / dependency | Observable acceptance |
+|---|---|---|
+| PV-01 | Preference sensitivity; AV-10, AV-08 | Explicit parameter ranges and breakpoints; changing only budget, workload or privacy recomputes eligibility; ties retained; show which constraint or utility change causes each switch. |
+| PV-02 | Portfolio economics; AV-08, PV-01 | Enumerate bounded compatible portfolios including no purchase and singletons; enforce shared budget, route eligibility, quotas and actual stacking rights; compare against brute-force small fixtures; no double counting credits. |
+| PV-03 | Marginal intelligence value; AV-14/15/16 | Matched task evidence, accepted-task cost and incremental success versus incremental cost; abstain on missing comparable outcomes; preserve checkpoint and benchmark provenance. |
+| PV-04 | Workload allocation; PV-02/03 | Allocate task classes to eligible routes under shared capacity and privacy constraints; report unmet demand; compare with single-provider baseline; offline recommendation only. |
+| PV-05 | Robust decisions; PV-01/02/03 | Explicit uncertainty ranges for cache, quality, availability, prices and policies; report robust dominance or unresolved comparisons, sensitivity and regret where defined; no invented probability distributions. |
+| PV-06 | Value of information; AV-09, PV-05 | Prioritize missing facts by whether plausible outcomes change feasible choices or preferred purchase relative to acquisition cost; skip decision-irrelevant gaps without deleting evidence. |
+| PV-07 | Switching economics; PV-02 | Include existing subscriptions, prepaid balances, renewal dates, cancellation/commitment and migration costs; distinguish sunk from avoidable costs; test zero switching cost and existing-credit cases. |
+
+Consumer: existing CLI and human-readable decision guide, eventually a decision-region map showing optimal configurations, ties, unresolved regions and switch boundaries over explicitly chosen parameter ranges. Prefer small offline fixtures before broader interfaces. Preserve lexicographic preferences already supported; add epsilon-constraint and nonlinear utility only where needed. Linear weighted sums cannot recover all nondominated points in discrete/nonconvex feasible sets: fixture maximizing (0,3), (1,1), (3,0) must retain the middle point as nondominated even though no positive linear weights select it. Do not label a conditional shortlist exhaustive. Verify actual CLI outputs, native tests and generated views when implementing; no empirical or runtime claim from this specification.
+
+Historical examples motivating the direction: OpenKodo low fixed fee/parallelism, OpenCode model diversity, Malibu sustained volume with unresolved standard-route ZDR, Silk modified-model discovery with upstream privacy unresolved, Chutes/Malibu confidential modified routes. These are hypotheses for comparison, not certified winners. Prior conversational illustrative costs were inconsistent; recompute from current exact route tariffs, cache assumptions and workload before reuse. No new provider evidence or tariff verification in this design increment.
