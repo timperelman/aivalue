@@ -1,0 +1,63 @@
+{
+  "schema_version": "1.0.0",
+  "id": "openuncensored",
+  "name": "OpenUncensored",
+  "website": "https://openuncensored.com/",
+  "category": "aggregator",
+  "discovery": {
+    "date": "2026-12-26",
+    "status": "unverified_lead",
+    "summary": "Previously identified in issue #5 B12; public prepaid inference router."
+  },
+  "sources": [
+    {
+      "id": "home-dec26",
+      "url": "https://openuncensored.com/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Pricing: zero markup, cached billing, refund and example tariff"
+    },
+    {
+      "id": "credits-dec26",
+      "url": "https://openuncensored.com/credits",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Checkout, tax, payment and key custody"
+    }
+  ],
+  "plans": [
+    {
+      "id": "prepaid",
+      "source": "credits-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "USD",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Face-value prepaid balance, no subscription or expiry per homepage. Tax added where required. Card minimum unresolved; crypto minimum USD15. Unspent credit refundable within 14 days per homepage; full terms not retrieved."
+    }
+  ],
+  "routes": [],
+  "offers": [],
+  "observations": [
+    {
+      "id": "routing",
+      "source": "home-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Provider claims zero markup, cached tokens billed at serving provider rate, fallback before first byte. Exact upstream mapping, contractual privacy, training, cache isolation and automation rights unresolved."
+    },
+    {
+      "id": "custody",
+      "source": "credits-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Stripe checkout, emailed receipt, API key displayed once and hash retained; top-up existing key. Recovery and rotation terms unresolved. No account password."
+    }
+  ],
+  "decision_scope": "inference_candidate"
+}
