@@ -30,15 +30,36 @@
       "kind": "provider_document",
       "observed_at": "2026-12-25",
       "locator": "Chat completions and prepaid credit expiry"
+    },
+    {
+      "id": "dec26-pricing",
+      "url": "https://docs.privatemode.ai/pricing/",
+      "locator": "Chat completions, credit expiry",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "dec26-models",
+      "url": "https://docs.privatemode.ai/models/overview/",
+      "locator": "Model IDs, preview, checkpoint changes, watermark",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
+    },
+    {
+      "id": "dec26-trust",
+      "url": "https://docs.privatemode.ai/security/trust-and-compliance/",
+      "locator": "Data processing and retention, verifiability, jurisdiction",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26"
     }
   ],
   "plans": [
     {
       "id": "glm-5-3-payg",
-      "source": "pricing",
+      "source": "dec26-pricing",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-15",
-      "review_after": "2026-12-22",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -64,10 +85,10 @@
     },
     {
       "id": "glm-5-3-flash-payg",
-      "source": "pricing",
+      "source": "dec26-pricing",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-15",
-      "review_after": "2026-12-22",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -93,10 +114,10 @@
     },
     {
       "id": "gpt-oss-120b-payg",
-      "source": "pricing",
+      "source": "dec26-pricing",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-15",
-      "review_after": "2026-12-22",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
       "amount": null,
       "currency": "EUR",
       "period": "usage",
@@ -119,53 +140,96 @@
           "unit": "EUR/Mtoken"
         }
       }
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214-payg",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "amount": null,
+      "currency": "EUR",
+      "period": "usage",
+      "mechanism": "payg",
+      "details": "Preview; plus applicable VAT; prepaid purchases expire individually after one year.",
+      "route_ids": [
+        "deepseek-v4-1-flash-1214"
+      ],
+      "metrics": {
+        "input_rate": {
+          "value": 0.2,
+          "unit": "EUR/Mtoken"
+        },
+        "cached_input_rate": {
+          "value": 0.01,
+          "unit": "EUR/Mtoken"
+        },
+        "output_rate": {
+          "value": 0.8,
+          "unit": "EUR/Mtoken"
+        }
+      }
     }
   ],
   "routes": [
     {
       "id": "glm-5-3",
       "model": "GLM 5.3",
-      "source": "home",
+      "source": "dec26-trust",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-15",
-      "review_after": "2026-12-22",
-      "retention": "unknown",
-      "training": "unknown",
-      "cache": "unknown",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "volatile_kv",
       "automated_use": "unknown",
       "attestation": "provider_claimed",
-      "details": "Provider describes client-side encryption and confidential processing. Retention/training/cache policy and actual attestation not established by these two pages.",
+      "details": "SDK/proxy path only: provider declares EU processing, no content storage after request or training, transient worker-memory cache. Client attestation supported, not executed. Proxyless path lacks client attestation. Automation rights unknown.",
       "effective_until": null
     },
     {
       "id": "glm-5-3-flash",
       "model": "GLM 5.3 Flash",
-      "source": "home",
+      "source": "dec26-trust",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-15",
-      "review_after": "2026-12-22",
-      "retention": "unknown",
-      "training": "unknown",
-      "cache": "unknown",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "volatile_kv",
       "automated_use": "unknown",
       "attestation": "provider_claimed",
-      "details": "Provider describes client-side encryption and confidential processing. Retention/training/cache policy and actual attestation not established by these two pages.",
+      "details": "SDK/proxy path only: provider declares EU processing, no content storage after request or training, transient worker-memory cache. Client attestation supported, not executed. Proxyless path lacks client attestation. Automation rights unknown.",
       "effective_until": null
     },
     {
       "id": "gpt-oss-120b",
       "model": "gpt-oss-120b",
-      "source": "home",
+      "source": "dec26-trust",
       "evidence": "provider_declaration",
-      "observed_at": "2026-12-15",
-      "review_after": "2026-12-22",
-      "retention": "unknown",
-      "training": "unknown",
-      "cache": "unknown",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "volatile_kv",
       "automated_use": "unknown",
       "attestation": "provider_claimed",
-      "details": "Provider describes client-side encryption and confidential processing. Retention/training/cache policy and actual attestation not established by these two pages.",
+      "details": "SDK/proxy path only: provider declares EU processing, no content storage after request or training, transient worker-memory cache. Client attestation supported, not executed. Proxyless path lacks client attestation. Automation rights unknown.",
       "effective_until": null
+    },
+    {
+      "id": "deepseek-v4-1-flash-1214",
+      "source": "dec26-trust",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "DeepSeek V4.1 Flash 1214 (preview)",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "volatile_kv",
+      "automated_use": "unknown",
+      "attestation": "provider_claimed",
+      "details": "SDK/proxy only; API ID deepseek-v4.1-flash-1214 per dec26-models, 1M context. Checkpoint ID removed on upgrade; generic alias changes without notice. Client verification not executed."
     }
   ],
   "offers": [],
@@ -177,6 +241,22 @@
       "observed_at": "2026-12-25",
       "review_after": "2027-01-01",
       "summary": "Regular EUR/M input/cache/output: DeepSeek OCR2 .77/.08/1.27; DeepSeek V4.1 Flash .20/.01/.80; GLM5.3 1.55/.15/5.74; GLM5.3 Flash .20/.05/.65; gpt-oss-120b .20/.04/.65. VAT extra; prepaid purchases expire individually after one year; commitment credit expires at term."
+    },
+    {
+      "id": "dec26-trust-boundary",
+      "source": "dec26-trust",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "SDK/proxy client verifies backend; proxyless lacks client-side attestation and operator controls TLS credentials. EU infrastructure Scaleway and Lyceum Technology Germany. Operational metadata up to 90 days, token usage per key permanent for billing. Plaintext routing headers include model and estimated token count. DPA available; external audits advertised, not inspected."
+    },
+    {
+      "id": "dec26-model-identity",
+      "source": "dec26-models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Chat models support streaming, tools and structured output. Watermark constrains sampling; benchmark equivalence requires matched settings. OCR2 preview 8192 context is not general chat; EUR/M input/cache/output .77/.08/1.27 per pricing. Embeddings .13/M; Voxtral .004/min, Whisper .014/min; separate workloads."
     }
   ],
   "decision_scope": "inference_candidate"
