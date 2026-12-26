@@ -16,10 +16,53 @@
       "kind": "provider_document",
       "observed_at": "2026-12-15",
       "locator": "Inference and dedicated capacity product"
+    },
+    {
+      "id": "dec26-pricing",
+      "url": "https://confidential.ai/pricing",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Serverless Confidential Inference; dedicated examples; billing; prices dated Nov 30"
+    },
+    {
+      "id": "dec26-models",
+      "url": "https://confidential.ai/models",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Serverless model table, prices dated Nov 30"
+    },
+    {
+      "id": "dec26-privacy",
+      "url": "https://confidential.ai/legal/privacy-policy",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Version 1.1, sections 2, 3, 5, 7"
+    },
+    {
+      "id": "dec26-terms",
+      "url": "https://confidential.ai/legal/terms-of-service",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Version 1.2 effective Dec 16, sections 3, 4, 6, 7, 8, 9, 11"
     }
   ],
   "plans": [],
-  "routes": [],
+  "routes": [
+    {
+      "id": "deepseek-v4-1-flash-serverless",
+      "source": "dec26-privacy",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "model": "DeepSeek V4.1 Flash",
+      "retention": "declared_zero",
+      "training": "prohibited",
+      "cache": "unknown",
+      "automated_use": "restricted",
+      "attestation": "provider_claimed",
+      "details": "Direct serverless only; pricing and model catalogue identify family but exact checkpoint and endpoint ID unresolved. Privacy v1.1 sections 2–3,7 declares transient content and zero prompt/completion retention; terms v1.2 sections 4,8,11 support TEE and no content training including subprocessors. Metadata retained. Prefix cache lifetime/isolation unknown. Terms sections 3,7 contemplate agent/script use subject to acceptable-use and resale restrictions; model license and account terms remain applicable. No client attestation performed."
+    }
+  ],
   "offers": [],
   "observations": [
     {
@@ -29,6 +72,38 @@
       "observed_at": "2026-12-15",
       "review_after": "2026-12-22",
       "summary": "Provider advertises confidential GPU and dedicated/serverless inference; B300 $7.50/GPU-hour and four-GPU dedicated example $30/hour. These are not token prices. Attestation and retention remain unverified."
+    },
+    {
+      "id": "dec26-tariff-conflict",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Pricing page lists DeepSeek V4.1 Flash USD/M input/cache/output 0.21/0.0021/1.10 twice without revision distinction; model catalogue lists 0.30/0.03/1.20. Both dated Nov 30. Terms section 6 identifies pricing page and GET https://api.confidential.ai/v1/provider/models as current rates; API response not retrieved. Do not publish linked numeric tariff until conflict and exact identity resolved. At 100M uncached +900M cached +50M output illustrative totals USD 77.89 vs 117.00. Email key request with model, volume, use case; monthly arrears, tax excluded; rates can change without notice."
+    },
+    {
+      "id": "dec26-other-models",
+      "source": "dec26-models",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Catalogue lists request-capacity GLM 5.3 Flash 0.15/0.03/0.50, GLM 5.3 1.40/0.26/4.40, Kimi K3.1 Pro 3.00/0.30/15.00 USD/M input/cache/output. Not established available or exact checkpoint; do not link as purchasable plans."
+    },
+    {
+      "id": "dec26-dedicated",
+      "source": "dec26-pricing",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Dedicated examples DeepSeek V4.1 Flash and GLM 5.3 Flash 4 B300 USD30/hour or 21900/730h; GLM 5.3 and Kimi K3.1 Pro 8 B300 USD60/hour or 43800/730h. Reserved GPU/cache not shared; no advertised rate limit, hardware throughput not measured. GPU VM reservation 7–365 days; distinct from dedicated inference order form."
+    },
+    {
+      "id": "dec26-contract",
+      "source": "dec26-terms",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Cloud beta without default SLA or guaranteed capacity; quotas and rates may change. Agent/script actions charged to account; use subject to section 7 and model licenses. Regulated data requires written agreement; GDPR DPA on request. Attestation verification customer responsibility. No independent assurance, account approval or runtime test."
     }
   ],
   "decision_scope": "inference_candidate"
