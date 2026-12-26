@@ -15,7 +15,7 @@
       "url": "https://openuncensored.com/terms",
       "kind": "provider_document",
       "observed_at": "2026-12-26",
-      "locator": "Updated December 23, 2026; sections 2–10"
+      "locator": "December 23 terms sections 2–11"
     },
     {
       "id": "refund-nov6",
@@ -29,7 +29,14 @@
       "url": "https://openuncensored.com/credits",
       "kind": "provider_document",
       "observed_at": "2026-12-26",
-      "locator": "Checkout payment methods and crypto minimum"
+      "locator": "Checkout custom amount field and refill checkbox; lines 3–40"
+    },
+    {
+      "id": "home-dec26",
+      "url": "https://openuncensored.com/",
+      "kind": "provider_document",
+      "observed_at": "2026-12-26",
+      "locator": "Pay. Copy. Call.; Pricing; API fallback"
     }
   ],
   "plans": [
@@ -43,7 +50,7 @@
       "currency": "USD",
       "period": "usage",
       "mechanism": "payg",
-      "details": "Prepaid USD, no subscription or purchase fee; tax where required. Crypto minimum USD15; card custom amount supported, bounds and automatic refill unverified. See separate refund and billing observations."
+      "details": "USD prepaid; card checkout custom USD5–1000; optional automatic refill checkbox, trigger and cap unknown. No subscription or expiry per homepage. Crypto minimum not verified."
     }
   ],
   "routes": [],
@@ -98,14 +105,6 @@
       "summary": "Oldest purchase spent first; unused credits refundable within 14 days to original payment method, typically 5–10 business days. Older credits nonrefundable but do not expire. Qualifying failed requests credited back regardless of purchase age."
     },
     {
-      "id": "crypto-minimum",
-      "source": "checkout-card-dec26",
-      "evidence": "provider_declaration",
-      "observed_at": "2026-12-26",
-      "review_after": "2027-01-02",
-      "summary": "Checkout advertises USD15 minimum cryptocurrency payment; no crypto transaction executed."
-    },
-    {
       "id": "payment-dispute",
       "source": "refund-nov6",
       "evidence": "provider_declaration",
@@ -114,12 +113,28 @@
       "summary": "Refund policy section 5: disputed payment disables its funded key until dispute closes. Remaining balance accessibility during dispute is therefore restricted. Sections 4 and 6 describe support and EU/UK withdrawal treatment."
     },
     {
-      "id": "checkout-unknowns",
+      "id": "checkout-boundaries",
       "source": "checkout-card-dec26",
       "evidence": "provider_declaration",
       "observed_at": "2026-12-26",
       "review_after": "2027-01-02",
-      "summary": "Card and wallet checkout, custom amount; exact card bounds and automatic refill not established by retrieved text. No transaction performed."
+      "summary": "Card custom amount USD5–1000; automatic refill offered, conditions unresolved. No transaction performed."
+    },
+    {
+      "id": "dispute-terms",
+      "source": "terms-dec23",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Section 11: Delaware governing law, individual AAA arbitration subject to exceptions, 30-day opt-out from initial acceptance; mandatory local consumer rights preserved."
+    },
+    {
+      "id": "routing",
+      "source": "home-dec26",
+      "evidence": "provider_declaration",
+      "observed_at": "2026-12-26",
+      "review_after": "2027-01-02",
+      "summary": "Advertised zero markup and fallback before first response byte. Upstream privacy and effective route-specific price bounds unresolved."
     }
   ],
   "decision_scope": "inference_candidate"
